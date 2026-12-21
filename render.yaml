@@ -1,0 +1,26 @@
+# Render Blueprint: creates the website as one Node web service (site + admin + API).
+# In Render: New → Blueprint → pick this repository. You'll be asked for the values marked `sync: false`.
+services:
+  - type: web
+    name: peptide-codes
+    runtime: node
+    plan: free
+    buildCommand: npm run render-build
+    startCommand: npm start
+    healthCheckPath: /api/settings
+    autoDeploy: true
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: NODE_VERSION
+        value: "22"
+      - key: JWT_SECRET
+        generateValue: true          # long random secret for admin logins, made by Render
+      - key: MONGO_URI
+        sync: false                  # your MongoDB Atlas connection string
+      - key: ADMIN_EMAIL
+        sync: false                  # email you'll use to log in to /admin
+      - key: ADMIN_PASSWORD
+        sync: false                  # a strong password (12+ characters)
+      - key: SITE_URL
+        sync: false                  # optional: your own domain, e.g. https://peptidecodes.com (leave empty to use the Render address)

@@ -1,0 +1,6901 @@
+{
+ "format": "peptide-codes-snapshot",
+ "version": {
+  "$numberInt": "1"
+ },
+ "collections": {
+  "settings": [
+   {
+    "_id": {
+     "$oid": "6b1c55bce4dc1e05c9ab229f"
+    },
+    "key": "site",
+    "seeded": true,
+    "general": {
+     "siteName": "Peptide Codes",
+     "tagline": "Verified peptide coupon & discount codes.",
+     "logo": "",
+     "favicon": "",
+     "contactEmail": "wayne.enterprises.585@gmail.com",
+     "announcement": "",
+     "navLinks": [
+      {
+       "label": "Peptides",
+       "href": "/peptides"
+      },
+      {
+       "label": "Best codes",
+       "href": "/best-coupon-codes"
+      },
+      {
+       "label": "Vendors",
+       "href": "/vendors"
+      },
+      {
+       "label": "All coupons",
+       "href": "/peptide-coupons"
+      },
+      {
+       "label": "Guides",
+       "href": "/guides"
+      }
+     ]
+    },
+    "home": {
+     "eyebrow": "",
+     "heroTitle": "Peptide coupon codes, *checked by hand.*",
+     "heroSubtitle": "Every code on this page is tested against the vendor’s checkout and re-checked regularly. No expired filler, no fake “90% off” bait.",
+     "topDealsTitle": "Best codes *right now*",
+     "topDealsSubtitle": "The strongest sitewide and product discounts, checked by hand.",
+     "tableTitle": "Every active code",
+     "explainerTitle": "What a peptide coupon code actually gets you",
+     "explainer": "A coupon code is a short string you enter at checkout to cut the price of your order. Most vendors issue one or two at a time — a sitewide percentage, a first-order discount, or a code tied to specific products.\n\nThe headline number is only half the story. A 30% code on a vendor charging double per milligram is still the more expensive order, so we list what each code covers and link to the vendor’s own COA and policy pages wherever they publish them.",
+     "howToTitle": "How to use a code",
+     "howToSteps": [
+      {
+       "title": "Find your vendor",
+       "body": "Search above or browse the table. Each row shows the current code and what it applies to."
+      },
+      {
+       "title": "Copy, then shop",
+       "body": "Copy the code and open the vendor’s site. Add the products you want to your cart."
+      },
+      {
+       "title": "Apply at checkout",
+       "body": "Paste the code into the discount field and confirm the total dropped before you pay."
+      }
+     ],
+     "methodTitle": "How we list codes",
+     "methodSteps": [
+      {
+       "title": "Collect",
+       "body": "Codes come from vendor newsletters, partner programs and reader submissions."
+      },
+      {
+       "title": "Test",
+       "body": "We place a cart on the vendor’s site and apply the code before it is published."
+      },
+      {
+       "title": "Date",
+       "body": "Every code carries the date it last worked. Stale codes are re-tested or removed."
+      },
+      {
+       "title": "Compare",
+       "body": "We note what the code covers so you can compare the final price, not just the percentage."
+      }
+     ],
+     "checklistTitle": "Before you order",
+     "checklist": [
+      {
+       "title": "Certificate of analysis",
+       "body": "Look for a batch-specific COA, not a generic sample."
+      },
+      {
+       "title": "Third-party testing",
+       "body": "Independent HPLC and mass-spec results carry more weight than in-house ones."
+      },
+      {
+       "title": "Price per mg",
+       "body": "Compare the discounted price per milligram across vendors."
+      },
+      {
+       "title": "Storage & shipping",
+       "body": "Check how the product ships and whether cold packs are included."
+      },
+      {
+       "title": "Policies",
+       "body": "Read the returns and reshipping policy before you need it."
+      },
+      {
+       "title": "Stacking rules",
+       "body": "Most vendors allow one code per order. Sale items are often excluded."
+      }
+     ],
+     "faqTitle": "Questions, answered",
+     "faqs": [
+      {
+       "q": "Are these codes free to use?",
+       "a": "Yes. Copying a code costs nothing. Some links are affiliate links, which may earn us a commission at no extra cost to you."
+      },
+      {
+       "q": "Why didn’t my code work?",
+       "a": "The most common reasons are a sale item in the cart, a minimum order not met, or the code being limited to first orders. Check the terms listed under the code."
+      },
+      {
+       "q": "Is the biggest discount always the cheapest order?",
+       "a": "No. Base prices vary widely between vendors. Compare the price per milligram after the discount."
+      },
+      {
+       "q": "Can I combine two codes?",
+       "a": "Almost never. Vendors usually accept one discount code per order."
+      },
+      {
+       "q": "How often are codes checked?",
+       "a": "Featured codes are re-tested regularly against each vendor’s checkout. Codes that stop working are updated or removed."
+      }
+     ]
+    },
+    "couponsPage": {
+     "title": "All peptide promo codes",
+     "intro": "Every active code we track, in one table. Filter by discount, sort by vendor or freshness.",
+     "body": "## How each code is tracked\n\nEach listing records the code itself, the discount it gives, what it applies to, and the date it last worked at checkout. If a vendor runs an automatic discount with no code, it is listed as a deal.\n\n## Why a code might not work\n\n- The cart contains sale items the code excludes\n- The order is below the minimum spend\n- The code is limited to first orders or new accounts\n- Another discount is already applied\n- The code has been retired since we last checked",
+     "faqs": []
+    },
+    "brandDefaults": {
+     "howToUse": [
+      "Add the products you want to your cart on the vendor’s site.",
+      "Copy the code above.",
+      "Paste it into the discount or promo field at checkout and press Apply.",
+      "Confirm the discount shows in the total before you pay."
+     ],
+     "beforeYouOrder": [
+      "Check whether the code covers every item in your cart.",
+      "Vendors usually allow one code per order.",
+      "Compare the discounted price per mg with other vendors.",
+      "Match the lot number on your order with the published COA.",
+      "Read the shipping and returns policy."
+     ]
+    },
+    "footer": {
+     "about": "An independent directory of verified peptide vendor discount codes.",
+     "disclosure": "We are an independent site. Some outbound links are affiliate links and may earn us a commission at no extra cost to you. Products are sold by the vendors listed, for research use only.",
+     "copyright": "© Peptide Codes",
+     "social": []
+    },
+    "seo": {
+     "titleSuffix": "| Peptide Codes",
+     "homeTitle": "Peptide Coupon & Discount Codes",
+     "homeDescription": "Verified peptide vendor coupon codes, tested at checkout and dated. Compare discounts, coverage and vendors in one place.",
+     "couponsTitle": "Peptide Promo Codes: {count} Verified Coupons",
+     "couponsDescription": "Every active peptide promo code in one sortable table, with discount, coverage and last-verified date.",
+     "brandsTitle": "Peptide Vendors A–Z | Peptide Codes",
+     "brandsDescription": "Browse every peptide vendor we track, with their best current discount.",
+     "guidesTitle": "Peptide Buying Guides | Peptide Codes",
+     "guidesDescription": "Plain-language guides to coupon codes, price per mg and reading a COA.",
+     "brandTitleTemplate": "{brand} Discount Code: {discount} Off",
+     "brandDescriptionTemplate": "The current {brand} discount code gives {discount} off. Checked by hand, with terms, coverage and how to apply it.",
+     "ogImage": "",
+     "twitterHandle": "",
+     "googleVerification": "",
+     "bingVerification": "",
+     "gaId": "",
+     "robotsExtra": "",
+     "headScripts": ""
+    },
+    "createdAt": {
+     "$date": {
+      "$numberLong": "1797019068945"
+     }
+    },
+    "updatedAt": {
+     "$date": {
+      "$numberLong": "1797875613899"
+     }
+    },
+    "__v": {
+     "$numberInt": "0"
+    }
+   }
+  ],
+  "brands": [
+   {
+    "_id": {
+     "$oid": "6b1c72f83b62724a61455872"
+    },
+    "name": "Biologix Labs Research",
+    "logo": "https://res.cloudinary.com/mjfii8xr/image/upload/v1789127701/Biologix/p4l8hshcamtaeylsogtz.png",
+    "website": "https://biologixlabsresearch.com/",
+    "affiliateUrl": "https://www.biologixlabsresearch.com/r/WELLCOME10",
+    "tagline": "USA-made research peptides, HPLC-verified every batch",
+    "about": "Biologix Labs Research sells research-grade peptides and lab compounds, manufactured and fulfilled in the USA. Orders are dispatched from their U.S. facility, with same-day shipping on orders placed before 2pm EST.\n\nEvery batch comes with a COA. They list third-party testing for purity, content and endotoxin (Janoshik and ILS Labs appear on their sample COA), and keep a COA library on their site.\n\nFor research use only.",
+    "offerNote": "",
+    "location": "United States",
+    "shipsFrom": "United States",
+    "deliveryTime": "2–5 business days",
+    "coaCount": {
+     "$numberInt": "38"
+    },
+    "testingLab": "Janoshik, ILS Labs",
+    "paymentMethods": [
+     "Visa",
+     "Mastercard",
+     "American Express",
+     "Apple Pay",
+     "Google Pay"
+    ],
+    "links": {
+     "coa": "https://biologixlabsresearch.com/shop?tab=coa-library",
+     "shipping": "",
+     "returns": ""
+    },
+    "rating": {
+     "$numberInt": "0"
+    },
+    "reviewCount": {
+     "$numberInt": "0"
+    },
+    "howToUse": [
+     "Add the products you want to your cart on biologixlabsresearch.com.",
+     "Copy the code WELLCOME10 above.",
+     "Paste it into the discount field at checkout and press Apply.",
+     "Confirm the discount shows in the total before you pay."
+    ],
+    "beforeYouOrder": [
+     "Check the COA for your batch in their COA library.",
+     "Orders over $200 ship free.",
+     "Order before 2pm EST for same-day dispatch."
+    ],
+    "faqs": [
+     {
+      "q": "Does Biologix Labs Research have a discount code?",
+      "a": "Yes. Use WELLCOME10 at checkout for 10% off."
+     },
+     {
+      "q": "Does Biologix Labs Research offer free shipping?",
+      "a": "Yes, on orders over $200."
+     },
+     {
+      "q": "Does Biologix Labs Research test its peptides?",
+      "a": "They publish a COA for every batch, with HPLC purity and endotoxin testing, and keep a COA library on their site."
+     }
+    ],
+    "featured": true,
+    "sortOrder": {
+     "$numberInt": "0"
+    },
+    "active": true,
+    "clicks": {
+     "$numberInt": "5"
+    },
+    "seo": {
+     "title": "",
+     "description": "",
+     "keywords": "",
+     "ogImage": "",
+     "canonical": "",
+     "noindex": false
+    },
+    "slug": "biologix-labs-research",
+    "createdAt": {
+     "$date": {
+      "$numberLong": "1797026552527"
+     }
+    },
+    "updatedAt": {
+     "$date": {
+      "$numberLong": "1797282039180"
+     }
+    },
+    "__v": {
+     "$numberInt": "2"
+    },
+    "country": "United States",
+    "grade": "",
+    "productCount": {
+     "$numberInt": "68"
+    },
+    "score": {
+     "$numberInt": "0"
+    },
+    "shipsTo": [
+     "United States"
+    ],
+    "cons": [],
+    "pros": [],
+    "review": "",
+    "reviewFaqs": [],
+    "reviewSeo": {
+     "title": "",
+     "description": "",
+     "keywords": "",
+     "ogImage": "",
+     "canonical": "",
+     "noindex": false
+    },
+    "trendNote": "Trustpilot: no reviews yet",
+    "trendScore": {
+     "$numberInt": "0"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b1c73e93b62724a614558b4"
+    },
+    "name": "American Peptides",
+    "logo": "https://www.americanpeptides.us/american-peptides-logo-896.webp",
+    "website": "https://www.americanpeptides.us/",
+    "affiliateUrl": "https://www.americanpeptides.us/discount/BRUCE15?ref=g8nFHMUw8A",
+    "tagline": "Research-grade peptides from Louisiana, lot-tested before shipping",
+    "about": "American Peptides is a U.S.-based research peptide supplier shipping from Shreveport, Louisiana. Orders are processed and dispatched within 24–48 business hours, and a tracking number is emailed once your order ships.\n\nEvery lot is tested for identity and purity before it ships (≥99% by HPLC/MS), with sterility, endotoxin and heavy-metal testing listed on their site. Lot-matched COAs are published on their COA page.\n\nThey ship within the United States only. All sales are final; damaged or incorrect items must be reported within 72 hours of delivery.",
+    "offerNote": "",
+    "location": "Shreveport, Louisiana",
+    "shipsFrom": "United States",
+    "deliveryTime": "Ships in 24–48 hrs",
+    "coaCount": {
+     "$numberInt": "114"
+    },
+    "testingLab": "HPLC + mass spec (lab not named)",
+    "paymentMethods": [
+     "Visa",
+     "American Express",
+     "Discover",
+     "Bank transfer",
+     "Crypto"
+    ],
+    "links": {
+     "coa": "https://www.americanpeptides.us/pages/coa",
+     "shipping": "https://www.americanpeptides.us/policies/shipping-policy",
+     "returns": "https://www.americanpeptides.us/policies/refund-policy"
+    },
+    "rating": {
+     "$numberInt": "0"
+    },
+    "reviewCount": {
+     "$numberInt": "0"
+    },
+    "howToUse": [
+     "Click \"Get deal\" to open American Peptides. The BRUCE15 link is meant to apply the code for you.",
+     "Add the products you want to your cart.",
+     "At checkout, check BRUCE15 is applied. If not, paste it into the discount field and press Apply.",
+     "Confirm the discount shows in the total before you pay."
+    ],
+    "beforeYouOrder": [
+     "They ship to U.S. addresses only.",
+     "Orders of $300 or more ship free.",
+     "All sales are final. Report damaged or wrong items within 72 hours.",
+     "Check the lot-matched COA for your product on their COA page."
+    ],
+    "faqs": [
+     {
+      "q": "Does American Peptides have a discount code?",
+      "a": "Yes. Use BRUCE15 at checkout for 15% off."
+     },
+     {
+      "q": "Does American Peptides offer free shipping?",
+      "a": "Yes, on orders of $300 or more."
+     },
+     {
+      "q": "Does American Peptides ship internationally?",
+      "a": "No. They ship to addresses within the United States only."
+     },
+     {
+      "q": "Does American Peptides publish COAs?",
+      "a": "Yes. Lot-matched COAs are listed on their COA page."
+     }
+    ],
+    "featured": true,
+    "sortOrder": {
+     "$numberInt": "0"
+    },
+    "active": true,
+    "clicks": {
+     "$numberInt": "2"
+    },
+    "seo": {
+     "title": "",
+     "description": "",
+     "keywords": "",
+     "ogImage": "",
+     "canonical": "",
+     "noindex": false
+    },
+    "slug": "american-peptides",
+    "createdAt": {
+     "$date": {
+      "$numberLong": "1797026793661"
+     }
+    },
+    "updatedAt": {
+     "$date": {
+      "$numberLong": "1797282039167"
+     }
+    },
+    "__v": {
+     "$numberInt": "2"
+    },
+    "country": "United States",
+    "grade": "",
+    "productCount": {
+     "$numberInt": "82"
+    },
+    "score": {
+     "$numberInt": "0"
+    },
+    "shipsTo": [
+     "United States"
+    ],
+    "cons": [],
+    "pros": [],
+    "review": "",
+    "reviewFaqs": [],
+    "reviewSeo": {
+     "title": "",
+     "description": "",
+     "keywords": "",
+     "ogImage": "",
+     "canonical": "",
+     "noindex": false
+    },
+    "trendNote": "Trustpilot: 78 reviews in last 12 months (3.8)",
+    "trendScore": {
+     "$numberInt": "78"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b1da3e16c45a8c5fdc0bd10"
+    },
+    "name": "Synthesis Peptides",
+    "logo": "https://synthesispeptides.co/logo.svg",
+    "website": "https://synthesispeptides.co/",
+    "affiliateUrl": "https://synthesispeptides.co/?synthaff=BRUCE",
+    "tagline": "Third-party tested research peptides from Las Vegas",
+    "about": "Synthesis Peptides is a U.S. research peptide supplier shipping from Las Vegas, Nevada. Orders placed before 12pm PST are dispatched the same day by FedEx Standard or FedEx 2Day.\n\nEvery batch is third-party tested, and each COA shows the exact peptide content per vial. Their COA library is searchable by lot number and covers HPLC purity, net peptide content, identity, heavy metals, sterility and endotoxin.\n\nThey ship within the United States only. All sales are final; defective or incorrect items must be reported shortly after delivery.",
+    "offerNote": "",
+    "location": "Las Vegas, Nevada",
+    "shipsFrom": "United States",
+    "deliveryTime": "Same-day dispatch",
+    "coaCount": {
+     "$numberInt": "143"
+    },
+    "testingLab": "HPLC (lab not named)",
+    "paymentMethods": [
+     "Visa",
+     "Mastercard",
+     "American Express",
+     "Discover",
+     "PayPal",
+     "Google Pay"
+    ],
+    "links": {
+     "coa": "https://synthesispeptides.co/coa",
+     "shipping": "https://synthesispeptides.co/shipping-returns",
+     "returns": "https://synthesispeptides.co/shipping-returns"
+    },
+    "rating": {
+     "$numberInt": "0"
+    },
+    "reviewCount": {
+     "$numberInt": "0"
+    },
+    "howToUse": [
+     "Tap \"Get deal\" to open Synthesis Peptides through our link.",
+     "Add the products you want to your cart. The sale price applies automatically.",
+     "Check the discount shows in your cart total.",
+     "Complete checkout before the sale ends."
+    ],
+    "beforeYouOrder": [
+     "They ship to U.S. addresses only.",
+     "Orders over $250 ship free.",
+     "Sprays are excluded from the sale, and only one code works per order.",
+     "All sales are final, so check the COA for your lot first."
+    ],
+    "faqs": [
+     {
+      "q": "Does Synthesis Peptides have a discount code?",
+      "a": "Right now they are running 60% off everything, applied at checkout with no code needed. Sprays are excluded."
+     },
+     {
+      "q": "Does Synthesis Peptides offer free shipping?",
+      "a": "Yes, on U.S. orders over $250."
+     },
+     {
+      "q": "Is there a Synthesis Peptides military discount?",
+      "a": "Yes. Military and first responders get 20% off every order after verifying on their site."
+     },
+     {
+      "q": "Does Synthesis Peptides test its peptides?",
+      "a": "Yes. Every batch is third-party tested, and COAs are searchable by lot number on their COA page."
+     }
+    ],
+    "featured": true,
+    "sortOrder": {
+     "$numberInt": "0"
+    },
+    "active": true,
+    "clicks": {
+     "$numberInt": "4"
+    },
+    "seo": {
+     "title": "",
+     "description": "",
+     "keywords": "",
+     "ogImage": "",
+     "canonical": "",
+     "noindex": false
+    },
+    "slug": "synthesis-peptides",
+    "createdAt": {
+     "$date": {
+      "$numberLong": "1797104609086"
+     }
+    },
+    "updatedAt": {
+     "$date": {
+      "$numberLong": "1797358017971"
+     }
+    },
+    "__v": {
+     "$numberInt": "3"
+    },
+    "country": "United States",
+    "grade": "",
+    "productCount": {
+     "$numberInt": "52"
+    },
+    "score": {
+     "$numberInt": "0"
+    },
+    "shipsTo": [
+     "United States"
+    ],
+    "cons": [],
+    "pros": [],
+    "review": "",
+    "reviewFaqs": [],
+    "reviewSeo": {
+     "title": "",
+     "description": "",
+     "keywords": "",
+     "ogImage": "",
+     "canonical": "",
+     "noindex": false
+    },
+    "trendNote": "Trustpilot: no reviews yet",
+    "trendScore": {
+     "$numberInt": "0"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b204bb3871466886271fe42"
+    },
+    "name": "HLX Labs",
+    "slug": "hlx-labs",
+    "logo": "https://hlxlabs.shop/wp-content/themes/hlx-labs-theme/assets/img/crown.png",
+    "website": "https://hlxlabs.shop/",
+    "affiliateUrl": "https://hlxlabs.shop/?ref=peptidegrading",
+    "tagline": "Research-grade compounds with published per-lot COAs",
+    "about": "HLX Labs (operated by TZD Creative LLC) is a Nashville, Tennessee based research compound supplier. It says every batch is sent to independent third-party labs (Freedom Diagnostics and ILS) for HPLC purity and LC-MS identity testing, and publishes a Certificate of Analysis per lot.\n\nFor research use only.",
+    "offerNote": "",
+    "location": "Nashville, TN",
+    "country": "United States",
+    "shipsFrom": "United States",
+    "shipsTo": [
+     "United States"
+    ],
+    "productCount": {
+     "$numberInt": "50"
+    },
+    "grade": "",
+    "review": "",
+    "pros": [],
+    "cons": [],
+    "score": {
+     "$numberInt": "0"
+    },
+    "deliveryTime": "3–7 business days",
+    "coaCount": {
+     "$numberInt": "55"
+    },
+    "testingLab": "Freedom Diagnostics, ILS",
+    "paymentMethods": [
+     "Visa",
+     "Mastercard",
+     "American Express",
+     "Discover",
+     "Apple Pay",
+     "Venmo",
+     "Cash App",
+     "Zelle"
+    ],
+    "links": {
+     "coa": "https://hlxlabs.shop/coa/",
+     "shipping": "https://hlxlabs.shop/shipping-policy/",
+     "returns": ""
+    },
+    "rating": {
+     "$numberInt": "0"
+    },
+    "reviewCount": {
+     "$numberInt": "0"
+    },
+    "howToUse": [],
+    "beforeYouOrder": [],
+    "featured": false,
+    "sortOrder": {
+     "$numberInt": "0"
+    },
+    "active": true,
+    "clicks": {
+     "$numberInt": "3"
+    },
+    "reviewFaqs": [],
+    "reviewSeo": {
+     "title": "",
+     "description": "",
+     "keywords": "",
+     "ogImage": "",
+     "canonical": "",
+     "noindex": false
+    },
+    "faqs": [],
+    "seo": {
+     "title": "",
+     "description": "",
+     "keywords": "",
+     "ogImage": "",
+     "canonical": "",
+     "noindex": false
+    },
+    "createdAt": {
+     "$date": {
+      "$numberLong": "1797278643375"
+     }
+    },
+    "updatedAt": {
+     "$date": {
+      "$numberLong": "1797282039227"
+     }
+    },
+    "__v": {
+     "$numberInt": "0"
+    },
+    "trendNote": "Trustpilot: 49 reviews in last 12 months (4.4)",
+    "trendScore": {
+     "$numberInt": "49"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b204bb3871466886271fe4a"
+    },
+    "name": "Evolve Peptides",
+    "slug": "evolve-peptides",
+    "logo": "https://www.evolvepeptides.com/wp-content/uploads/2026/03/Evolve-Peptides-Logo-Final-1-3.png",
+    "website": "https://www.evolvepeptides.com/",
+    "affiliateUrl": "https://www.evolvepeptides.com/?ref=PEPTIDEGRADING",
+    "tagline": "US-lyophilized peptides, shipped same day",
+    "about": "Evolve Peptides is a U.S. research peptide supplier (Evolve Research LLC). It says peptides are lyophilized in the USA and each batch is third-party tested for purity (HPLC), sterility, endotoxins and heavy metals, with labs such as Chromate, Janoshik and MZ Biolabs. Orders placed before 1 PM ET on weekdays ship the same day from its Florida facility.\n\nFor research use only.",
+    "offerNote": "",
+    "location": "Casper, WY",
+    "country": "United States",
+    "shipsFrom": "Florida, United States",
+    "shipsTo": [
+     "United States",
+     "Canada"
+    ],
+    "productCount": {
+     "$numberInt": "105"
+    },
+    "grade": "",
+    "review": "",
+    "pros": [],
+    "cons": [],
+    "score": {
+     "$numberInt": "0"
+    },
+    "deliveryTime": "2–5 business days",
+    "coaCount": {
+     "$numberInt": "106"
+    },
+    "testingLab": "Chromate, Janoshik, MZ Biolabs, Vanguard Laboratory",
+    "paymentMethods": [
+     "Credit card",
+     "PayPal",
+     "Zelle"
+    ],
+    "links": {
+     "coa": "https://www.evolvepeptides.com/coa-lookup/",
+     "shipping": "https://www.evolvepeptides.com/shipping-policy/",
+     "returns": ""
+    },
+    "rating": {
+     "$numberInt": "0"
+    },
+    "reviewCount": {
+     "$numberInt": "0"
+    },
+    "howToUse": [],
+    "beforeYouOrder": [],
+    "featured": false,
+    "sortOrder": {
+     "$numberInt": "0"
+    },
+    "active": true,
+    "clicks": {
+     "$numberInt": "1"
+    },
+    "reviewFaqs": [],
+    "reviewSeo": {
+     "title": "",
+     "description": "",
+     "keywords": "",
+     "ogImage": "",
+     "canonical": "",
+     "noindex": false
+    },
+    "faqs": [],
+    "seo": {
+     "title": "",
+     "description": "",
+     "keywords": "",
+     "ogImage": "",
+     "canonical": "",
+     "noindex": false
+    },
+    "createdAt": {
+     "$date": {
+      "$numberLong": "1797278643499"
+     }
+    },
+    "updatedAt": {
+     "$date": {
+      "$numberLong": "1797357997476"
+     }
+    },
+    "__v": {
+     "$numberInt": "1"
+    },
+    "trendNote": "Trustpilot: 27 reviews in last 12 months (3.3)",
+    "trendScore": {
+     "$numberInt": "27"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b204bb3871466886271fe52"
+    },
+    "name": "Amino Club",
+    "slug": "amino-club",
+    "logo": "https://www.aminoclub.com/LogoMain.svg",
+    "website": "https://www.aminoclub.com/",
+    "affiliateUrl": "https://www.aminoclub.com/?utm_source=affiliate_marketing&code=PEPGRADING&ref=PEPGRADING",
+    "tagline": "Research-grade peptides, 12x tested",
+    "about": "Amino Club supplies research peptides to qualified researchers and labs. It says each batch runs a 12-assay panel at an independent laboratory, covering HPLC content and purity, identity, endotoxin, sterility, heavy metals and residual solvents, with COAs published per batch.\n\nFor research use only.",
+    "offerNote": "",
+    "location": "",
+    "country": "",
+    "shipsFrom": "",
+    "shipsTo": [
+     "United States"
+    ],
+    "productCount": {
+     "$numberInt": "55"
+    },
+    "grade": "",
+    "review": "",
+    "pros": [],
+    "cons": [],
+    "score": {
+     "$numberInt": "0"
+    },
+    "deliveryTime": "1–4 business days",
+    "coaCount": {
+     "$numberInt": "173"
+    },
+    "testingLab": "Independent lab, 12-assay panel",
+    "paymentMethods": [
+     "Visa",
+     "American Express",
+     "Apple Pay",
+     "Google Pay"
+    ],
+    "links": {
+     "coa": "https://www.aminoclub.com/us/coa",
+     "shipping": "https://www.aminoclub.com/us/shipping",
+     "returns": ""
+    },
+    "rating": {
+     "$numberInt": "0"
+    },
+    "reviewCount": {
+     "$numberInt": "0"
+    },
+    "howToUse": [],
+    "beforeYouOrder": [],
+    "featured": false,
+    "sortOrder": {
+     "$numberInt": "0"
+    },
+    "active": true,
+    "clicks": {
+     "$numberInt": "1"
+    },
+    "reviewFaqs": [],
+    "reviewSeo": {
+     "title": "",
+     "description": "",
+     "keywords": "",
+     "ogImage": "",
+     "canonical": "",
+     "noindex": false
+    },
+    "faqs": [],
+    "seo": {
+     "title": "",
+     "description": "",
+     "keywords": "",
+     "ogImage": "",
+     "canonical": "",
+     "noindex": false
+    },
+    "createdAt": {
+     "$date": {
+      "$numberLong": "1797278643525"
+     }
+    },
+    "updatedAt": {
+     "$date": {
+      "$numberLong": "1797282039199"
+     }
+    },
+    "__v": {
+     "$numberInt": "0"
+    },
+    "trendNote": "Trustpilot: 809 reviews in last 12 months (811 total, 4.6)",
+    "trendScore": {
+     "$numberInt": "809"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b204bb3871466886271fe5a"
+    },
+    "name": "Glow Peptides",
+    "slug": "glow-peptides",
+    "logo": "https://glowpeptides.com/assets/glow-logo-hires-CFXIJ6lT.png",
+    "website": "https://glowpeptides.com/",
+    "affiliateUrl": "https://glowpeptides.com/?ref=PEPTIDEGRADING",
+    "tagline": "Research peptides, proven pure",
+    "about": "Glow Peptides (Glow Peptides LLC, West Palm Beach, Florida) sells lyophilized vials, capsules and research sets, including its GLOW and KLOW blends. Released lots link to lot-specific COAs from independent U.S. labs such as Freedom Diagnostics. Orders before 4 PM ET, Monday to Saturday, ship the same day, and it ships worldwide.\n\nFor research use only.",
+    "offerNote": "",
+    "location": "West Palm Beach, FL",
+    "country": "United States",
+    "shipsFrom": "United States",
+    "shipsTo": [
+     "United States",
+     "Canada",
+     "Mexico",
+     "Worldwide"
+    ],
+    "productCount": {
+     "$numberInt": "50"
+    },
+    "grade": "",
+    "review": "",
+    "pros": [],
+    "cons": [],
+    "score": {
+     "$numberInt": "0"
+    },
+    "deliveryTime": "3–7 business days",
+    "coaCount": {
+     "$numberInt": "52"
+    },
+    "testingLab": "Freedom Diagnostics, Bioviridian",
+    "paymentMethods": [
+     "Visa",
+     "American Express",
+     "Discover",
+     "Apple Pay",
+     "Google Pay",
+     "Zelle",
+     "Cash App",
+     "Venmo",
+     "Bank transfer"
+    ],
+    "links": {
+     "coa": "https://glowpeptides.com/quality",
+     "shipping": "https://glowpeptides.com/shipping",
+     "returns": ""
+    },
+    "rating": {
+     "$numberInt": "0"
+    },
+    "reviewCount": {
+     "$numberInt": "0"
+    },
+    "howToUse": [],
+    "beforeYouOrder": [],
+    "featured": false,
+    "sortOrder": {
+     "$numberInt": "0"
+    },
+    "active": true,
+    "clicks": {
+     "$numberInt": "2"
+    },
+    "reviewFaqs": [],
+    "reviewSeo": {
+     "title": "",
+     "description": "",
+     "keywords": "",
+     "ogImage": "",
+     "canonical": "",
+     "noindex": false
+    },
+    "faqs": [],
+    "seo": {
+     "title": "",
+     "description": "",
+     "keywords": "",
+     "ogImage": "",
+     "canonical": "",
+     "noindex": false
+    },
+    "createdAt": {
+     "$date": {
+      "$numberLong": "1797278643546"
+     }
+    },
+    "updatedAt": {
+     "$date": {
+      "$numberLong": "1797282039217"
+     }
+    },
+    "__v": {
+     "$numberInt": "0"
+    },
+    "trendNote": "Trustpilot: 30 reviews in last 12 months (4.4)",
+    "trendScore": {
+     "$numberInt": "30"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b217e606660657477963b9c"
+    },
+    "name": "Disguised Alpha",
+    "slug": "disguised-alpha",
+    "logo": "https://disguisedalpha.com/wp-content/uploads/2026/10/disguised-logo-3x.webp",
+    "website": "https://disguisedalpha.com/",
+    "affiliateUrl": "https://disguisedalpha.com/?coupon=bruce",
+    "tagline": "Third-party tested research peptides shipped from the US West Coast",
+    "about": "Disguised Alpha supplies research compounds for laboratory and in-vitro work, with a focus on clear product information, independent testing documentation and domestic fulfilment from the US West Coast. Its catalog covers a GLP collection, freeze-dried isolates, capsulated raws, research liquids and aerosol sprays.\n\nDisguised Alpha publishes a large COA library — 502 report records across 209 products from 8 laboratories, including ILS Laboratories, Chromate, Freedom Diagnostics, Gold Standard Analytics and Kovera Labs.\n\nUS orders usually arrive 1–3 business days after dispatch, and US orders over $250 ship free by FedEx 2-Day. It also ships to Puerto Rico, Canada, Germany, France, the United Kingdom and Australia.\n\nFor research use only. Note: Disguised Alpha asks visitors to create an account before browsing the full catalog.",
+    "offerNote": "",
+    "location": "Sheridan, WY (ships from the US West Coast)",
+    "country": "United States",
+    "shipsFrom": "US West Coast",
+    "shipsTo": [
+     "United States",
+     "Puerto Rico",
+     "Canada",
+     "Germany",
+     "France",
+     "United Kingdom",
+     "Australia"
+    ],
+    "productCount": {
+     "$numberInt": "209"
+    },
+    "grade": "",
+    "trendScore": {
+     "$numberInt": "0"
+    },
+    "trendNote": "Trustpilot page could not be read",
+    "review": "",
+    "pros": [],
+    "cons": [],
+    "score": {
+     "$numberInt": "0"
+    },
+    "deliveryTime": "1–3 business days",
+    "coaCount": {
+     "$numberInt": "502"
+    },
+    "testingLab": "ILS Laboratories, Chromate, Freedom Diagnostics, Gold Standard Analytics, Kovera Labs",
+    "paymentMethods": [
+     "Affirm"
+    ],
+    "links": {
+     "coa": "https://disguisedalpha.com/coa/",
+     "shipping": "https://disguisedalpha.com/shipping-policy/",
+     "returns": "https://disguisedalpha.com/returns/"
+    },
+    "rating": {
+     "$numberInt": "0"
+    },
+    "reviewCount": {
+     "$numberInt": "0"
+    },
+    "howToUse": [],
+    "beforeYouOrder": [],
+    "featured": false,
+    "sortOrder": {
+     "$numberInt": "0"
+    },
+    "active": true,
+    "clicks": {
+     "$numberInt": "0"
+    },
+    "reviewFaqs": [],
+    "reviewSeo": {
+     "title": "",
+     "description": "",
+     "keywords": "",
+     "ogImage": "",
+     "canonical": "",
+     "noindex": false
+    },
+    "faqs": [],
+    "seo": {
+     "title": "",
+     "description": "",
+     "keywords": "",
+     "ogImage": "",
+     "canonical": "",
+     "noindex": false
+    },
+    "createdAt": {
+     "$date": {
+      "$numberLong": "1797357153000"
+     }
+    },
+    "updatedAt": {
+     "$date": {
+      "$numberLong": "1797357600780"
+     }
+    },
+    "__v": {
+     "$numberInt": "0"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b2960189a45d54716ef3b20"
+    },
+    "name": "Eon Peptides",
+    "slug": "eon-peptides",
+    "logo": "https://eonpeptides.com/assets/img/eon-peptides-logo.png",
+    "website": "https://eonpeptides.com/",
+    "affiliateUrl": "https://eonpeptides.com/?utm_source=affiliate_marketing&code=BRUCE10",
+    "tagline": "Research peptides verified lot by lot, with a QR-linked COA on every vial",
+    "about": "Eon Peptides sells reference-grade research peptides and compounds, documented lot by lot. Its catalog of about 58 compounds covers peptide blends, GH secretagogues, copper peptides, GLP-receptor peptides, melanocortins, short regulatory peptides and small molecules such as NAD+.\n\nEach lot is tested by an independent ISO/IEC 17025 laboratory and gets its own certificate of analysis, linked by a QR code on the vial. Eon's COA library lists 204 certificates from labs including Freedom Diagnostics, Accurate Test Labs, pH Solutions and ILS Laboratories, covering identity (LC-MS), purity (HPLC) and net content, with endotoxin, heavy-metal and microbial screens on some lots.\n\nOrders cleared before 2 PM ET on business days ship the same day by FedEx, usually arriving 1–2 business days after dispatch. Standard shipping is $8.99, free on orders over $200. Eon ships within the United States.\n\nFor laboratory research use only.",
+    "offerNote": "",
+    "location": "Houston, TX",
+    "country": "United States",
+    "shipsFrom": "",
+    "shipsTo": [
+     "United States"
+    ],
+    "productCount": {
+     "$numberInt": "58"
+    },
+    "grade": "",
+    "trendScore": {
+     "$numberInt": "0"
+    },
+    "trendNote": "Trustpilot profile removed",
+    "review": "",
+    "pros": [],
+    "cons": [],
+    "score": {
+     "$numberInt": "0"
+    },
+    "deliveryTime": "1–2 business days",
+    "coaCount": {
+     "$numberInt": "204"
+    },
+    "testingLab": "Freedom Diagnostics, Accurate Test Labs, pH Solutions, ILS Laboratories",
+    "paymentMethods": [
+     "Visa",
+     "American Express",
+     "Apple Pay",
+     "Google Pay"
+    ],
+    "links": {
+     "coa": "https://eonpeptides.com/coa-library",
+     "shipping": "https://eonpeptides.com/shipping",
+     "returns": "https://eonpeptides.com/refund-policy"
+    },
+    "rating": {
+     "$numberInt": "0"
+    },
+    "reviewCount": {
+     "$numberInt": "0"
+    },
+    "howToUse": [],
+    "beforeYouOrder": [],
+    "featured": false,
+    "sortOrder": {
+     "$numberInt": "0"
+    },
+    "active": true,
+    "clicks": {
+     "$numberInt": "0"
+    },
+    "reviewFaqs": [],
+    "reviewSeo": {
+     "title": "",
+     "description": "",
+     "keywords": "",
+     "ogImage": "",
+     "canonical": "",
+     "noindex": false
+    },
+    "faqs": [],
+    "seo": {
+     "title": "",
+     "description": "",
+     "keywords": "",
+     "ogImage": "",
+     "canonical": "",
+     "noindex": false
+    },
+    "createdAt": {
+     "$date": {
+      "$numberLong": "1797873688732"
+     }
+    },
+    "updatedAt": {
+     "$date": {
+      "$numberLong": "1797873688732"
+     }
+    },
+    "__v": {
+     "$numberInt": "0"
+    }
+   }
+  ],
+  "coupons": [
+   {
+    "_id": {
+     "$oid": "6b1c72f83b62724a61455875"
+    },
+    "brand": {
+     "$oid": "6b1c72f83b62724a61455872"
+    },
+    "title": "10% off sitewide",
+    "code": "WELLCOME10",
+    "discountType": "percent",
+    "discountValue": {
+     "$numberInt": "10"
+    },
+    "discountText": "",
+    "appliesTo": "sitewide",
+    "description": "Enter WELLCOME10 at checkout.",
+    "terms": "",
+    "minOrder": "None published",
+    "combinable": "No",
+    "openTo": "All customers",
+    "url": "",
+    "expiresAt": null,
+    "isPrimary": true,
+    "exclusive": false,
+    "active": true,
+    "sortOrder": {
+     "$numberInt": "0"
+    },
+    "uses": {
+     "$numberInt": "0"
+    },
+    "verifiedAt": {
+     "$date": {
+      "$numberLong": "1797026552596"
+     }
+    },
+    "createdAt": {
+     "$date": {
+      "$numberLong": "1797026552597"
+     }
+    },
+    "updatedAt": {
+     "$date": {
+      "$numberLong": "1797026552597"
+     }
+    },
+    "__v": {
+     "$numberInt": "0"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b1c72f83b62724a61455878"
+    },
+    "brand": {
+     "$oid": "6b1c72f83b62724a61455872"
+    },
+    "title": "Free shipping on orders over $200",
+    "code": "",
+    "discountType": "text",
+    "discountValue": {
+     "$numberInt": "0"
+    },
+    "discountText": "Free ship",
+    "appliesTo": "other",
+    "description": "Applied automatically on orders over $200, no code needed.",
+    "terms": "",
+    "minOrder": "$200",
+    "combinable": "",
+    "openTo": "",
+    "url": "",
+    "expiresAt": null,
+    "isPrimary": false,
+    "exclusive": false,
+    "active": true,
+    "sortOrder": {
+     "$numberInt": "0"
+    },
+    "uses": {
+     "$numberInt": "0"
+    },
+    "verifiedAt": {
+     "$date": {
+      "$numberLong": "1797026552620"
+     }
+    },
+    "createdAt": {
+     "$date": {
+      "$numberLong": "1797026552621"
+     }
+    },
+    "updatedAt": {
+     "$date": {
+      "$numberLong": "1797026552621"
+     }
+    },
+    "__v": {
+     "$numberInt": "0"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b1c73e93b62724a614558b7"
+    },
+    "brand": {
+     "$oid": "6b1c73e93b62724a614558b4"
+    },
+    "title": "15% off sitewide",
+    "code": "BRUCE15",
+    "discountType": "percent",
+    "discountValue": {
+     "$numberInt": "15"
+    },
+    "discountText": "",
+    "appliesTo": "sitewide",
+    "description": "Enter BRUCE15 at checkout, or use the Get deal link to apply it automatically.",
+    "terms": "",
+    "minOrder": "None published",
+    "combinable": "No",
+    "openTo": "All customers",
+    "url": "",
+    "expiresAt": null,
+    "isPrimary": true,
+    "exclusive": false,
+    "active": true,
+    "sortOrder": {
+     "$numberInt": "0"
+    },
+    "uses": {
+     "$numberInt": "1"
+    },
+    "verifiedAt": {
+     "$date": {
+      "$numberLong": "1797026793684"
+     }
+    },
+    "createdAt": {
+     "$date": {
+      "$numberLong": "1797026793685"
+     }
+    },
+    "updatedAt": {
+     "$date": {
+      "$numberLong": "1797189145409"
+     }
+    },
+    "__v": {
+     "$numberInt": "0"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b1c73e93b62724a614558ba"
+    },
+    "brand": {
+     "$oid": "6b1c73e93b62724a614558b4"
+    },
+    "title": "Free shipping on orders $300+",
+    "code": "",
+    "discountType": "text",
+    "discountValue": {
+     "$numberInt": "0"
+    },
+    "discountText": "Free ship",
+    "appliesTo": "other",
+    "description": "Applied automatically on orders of $300 or more, no code needed.",
+    "terms": "",
+    "minOrder": "$300",
+    "combinable": "",
+    "openTo": "",
+    "url": "",
+    "expiresAt": null,
+    "isPrimary": false,
+    "exclusive": false,
+    "active": true,
+    "sortOrder": {
+     "$numberInt": "0"
+    },
+    "uses": {
+     "$numberInt": "0"
+    },
+    "verifiedAt": {
+     "$date": {
+      "$numberLong": "1797026793694"
+     }
+    },
+    "createdAt": {
+     "$date": {
+      "$numberLong": "1797026793694"
+     }
+    },
+    "updatedAt": {
+     "$date": {
+      "$numberLong": "1797026793694"
+     }
+    },
+    "__v": {
+     "$numberInt": "0"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b1da3e16c45a8c5fdc0bd13"
+    },
+    "brand": {
+     "$oid": "6b1da3e16c45a8c5fdc0bd10"
+    },
+    "title": "60% off everything (holiday sale)",
+    "code": "",
+    "discountType": "percent",
+    "discountValue": {
+     "$numberInt": "60"
+    },
+    "discountText": "",
+    "appliesTo": "sitewide",
+    "description": "Holiday sale applied automatically, no code needed. Sprays excluded.",
+    "terms": "Sprays excluded. One code per order.",
+    "minOrder": "None published",
+    "combinable": "No",
+    "openTo": "All customers",
+    "url": "",
+    "expiresAt": null,
+    "isPrimary": false,
+    "exclusive": false,
+    "active": true,
+    "sortOrder": {
+     "$numberInt": "0"
+    },
+    "uses": {
+     "$numberInt": "0"
+    },
+    "verifiedAt": {
+     "$date": {
+      "$numberLong": "1797104609118"
+     }
+    },
+    "createdAt": {
+     "$date": {
+      "$numberLong": "1797104609119"
+     }
+    },
+    "updatedAt": {
+     "$date": {
+      "$numberLong": "1797104750342"
+     }
+    },
+    "__v": {
+     "$numberInt": "0"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b1da3e16c45a8c5fdc0bd16"
+    },
+    "brand": {
+     "$oid": "6b1da3e16c45a8c5fdc0bd10"
+    },
+    "title": "Free shipping on orders over $250",
+    "code": "",
+    "discountType": "text",
+    "discountValue": {
+     "$numberInt": "0"
+    },
+    "discountText": "Free ship",
+    "appliesTo": "other",
+    "description": "Free U.S. shipping on orders over $250, no code needed.",
+    "terms": "",
+    "minOrder": "$250",
+    "combinable": "",
+    "openTo": "",
+    "url": "",
+    "expiresAt": null,
+    "isPrimary": false,
+    "exclusive": false,
+    "active": true,
+    "sortOrder": {
+     "$numberInt": "0"
+    },
+    "uses": {
+     "$numberInt": "0"
+    },
+    "verifiedAt": {
+     "$date": {
+      "$numberLong": "1797104609134"
+     }
+    },
+    "createdAt": {
+     "$date": {
+      "$numberLong": "1797104609135"
+     }
+    },
+    "updatedAt": {
+     "$date": {
+      "$numberLong": "1797104609135"
+     }
+    },
+    "__v": {
+     "$numberInt": "0"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b1da3e16c45a8c5fdc0bd19"
+    },
+    "brand": {
+     "$oid": "6b1da3e16c45a8c5fdc0bd10"
+    },
+    "title": "20% off for military and first responders",
+    "code": "",
+    "discountType": "percent",
+    "discountValue": {
+     "$numberInt": "20"
+    },
+    "discountText": "",
+    "appliesTo": "other",
+    "description": "Verify your status on their military discount page to get 20% off every order.",
+    "terms": "",
+    "minOrder": "",
+    "combinable": "",
+    "openTo": "Military and first responders",
+    "url": "",
+    "expiresAt": null,
+    "isPrimary": false,
+    "exclusive": false,
+    "active": true,
+    "sortOrder": {
+     "$numberInt": "0"
+    },
+    "uses": {
+     "$numberInt": "0"
+    },
+    "verifiedAt": {
+     "$date": {
+      "$numberLong": "1797104609140"
+     }
+    },
+    "createdAt": {
+     "$date": {
+      "$numberLong": "1797104609140"
+     }
+    },
+    "updatedAt": {
+     "$date": {
+      "$numberLong": "1797104609140"
+     }
+    },
+    "__v": {
+     "$numberInt": "0"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b1da46e339c8a0f3d5fd364"
+    },
+    "brand": {
+     "$oid": "6b1da3e16c45a8c5fdc0bd10"
+    },
+    "title": "10% off sitewide with code BRUCE",
+    "code": "BRUCE",
+    "discountType": "percent",
+    "discountValue": {
+     "$numberInt": "10"
+    },
+    "discountText": "",
+    "appliesTo": "sitewide",
+    "description": "Our exclusive code: enter BRUCE at checkout for 10% off your order.",
+    "terms": "",
+    "minOrder": "",
+    "combinable": "One code per order",
+    "openTo": "All customers",
+    "url": "",
+    "expiresAt": null,
+    "isPrimary": true,
+    "exclusive": true,
+    "active": true,
+    "sortOrder": {
+     "$numberInt": "-1"
+    },
+    "uses": {
+     "$numberInt": "0"
+    },
+    "verifiedAt": {
+     "$date": {
+      "$numberLong": "1797105105941"
+     }
+    },
+    "createdAt": {
+     "$date": {
+      "$numberLong": "1797104750351"
+     }
+    },
+    "updatedAt": {
+     "$date": {
+      "$numberLong": "1797105105951"
+     }
+    },
+    "__v": {
+     "$numberInt": "0"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b204bb3871466886271fe47"
+    },
+    "brand": {
+     "$oid": "6b204bb3871466886271fe42"
+    },
+    "title": "Free shipping on orders $200+",
+    "code": "",
+    "discountType": "text",
+    "discountValue": {
+     "$numberInt": "0"
+    },
+    "discountText": "Free shipping",
+    "appliesTo": "sitewide",
+    "description": "",
+    "terms": "",
+    "minOrder": "$200",
+    "combinable": "",
+    "openTo": "",
+    "url": "",
+    "expiresAt": null,
+    "verifiedAt": {
+     "$date": {
+      "$numberLong": "1797278643443"
+     }
+    },
+    "isPrimary": false,
+    "exclusive": false,
+    "active": true,
+    "sortOrder": {
+     "$numberInt": "1"
+    },
+    "uses": {
+     "$numberInt": "0"
+    },
+    "createdAt": {
+     "$date": {
+      "$numberLong": "1797278643447"
+     }
+    },
+    "updatedAt": {
+     "$date": {
+      "$numberLong": "1797279524648"
+     }
+    },
+    "__v": {
+     "$numberInt": "0"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b204bb3871466886271fe4f"
+    },
+    "brand": {
+     "$oid": "6b204bb3871466886271fe4a"
+    },
+    "title": "Free standard shipping on US orders over $200",
+    "code": "",
+    "discountType": "text",
+    "discountValue": {
+     "$numberInt": "0"
+    },
+    "discountText": "Free shipping",
+    "appliesTo": "sitewide",
+    "description": "",
+    "terms": "",
+    "minOrder": "$200",
+    "combinable": "",
+    "openTo": "",
+    "url": "",
+    "expiresAt": null,
+    "verifiedAt": {
+     "$date": {
+      "$numberLong": "1797278643510"
+     }
+    },
+    "isPrimary": false,
+    "exclusive": false,
+    "active": true,
+    "sortOrder": {
+     "$numberInt": "1"
+    },
+    "uses": {
+     "$numberInt": "0"
+    },
+    "createdAt": {
+     "$date": {
+      "$numberLong": "1797278643514"
+     }
+    },
+    "updatedAt": {
+     "$date": {
+      "$numberLong": "1797279524634"
+     }
+    },
+    "__v": {
+     "$numberInt": "0"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b204bb3871466886271fe57"
+    },
+    "brand": {
+     "$oid": "6b204bb3871466886271fe52"
+    },
+    "title": "Free standard shipping on orders over $100",
+    "code": "",
+    "discountType": "text",
+    "discountValue": {
+     "$numberInt": "0"
+    },
+    "discountText": "Free shipping",
+    "appliesTo": "sitewide",
+    "description": "",
+    "terms": "",
+    "minOrder": "$100",
+    "combinable": "",
+    "openTo": "",
+    "url": "",
+    "expiresAt": null,
+    "verifiedAt": {
+     "$date": {
+      "$numberLong": "1797278643536"
+     }
+    },
+    "isPrimary": false,
+    "exclusive": false,
+    "active": true,
+    "sortOrder": {
+     "$numberInt": "1"
+    },
+    "uses": {
+     "$numberInt": "0"
+    },
+    "createdAt": {
+     "$date": {
+      "$numberLong": "1797278643540"
+     }
+    },
+    "updatedAt": {
+     "$date": {
+      "$numberLong": "1797279524616"
+     }
+    },
+    "__v": {
+     "$numberInt": "0"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b204bb3871466886271fe5f"
+    },
+    "brand": {
+     "$oid": "6b204bb3871466886271fe5a"
+    },
+    "title": "Free ground shipping on US orders over $150",
+    "code": "",
+    "discountType": "text",
+    "discountValue": {
+     "$numberInt": "0"
+    },
+    "discountText": "Free shipping",
+    "appliesTo": "sitewide",
+    "description": "",
+    "terms": "",
+    "minOrder": "$150",
+    "combinable": "",
+    "openTo": "",
+    "url": "",
+    "expiresAt": null,
+    "verifiedAt": {
+     "$date": {
+      "$numberLong": "1797278643558"
+     }
+    },
+    "isPrimary": false,
+    "exclusive": false,
+    "active": true,
+    "sortOrder": {
+     "$numberInt": "1"
+    },
+    "uses": {
+     "$numberInt": "0"
+    },
+    "createdAt": {
+     "$date": {
+      "$numberLong": "1797278643561"
+     }
+    },
+    "updatedAt": {
+     "$date": {
+      "$numberLong": "1797279524598"
+     }
+    },
+    "__v": {
+     "$numberInt": "0"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b204f248714668862720001"
+    },
+    "brand": {
+     "$oid": "6b204bb3871466886271fe5a"
+    },
+    "title": "Glow Peptides promo code",
+    "code": "PEPTIDEGRADING",
+    "discountType": "text",
+    "discountValue": {
+     "$numberInt": "0"
+    },
+    "discountText": "Promo code",
+    "appliesTo": "sitewide",
+    "description": "Enter PEPTIDEGRADING at checkout on Glow Peptides. The discount is applied by Glow Peptides; check your order summary before paying.",
+    "terms": "",
+    "minOrder": "",
+    "combinable": "",
+    "openTo": "",
+    "url": "",
+    "expiresAt": null,
+    "verifiedAt": {
+     "$date": {
+      "$numberLong": "1797279524600"
+     }
+    },
+    "isPrimary": true,
+    "exclusive": false,
+    "active": true,
+    "sortOrder": {
+     "$numberInt": "0"
+    },
+    "uses": {
+     "$numberInt": "0"
+    },
+    "createdAt": {
+     "$date": {
+      "$numberLong": "1797279524604"
+     }
+    },
+    "updatedAt": {
+     "$date": {
+      "$numberLong": "1797279524604"
+     }
+    },
+    "__v": {
+     "$numberInt": "0"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b204f24871466886272000a"
+    },
+    "brand": {
+     "$oid": "6b204bb3871466886271fe52"
+    },
+    "title": "Amino Club promo code",
+    "code": "PEPGRADING",
+    "discountType": "text",
+    "discountValue": {
+     "$numberInt": "0"
+    },
+    "discountText": "Promo code",
+    "appliesTo": "sitewide",
+    "description": "Enter PEPGRADING at checkout on Amino Club. The discount is applied by Amino Club; check your order summary before paying.",
+    "terms": "",
+    "minOrder": "",
+    "combinable": "",
+    "openTo": "",
+    "url": "",
+    "expiresAt": null,
+    "verifiedAt": {
+     "$date": {
+      "$numberLong": "1797279524618"
+     }
+    },
+    "isPrimary": true,
+    "exclusive": false,
+    "active": true,
+    "sortOrder": {
+     "$numberInt": "0"
+    },
+    "uses": {
+     "$numberInt": "0"
+    },
+    "createdAt": {
+     "$date": {
+      "$numberLong": "1797279524623"
+     }
+    },
+    "updatedAt": {
+     "$date": {
+      "$numberLong": "1797279524623"
+     }
+    },
+    "__v": {
+     "$numberInt": "0"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b204f248714668862720013"
+    },
+    "brand": {
+     "$oid": "6b204bb3871466886271fe4a"
+    },
+    "title": "Evolve Peptides promo code",
+    "code": "PEPTIDEGRADING",
+    "discountType": "text",
+    "discountValue": {
+     "$numberInt": "0"
+    },
+    "discountText": "Promo code",
+    "appliesTo": "sitewide",
+    "description": "Enter PEPTIDEGRADING at checkout on Evolve Peptides. The discount is applied by Evolve Peptides; check your order summary before paying.",
+    "terms": "",
+    "minOrder": "",
+    "combinable": "",
+    "openTo": "",
+    "url": "",
+    "expiresAt": null,
+    "verifiedAt": {
+     "$date": {
+      "$numberLong": "1797279524637"
+     }
+    },
+    "isPrimary": true,
+    "exclusive": false,
+    "active": true,
+    "sortOrder": {
+     "$numberInt": "0"
+    },
+    "uses": {
+     "$numberInt": "0"
+    },
+    "createdAt": {
+     "$date": {
+      "$numberLong": "1797279524639"
+     }
+    },
+    "updatedAt": {
+     "$date": {
+      "$numberLong": "1797279524639"
+     }
+    },
+    "__v": {
+     "$numberInt": "0"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b204f24871466886272001c"
+    },
+    "brand": {
+     "$oid": "6b204bb3871466886271fe42"
+    },
+    "title": "HLX Labs promo code",
+    "code": "peptidegrading",
+    "discountType": "text",
+    "discountValue": {
+     "$numberInt": "0"
+    },
+    "discountText": "Promo code",
+    "appliesTo": "sitewide",
+    "description": "Enter peptidegrading at checkout on HLX Labs. The discount is applied by HLX Labs; check your order summary before paying.",
+    "terms": "",
+    "minOrder": "",
+    "combinable": "",
+    "openTo": "",
+    "url": "",
+    "expiresAt": null,
+    "verifiedAt": {
+     "$date": {
+      "$numberLong": "1797279524649"
+     }
+    },
+    "isPrimary": true,
+    "exclusive": false,
+    "active": true,
+    "sortOrder": {
+     "$numberInt": "0"
+    },
+    "uses": {
+     "$numberInt": "0"
+    },
+    "createdAt": {
+     "$date": {
+      "$numberLong": "1797279524652"
+     }
+    },
+    "updatedAt": {
+     "$date": {
+      "$numberLong": "1797279524652"
+     }
+    },
+    "__v": {
+     "$numberInt": "0"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b205351245b75ba8e2719f7"
+    },
+    "brand": {
+     "$oid": "6b204bb3871466886271fe42"
+    },
+    "title": "25% off one order (Discord code)",
+    "code": "DISCORD",
+    "discountType": "percent",
+    "discountValue": {
+     "$numberInt": "25"
+    },
+    "discountText": "",
+    "appliesTo": "sitewide",
+    "description": "Advertised on HLX Labs’ own site. One order per customer; cannot be combined with other offers.",
+    "terms": "",
+    "minOrder": "",
+    "combinable": "",
+    "openTo": "",
+    "url": "",
+    "expiresAt": null,
+    "verifiedAt": {
+     "$date": {
+      "$numberLong": "1797280593617"
+     }
+    },
+    "isPrimary": false,
+    "exclusive": false,
+    "active": true,
+    "sortOrder": {
+     "$numberInt": "1"
+    },
+    "uses": {
+     "$numberInt": "0"
+    },
+    "createdAt": {
+     "$date": {
+      "$numberLong": "1797280593622"
+     }
+    },
+    "updatedAt": {
+     "$date": {
+      "$numberLong": "1797280593622"
+     }
+    },
+    "__v": {
+     "$numberInt": "0"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b205351245b75ba8e271a00"
+    },
+    "brand": {
+     "$oid": "6b204bb3871466886271fe5a"
+    },
+    "title": "15% off — December holiday code",
+    "code": "HOLIDAY15",
+    "discountType": "percent",
+    "discountValue": {
+     "$numberInt": "15"
+    },
+    "discountText": "",
+    "appliesTo": "sitewide",
+    "description": "Advertised in Glow Peptides’ site banner as running all December.",
+    "terms": "",
+    "minOrder": "",
+    "combinable": "",
+    "openTo": "",
+    "url": "",
+    "expiresAt": {
+     "$date": {
+      "$numberLong": "1798740000000"
+     }
+    },
+    "verifiedAt": {
+     "$date": {
+      "$numberLong": "1797280593640"
+     }
+    },
+    "isPrimary": false,
+    "exclusive": false,
+    "active": true,
+    "sortOrder": {
+     "$numberInt": "1"
+    },
+    "uses": {
+     "$numberInt": "0"
+    },
+    "createdAt": {
+     "$date": {
+      "$numberLong": "1797280593644"
+     }
+    },
+    "updatedAt": {
+     "$date": {
+      "$numberLong": "1797282162406"
+     }
+    },
+    "__v": {
+     "$numberInt": "0"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b217e616660657477963ba1"
+    },
+    "brand": {
+     "$oid": "6b217e606660657477963b9c"
+    },
+    "title": "10% off with code BRUCE",
+    "code": "BRUCE",
+    "discountType": "percent",
+    "discountValue": {
+     "$numberInt": "10"
+    },
+    "discountText": "",
+    "appliesTo": "sitewide",
+    "description": "Enter BRUCE at checkout on Disguised Alpha. Coupon terms apply and offers may not combine with other sales.",
+    "terms": "",
+    "minOrder": "",
+    "combinable": "",
+    "openTo": "",
+    "url": "",
+    "expiresAt": null,
+    "verifiedAt": {
+     "$date": {
+      "$numberLong": "1797357153059"
+     }
+    },
+    "isPrimary": true,
+    "exclusive": false,
+    "active": true,
+    "sortOrder": {
+     "$numberInt": "0"
+    },
+    "uses": {
+     "$numberInt": "0"
+    },
+    "createdAt": {
+     "$date": {
+      "$numberLong": "1797357153069"
+     }
+    },
+    "updatedAt": {
+     "$date": {
+      "$numberLong": "1797357153069"
+     }
+    },
+    "__v": {
+     "$numberInt": "0"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b217e616660657477963ba4"
+    },
+    "brand": {
+     "$oid": "6b217e606660657477963b9c"
+    },
+    "title": "Free FedEx 2-Day shipping on US orders over $250",
+    "code": "",
+    "discountType": "text",
+    "discountValue": {
+     "$numberInt": "0"
+    },
+    "discountText": "Free shipping",
+    "appliesTo": "sitewide",
+    "description": "US orders over $250 ship free by FedEx 2-Day (also available for Puerto Rico).",
+    "terms": "",
+    "minOrder": "$250",
+    "combinable": "",
+    "openTo": "",
+    "url": "",
+    "expiresAt": null,
+    "verifiedAt": {
+     "$date": {
+      "$numberLong": "1797357153105"
+     }
+    },
+    "isPrimary": false,
+    "exclusive": false,
+    "active": true,
+    "sortOrder": {
+     "$numberInt": "1"
+    },
+    "uses": {
+     "$numberInt": "0"
+    },
+    "createdAt": {
+     "$date": {
+      "$numberLong": "1797357153112"
+     }
+    },
+    "updatedAt": {
+     "$date": {
+      "$numberLong": "1797357153112"
+     }
+    },
+    "__v": {
+     "$numberInt": "0"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b219ebe16776be3a26f0b4b"
+    },
+    "brand": {
+     "$oid": "6b217e606660657477963b9c"
+    },
+    "title": "Winter Clearout: 20% off sitewide, 30% off GLPs",
+    "code": "XMAS",
+    "discountType": "percent",
+    "discountValue": {
+     "$numberInt": "20"
+    },
+    "discountText": "",
+    "appliesTo": "sitewide",
+    "description": "Disguised Alpha’s Winter Clearout: code XMAS takes 20% off sitewide and 30% off GLP products. Select items are excluded and it may not combine with other codes.",
+    "terms": "Select items excluded. One code per order; may not combine with other offers.",
+    "minOrder": "",
+    "combinable": "",
+    "openTo": "",
+    "url": "",
+    "expiresAt": {
+     "$date": {
+      "$numberLong": "1797879540000"
+     }
+    },
+    "verifiedAt": {
+     "$date": {
+      "$numberLong": "1797365465226"
+     }
+    },
+    "isPrimary": false,
+    "exclusive": false,
+    "active": true,
+    "sortOrder": {
+     "$numberInt": "1"
+    },
+    "uses": {
+     "$numberInt": "0"
+    },
+    "createdAt": {
+     "$date": {
+      "$numberLong": "1797365438111"
+     }
+    },
+    "updatedAt": {
+     "$date": {
+      "$numberLong": "1797365465231"
+     }
+    },
+    "__v": {
+     "$numberInt": "0"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b2960189a45d54716ef3b25"
+    },
+    "brand": {
+     "$oid": "6b2960189a45d54716ef3b20"
+    },
+    "title": "Eon Peptides promo code BRUCE10",
+    "code": "BRUCE10",
+    "discountType": "text",
+    "discountValue": {
+     "$numberInt": "0"
+    },
+    "discountText": "Promo code",
+    "appliesTo": "sitewide",
+    "description": "Enter BRUCE10 at checkout on Eon Peptides. The discount is applied by Eon Peptides; check your order summary before paying.",
+    "terms": "",
+    "minOrder": "",
+    "combinable": "",
+    "openTo": "",
+    "url": "",
+    "expiresAt": null,
+    "verifiedAt": {
+     "$date": {
+      "$numberLong": "1797873688815"
+     }
+    },
+    "isPrimary": true,
+    "exclusive": false,
+    "active": true,
+    "sortOrder": {
+     "$numberInt": "0"
+    },
+    "uses": {
+     "$numberInt": "0"
+    },
+    "createdAt": {
+     "$date": {
+      "$numberLong": "1797873688823"
+     }
+    },
+    "updatedAt": {
+     "$date": {
+      "$numberLong": "1797873688823"
+     }
+    },
+    "__v": {
+     "$numberInt": "0"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b2960189a45d54716ef3b28"
+    },
+    "brand": {
+     "$oid": "6b2960189a45d54716ef3b20"
+    },
+    "title": "Free standard shipping on orders over $200",
+    "code": "",
+    "discountType": "text",
+    "discountValue": {
+     "$numberInt": "0"
+    },
+    "discountText": "Free shipping",
+    "appliesTo": "sitewide",
+    "description": "Free FedEx standard shipping on US orders over $200 (before taxes, after discounts). Otherwise $8.99.",
+    "terms": "",
+    "minOrder": "$200",
+    "combinable": "",
+    "openTo": "",
+    "url": "",
+    "expiresAt": null,
+    "verifiedAt": {
+     "$date": {
+      "$numberLong": "1797873688839"
+     }
+    },
+    "isPrimary": false,
+    "exclusive": false,
+    "active": true,
+    "sortOrder": {
+     "$numberInt": "1"
+    },
+    "uses": {
+     "$numberInt": "0"
+    },
+    "createdAt": {
+     "$date": {
+      "$numberLong": "1797873688844"
+     }
+    },
+    "updatedAt": {
+     "$date": {
+      "$numberLong": "1797873688844"
+     }
+    },
+    "__v": {
+     "$numberInt": "0"
+    }
+   }
+  ],
+  "peptides": [
+   {
+    "_id": {
+     "$oid": "6b1db43f1d5a73436587cdad"
+    },
+    "name": "BPC-157",
+    "aka": "Body Protection Compound-157",
+    "image": "",
+    "tagline": "A 15-amino-acid peptide fragment widely studied in tissue-repair and gut research.",
+    "about": "",
+    "benefits": [
+     "Healing & Recovery",
+     "Tissue Repair",
+     "Gut Health"
+    ],
+    "intake": [
+     "Injection",
+     "Oral"
+    ],
+    "forms": [
+     "Vial",
+     "Tablet"
+    ],
+    "coaCount": {
+     "$numberInt": "0"
+    },
+    "listings": [
+     {
+      "brand": {
+       "$oid": "6b1c72f83b62724a61455872"
+      },
+      "size": "5mg",
+      "mg": {
+       "$numberInt": "5"
+      },
+      "price": {
+       "$numberDouble": "27.99"
+      },
+      "url": "https://www.biologixlabsresearch.com/shop/bpc-157",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b1db43f1d5a73436587cdae"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b1c72f83b62724a61455872"
+      },
+      "size": "10mg",
+      "mg": {
+       "$numberInt": "10"
+      },
+      "price": {
+       "$numberDouble": "41.99"
+      },
+      "url": "https://www.biologixlabsresearch.com/shop/bpc-157",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b1db43f1d5a73436587cdaf"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b1c72f83b62724a61455872"
+      },
+      "size": "20mg",
+      "mg": {
+       "$numberInt": "20"
+      },
+      "price": {
+       "$numberDouble": "69.99"
+      },
+      "url": "https://www.biologixlabsresearch.com/shop/bpc-157",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b1db43f1d5a73436587cdb0"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b1c72f83b62724a61455872"
+      },
+      "size": "500mcg x 100 tablets",
+      "mg": {
+       "$numberInt": "50"
+      },
+      "price": {
+       "$numberDouble": "99.99"
+      },
+      "url": "https://www.biologixlabsresearch.com/shop/bpc-157",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b1db43f1d5a73436587cdb1"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b1da3e16c45a8c5fdc0bd10"
+      },
+      "size": "10mg",
+      "mg": {
+       "$numberInt": "10"
+      },
+      "price": {
+       "$numberDouble": "49.99"
+      },
+      "url": "https://synthesispeptides.co/products/bpc-157",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b1db43f1d5a73436587cdb2"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b1c73e93b62724a614558b4"
+      },
+      "size": "10mg",
+      "mg": {
+       "$numberInt": "10"
+      },
+      "price": {
+       "$numberInt": "80"
+      },
+      "url": "https://www.americanpeptides.us/products/bpc-157",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b1db43f1d5a73436587cdb3"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b204bb3871466886271fe4a"
+      },
+      "size": "5mg",
+      "mg": {
+       "$numberInt": "5"
+      },
+      "price": {
+       "$numberDouble": "35.9"
+      },
+      "url": "https://www.evolvepeptides.com/product/bpc-157-5-mg/",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b204bb3871466886271fe71"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b204bb3871466886271fe4a"
+      },
+      "size": "10mg",
+      "mg": {
+       "$numberInt": "10"
+      },
+      "price": {
+       "$numberDouble": "49.9"
+      },
+      "url": "https://www.evolvepeptides.com/product/bpc-157-10-mg/",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b204bb3871466886271fe72"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b204bb3871466886271fe4a"
+      },
+      "size": "15mg",
+      "mg": {
+       "$numberInt": "15"
+      },
+      "price": {
+       "$numberDouble": "58.9"
+      },
+      "url": "https://www.evolvepeptides.com/product/bpc-157-15/",
+      "inStock": false,
+      "_id": {
+       "$oid": "6b204bb3871466886271fe73"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b204bb3871466886271fe4a"
+      },
+      "size": "20mg",
+      "mg": {
+       "$numberInt": "20"
+      },
+      "price": {
+       "$numberDouble": "76.9"
+      },
+      "url": "https://www.evolvepeptides.com/product/bpc-157-20-mg/",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b204bb3871466886271fe74"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b204bb3871466886271fe5a"
+      },
+      "size": "10mg",
+      "mg": {
+       "$numberInt": "10"
+      },
+      "price": {
+       "$numberDouble": "64.99"
+      },
+      "url": "https://glowpeptides.com/products/bpc-157",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b204bb3871466886271fe75"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b204bb3871466886271fe52"
+      },
+      "size": "10mg",
+      "mg": {
+       "$numberInt": "10"
+      },
+      "price": {
+       "$numberDouble": "39.99"
+      },
+      "url": "https://www.aminoclub.com/us/products/bpc-157",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b204bb3871466886271fe76"
+      }
+     }
+    ],
+    "featured": true,
+    "sortOrder": {
+     "$numberInt": "1"
+    },
+    "active": true,
+    "faqs": [],
+    "seo": {
+     "title": "",
+     "description": "",
+     "keywords": "",
+     "ogImage": "",
+     "canonical": "",
+     "noindex": false
+    },
+    "slug": "bpc-157",
+    "createdAt": {
+     "$date": {
+      "$numberLong": "1797108799191"
+     }
+    },
+    "updatedAt": {
+     "$date": {
+      "$numberLong": "1797278643607"
+     }
+    },
+    "__v": {
+     "$numberInt": "1"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b1db43f1d5a73436587cdb6"
+    },
+    "name": "Tirzepatide",
+    "aka": "LY3298176",
+    "image": "",
+    "tagline": "A dual GIP and GLP-1 receptor agonist studied in metabolic research.",
+    "about": "",
+    "benefits": [
+     "Metabolic Health",
+     "Weight Management",
+     "GLP-1 / GIP Agonist"
+    ],
+    "intake": [
+     "Injection"
+    ],
+    "forms": [
+     "Vial"
+    ],
+    "coaCount": {
+     "$numberInt": "0"
+    },
+    "listings": [
+     {
+      "brand": {
+       "$oid": "6b1c72f83b62724a61455872"
+      },
+      "size": "5mg",
+      "mg": {
+       "$numberInt": "5"
+      },
+      "price": {
+       "$numberDouble": "24.99"
+      },
+      "url": "https://www.biologixlabsresearch.com/shop/glp-2t",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b1db43f1d5a73436587cdb7"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b1c72f83b62724a61455872"
+      },
+      "size": "10mg",
+      "mg": {
+       "$numberInt": "10"
+      },
+      "price": {
+       "$numberDouble": "34.99"
+      },
+      "url": "https://www.biologixlabsresearch.com/shop/glp-2t",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b1db43f1d5a73436587cdb8"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b1c72f83b62724a61455872"
+      },
+      "size": "20mg",
+      "mg": {
+       "$numberInt": "20"
+      },
+      "price": {
+       "$numberDouble": "59.99"
+      },
+      "url": "https://www.biologixlabsresearch.com/shop/glp-2t",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b1db43f1d5a73436587cdb9"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b1c72f83b62724a61455872"
+      },
+      "size": "30mg",
+      "mg": {
+       "$numberInt": "30"
+      },
+      "price": {
+       "$numberDouble": "84.99"
+      },
+      "url": "https://www.biologixlabsresearch.com/shop/glp-2t",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b1db43f1d5a73436587cdba"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b1da3e16c45a8c5fdc0bd10"
+      },
+      "size": "10mg",
+      "mg": {
+       "$numberInt": "10"
+      },
+      "price": {
+       "$numberDouble": "59.99"
+      },
+      "url": "https://synthesispeptides.co/products/syn-2tz",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b1db43f1d5a73436587cdbb"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b1da3e16c45a8c5fdc0bd10"
+      },
+      "size": "30mg",
+      "mg": {
+       "$numberInt": "30"
+      },
+      "price": {
+       "$numberDouble": "119.99"
+      },
+      "url": "https://synthesispeptides.co/products/syn-2tz",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b1db43f1d5a73436587cdbc"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b1da3e16c45a8c5fdc0bd10"
+      },
+      "size": "60mg",
+      "mg": {
+       "$numberInt": "60"
+      },
+      "price": {
+       "$numberDouble": "199.99"
+      },
+      "url": "https://synthesispeptides.co/products/syn-2tz",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b1db43f1d5a73436587cdbd"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b204bb3871466886271fe4a"
+      },
+      "size": "5mg",
+      "mg": {
+       "$numberInt": "5"
+      },
+      "price": {
+       "$numberDouble": "67.9"
+      },
+      "url": "https://www.evolvepeptides.com/product/tirzepatide-5-mg/",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b204bb3871466886271feb8"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b204bb3871466886271fe4a"
+      },
+      "size": "10mg",
+      "mg": {
+       "$numberInt": "10"
+      },
+      "price": {
+       "$numberDouble": "107.9"
+      },
+      "url": "https://www.evolvepeptides.com/product/tirzepatide-10-mg/",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b204bb3871466886271feb9"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b204bb3871466886271fe4a"
+      },
+      "size": "15mg",
+      "mg": {
+       "$numberInt": "15"
+      },
+      "price": {
+       "$numberDouble": "134.9"
+      },
+      "url": "https://www.evolvepeptides.com/product/tirzepatide-15-mg/",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b204bb3871466886271feba"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b204bb3871466886271fe4a"
+      },
+      "size": "20mg",
+      "mg": {
+       "$numberInt": "20"
+      },
+      "price": {
+       "$numberDouble": "161.9"
+      },
+      "url": "https://www.evolvepeptides.com/product/tirzepatide-20-mg/",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b204bb3871466886271febb"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b204bb3871466886271fe4a"
+      },
+      "size": "30mg",
+      "mg": {
+       "$numberInt": "30"
+      },
+      "price": {
+       "$numberDouble": "206.9"
+      },
+      "url": "https://www.evolvepeptides.com/product/tirzepatide-30-mg/",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b204bb3871466886271febc"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b204bb3871466886271fe4a"
+      },
+      "size": "60mg",
+      "mg": {
+       "$numberInt": "60"
+      },
+      "price": {
+       "$numberDouble": "350.9"
+      },
+      "url": "https://www.evolvepeptides.com/product/tirzepatide-60-mg/",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b204bb3871466886271febd"
+      }
+     }
+    ],
+    "featured": true,
+    "sortOrder": {
+     "$numberInt": "2"
+    },
+    "active": true,
+    "faqs": [],
+    "seo": {
+     "title": "",
+     "description": "",
+     "keywords": "",
+     "ogImage": "",
+     "canonical": "",
+     "noindex": false
+    },
+    "slug": "tirzepatide",
+    "createdAt": {
+     "$date": {
+      "$numberLong": "1797108799207"
+     }
+    },
+    "updatedAt": {
+     "$date": {
+      "$numberLong": "1797278643674"
+     }
+    },
+    "__v": {
+     "$numberInt": "1"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b1db43f1d5a73436587cdc0"
+    },
+    "name": "Retatrutide",
+    "aka": "LY3437943",
+    "image": "",
+    "tagline": "A triple GIP, GLP-1 and glucagon receptor agonist in metabolic research.",
+    "about": "",
+    "benefits": [
+     "Metabolic Health",
+     "Weight Management",
+     "Triple Agonist"
+    ],
+    "intake": [
+     "Injection"
+    ],
+    "forms": [
+     "Vial"
+    ],
+    "coaCount": {
+     "$numberInt": "0"
+    },
+    "listings": [
+     {
+      "brand": {
+       "$oid": "6b1c72f83b62724a61455872"
+      },
+      "size": "5mg",
+      "mg": {
+       "$numberInt": "5"
+      },
+      "price": {
+       "$numberDouble": "37.99"
+      },
+      "url": "https://www.biologixlabsresearch.com/shop/retatrutide",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b1db43f1d5a73436587cdc1"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b1c72f83b62724a61455872"
+      },
+      "size": "10mg",
+      "mg": {
+       "$numberInt": "10"
+      },
+      "price": {
+       "$numberDouble": "74.99"
+      },
+      "url": "https://www.biologixlabsresearch.com/shop/retatrutide",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b1db43f1d5a73436587cdc2"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b1c72f83b62724a61455872"
+      },
+      "size": "20mg",
+      "mg": {
+       "$numberInt": "20"
+      },
+      "price": {
+       "$numberDouble": "129.99"
+      },
+      "url": "https://www.biologixlabsresearch.com/shop/retatrutide",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b1db43f1d5a73436587cdc3"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b1c72f83b62724a61455872"
+      },
+      "size": "30mg",
+      "mg": {
+       "$numberInt": "30"
+      },
+      "price": {
+       "$numberDouble": "164.99"
+      },
+      "url": "https://www.biologixlabsresearch.com/shop/retatrutide",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b1db43f1d5a73436587cdc4"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b1da3e16c45a8c5fdc0bd10"
+      },
+      "size": "10mg",
+      "mg": {
+       "$numberInt": "10"
+      },
+      "price": {
+       "$numberDouble": "89.99"
+      },
+      "url": "https://synthesispeptides.co/products/syn-3rt",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b1db43f1d5a73436587cdc5"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b1da3e16c45a8c5fdc0bd10"
+      },
+      "size": "20mg",
+      "mg": {
+       "$numberInt": "20"
+      },
+      "price": {
+       "$numberDouble": "139.99"
+      },
+      "url": "https://synthesispeptides.co/products/syn-3rt",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b1db43f1d5a73436587cdc6"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b1da3e16c45a8c5fdc0bd10"
+      },
+      "size": "40mg",
+      "mg": {
+       "$numberInt": "40"
+      },
+      "price": {
+       "$numberDouble": "229.99"
+      },
+      "url": "https://synthesispeptides.co/products/syn-3rt",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b1db43f1d5a73436587cdc7"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b204bb3871466886271fe4a"
+      },
+      "size": "5mg",
+      "mg": {
+       "$numberInt": "5"
+      },
+      "price": {
+       "$numberDouble": "64.9"
+      },
+      "url": "https://www.evolvepeptides.com/product/retatrutide-5-mg/",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b204bb3871466886271fea1"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b204bb3871466886271fe4a"
+      },
+      "size": "10mg",
+      "mg": {
+       "$numberInt": "10"
+      },
+      "price": {
+       "$numberDouble": "109.9"
+      },
+      "url": "https://www.evolvepeptides.com/product/retatrutide-10-mg/",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b204bb3871466886271fea2"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b204bb3871466886271fe4a"
+      },
+      "size": "15mg",
+      "mg": {
+       "$numberInt": "15"
+      },
+      "price": {
+       "$numberDouble": "139.9"
+      },
+      "url": "https://www.evolvepeptides.com/product/retatrutide-15-mg/",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b204bb3871466886271fea3"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b204bb3871466886271fe4a"
+      },
+      "size": "20mg",
+      "mg": {
+       "$numberInt": "20"
+      },
+      "price": {
+       "$numberDouble": "164.9"
+      },
+      "url": "https://www.evolvepeptides.com/product/retatrutide-20-mg/",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b204bb3871466886271fea4"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b204bb3871466886271fe4a"
+      },
+      "size": "30mg",
+      "mg": {
+       "$numberInt": "30"
+      },
+      "price": {
+       "$numberDouble": "219.9"
+      },
+      "url": "https://www.evolvepeptides.com/product/retatrutide-30-mg/",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b204bb3871466886271fea5"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b204bb3871466886271fe4a"
+      },
+      "size": "60mg",
+      "mg": {
+       "$numberInt": "60"
+      },
+      "price": {
+       "$numberDouble": "399.9"
+      },
+      "url": "https://www.evolvepeptides.com/product/retatrutide-60-mg/",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b204bb3871466886271fea6"
+      }
+     }
+    ],
+    "featured": true,
+    "sortOrder": {
+     "$numberInt": "3"
+    },
+    "active": true,
+    "faqs": [],
+    "seo": {
+     "title": "",
+     "description": "",
+     "keywords": "",
+     "ogImage": "",
+     "canonical": "",
+     "noindex": false
+    },
+    "slug": "retatrutide",
+    "createdAt": {
+     "$date": {
+      "$numberLong": "1797108799214"
+     }
+    },
+    "updatedAt": {
+     "$date": {
+      "$numberLong": "1797278643658"
+     }
+    },
+    "__v": {
+     "$numberInt": "1"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b1db43f1d5a73436587cdca"
+    },
+    "name": "GHK-Cu",
+    "aka": "Copper peptide",
+    "image": "",
+    "tagline": "A naturally occurring copper-binding tripeptide studied in skin and wound research.",
+    "about": "",
+    "benefits": [
+     "Skin Health",
+     "Tissue Repair",
+     "Anti-Aging"
+    ],
+    "intake": [
+     "Injection",
+     "Topical"
+    ],
+    "forms": [
+     "Vial"
+    ],
+    "coaCount": {
+     "$numberInt": "0"
+    },
+    "listings": [
+     {
+      "brand": {
+       "$oid": "6b1c72f83b62724a61455872"
+      },
+      "size": "50mg",
+      "mg": {
+       "$numberInt": "50"
+      },
+      "price": {
+       "$numberDouble": "29.99"
+      },
+      "url": "https://www.biologixlabsresearch.com/shop/ghk",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b1db43f1d5a73436587cdcb"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b1c72f83b62724a61455872"
+      },
+      "size": "100mg",
+      "mg": {
+       "$numberInt": "100"
+      },
+      "price": {
+       "$numberDouble": "44.99"
+      },
+      "url": "https://www.biologixlabsresearch.com/shop/ghk",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b1db43f1d5a73436587cdcc"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b1da3e16c45a8c5fdc0bd10"
+      },
+      "size": "50mg",
+      "mg": {
+       "$numberInt": "50"
+      },
+      "price": {
+       "$numberDouble": "36.99"
+      },
+      "url": "https://synthesispeptides.co/products/ghk-cu",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b1db43f1d5a73436587cdcd"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b1c73e93b62724a614558b4"
+      },
+      "size": "50mg",
+      "mg": {
+       "$numberInt": "50"
+      },
+      "price": {
+       "$numberInt": "50"
+      },
+      "url": "https://www.americanpeptides.us/products/copper-binding-peptide-ghk-cu",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b1db43f1d5a73436587cdce"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b204bb3871466886271fe4a"
+      },
+      "size": "50mg",
+      "mg": {
+       "$numberInt": "50"
+      },
+      "price": {
+       "$numberDouble": "58.9"
+      },
+      "url": "https://www.evolvepeptides.com/product/ghk-cu-50-mg/",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b204bb3871466886271ff15"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b204bb3871466886271fe4a"
+      },
+      "size": "100mg",
+      "mg": {
+       "$numberInt": "100"
+      },
+      "price": {
+       "$numberDouble": "98.9"
+      },
+      "url": "https://www.evolvepeptides.com/product/ghk-cu-100-mg/",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b204bb3871466886271ff16"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b204bb3871466886271fe5a"
+      },
+      "size": "50mg",
+      "mg": {
+       "$numberInt": "50"
+      },
+      "price": {
+       "$numberDouble": "54.99"
+      },
+      "url": "https://glowpeptides.com/products/ghk-cu",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b204bb3871466886271ff17"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b2960189a45d54716ef3b20"
+      },
+      "size": "50mg",
+      "mg": {
+       "$numberInt": "50"
+      },
+      "price": {
+       "$numberInt": "35"
+      },
+      "url": "https://eonpeptides.com/product/ghk-cu/?size=50mg",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b2960189a45d54716ef3b3c"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b2960189a45d54716ef3b20"
+      },
+      "size": "100mg",
+      "mg": {
+       "$numberInt": "100"
+      },
+      "price": {
+       "$numberInt": "65"
+      },
+      "url": "https://eonpeptides.com/product/ghk-cu/?size=100mg",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b2960189a45d54716ef3b3d"
+      }
+     }
+    ],
+    "featured": true,
+    "sortOrder": {
+     "$numberInt": "4"
+    },
+    "active": true,
+    "faqs": [],
+    "seo": {
+     "title": "",
+     "description": "",
+     "keywords": "",
+     "ogImage": "",
+     "canonical": "",
+     "noindex": false
+    },
+    "slug": "ghk-cu",
+    "createdAt": {
+     "$date": {
+      "$numberLong": "1797108799222"
+     }
+    },
+    "updatedAt": {
+     "$date": {
+      "$numberLong": "1797873688876"
+     }
+    },
+    "__v": {
+     "$numberInt": "2"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b1db43f1d5a73436587cdd1"
+    },
+    "name": "TB-500",
+    "aka": "Thymosin Beta-4 fragment",
+    "image": "",
+    "tagline": "A synthetic fragment of thymosin beta-4 studied in recovery research.",
+    "about": "",
+    "benefits": [
+     "Healing & Recovery",
+     "Tissue Repair",
+     "Anti-Inflammatory"
+    ],
+    "intake": [
+     "Injection"
+    ],
+    "forms": [
+     "Vial"
+    ],
+    "coaCount": {
+     "$numberInt": "0"
+    },
+    "listings": [
+     {
+      "brand": {
+       "$oid": "6b1da3e16c45a8c5fdc0bd10"
+      },
+      "size": "10mg",
+      "mg": {
+       "$numberInt": "10"
+      },
+      "price": {
+       "$numberDouble": "74.99"
+      },
+      "url": "https://synthesispeptides.co/products/tb-500",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b1db43f1d5a73436587cdd2"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b1c73e93b62724a614558b4"
+      },
+      "size": "10mg",
+      "mg": {
+       "$numberInt": "10"
+      },
+      "price": {
+       "$numberInt": "100"
+      },
+      "url": "https://www.americanpeptides.us/products/tb-500",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b1db43f1d5a73436587cdd3"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b204bb3871466886271fe4a"
+      },
+      "size": "5mg",
+      "mg": {
+       "$numberInt": "5"
+      },
+      "price": {
+       "$numberDouble": "44.9"
+      },
+      "url": "https://www.evolvepeptides.com/product/tb-500-5-mg/",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b204bb3871466886271fe8d"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b204bb3871466886271fe4a"
+      },
+      "size": "10mg",
+      "mg": {
+       "$numberInt": "10"
+      },
+      "price": {
+       "$numberDouble": "80.9"
+      },
+      "url": "https://www.evolvepeptides.com/product/tb-500-10-mg/",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b204bb3871466886271fe8e"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b204bb3871466886271fe5a"
+      },
+      "size": "10mg",
+      "mg": {
+       "$numberInt": "10"
+      },
+      "price": {
+       "$numberDouble": "89.99"
+      },
+      "url": "https://glowpeptides.com/products/tb-500",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b204bb3871466886271fe8f"
+      }
+     }
+    ],
+    "featured": false,
+    "sortOrder": {
+     "$numberInt": "5"
+    },
+    "active": true,
+    "faqs": [],
+    "seo": {
+     "title": "",
+     "description": "",
+     "keywords": "",
+     "ogImage": "",
+     "canonical": "",
+     "noindex": false
+    },
+    "slug": "tb-500",
+    "createdAt": {
+     "$date": {
+      "$numberLong": "1797108799229"
+     }
+    },
+    "updatedAt": {
+     "$date": {
+      "$numberLong": "1797278643643"
+     }
+    },
+    "__v": {
+     "$numberInt": "1"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b1db43f1d5a73436587cdd6"
+    },
+    "name": "BPC-157 + TB-500 Blend",
+    "aka": "Wolverine blend",
+    "image": "",
+    "tagline": "BPC-157 and TB-500 combined in one vial or tablet.",
+    "about": "",
+    "benefits": [
+     "Healing & Recovery",
+     "Tissue Repair"
+    ],
+    "intake": [
+     "Injection",
+     "Oral"
+    ],
+    "forms": [
+     "Vial",
+     "Tablet"
+    ],
+    "coaCount": {
+     "$numberInt": "0"
+    },
+    "listings": [
+     {
+      "brand": {
+       "$oid": "6b1c72f83b62724a61455872"
+      },
+      "size": "10mg",
+      "mg": {
+       "$numberInt": "10"
+      },
+      "price": {
+       "$numberDouble": "47.99"
+      },
+      "url": "https://www.biologixlabsresearch.com/shop/bpc-157-tb500",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b1db43f1d5a73436587cdd7"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b1c72f83b62724a61455872"
+      },
+      "size": "20mg",
+      "mg": {
+       "$numberInt": "20"
+      },
+      "price": {
+       "$numberDouble": "69.99"
+      },
+      "url": "https://www.biologixlabsresearch.com/shop/bpc-157-tb500",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b1db43f1d5a73436587cdd8"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b1c72f83b62724a61455872"
+      },
+      "size": "500mcg/500mcg x 100 tablets",
+      "mg": {
+       "$numberInt": "100"
+      },
+      "price": {
+       "$numberDouble": "179.99"
+      },
+      "url": "https://www.biologixlabsresearch.com/shop/bpc-157-tb500",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b1db43f1d5a73436587cdd9"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b204bb3871466886271fe4a"
+      },
+      "size": "10mg (5/5)",
+      "mg": {
+       "$numberInt": "10"
+      },
+      "price": {
+       "$numberDouble": "80.9"
+      },
+      "url": "https://www.evolvepeptides.com/product/bpc-157-tb-500-blend-5-5-mg/",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b204bb3871466886271fe80"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b204bb3871466886271fe4a"
+      },
+      "size": "20mg (10/10)",
+      "mg": {
+       "$numberInt": "20"
+      },
+      "price": {
+       "$numberDouble": "143.9"
+      },
+      "url": "https://www.evolvepeptides.com/product/bpc-157-tb-500-blend-10-10-mg/",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b204bb3871466886271fe81"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b204bb3871466886271fe4a"
+      },
+      "size": "30mg (15/15)",
+      "mg": {
+       "$numberInt": "30"
+      },
+      "price": {
+       "$numberDouble": "179.9"
+      },
+      "url": "https://www.evolvepeptides.com/product/bpc-157-tb-500-blend-15-15-mg/",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b204bb3871466886271fe82"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b204bb3871466886271fe5a"
+      },
+      "size": "20mg",
+      "mg": {
+       "$numberInt": "20"
+      },
+      "price": {
+       "$numberDouble": "129.99"
+      },
+      "url": "https://glowpeptides.com/products/wolverine",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b204bb3871466886271fe83"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b204bb3871466886271fe52"
+      },
+      "size": "10mg",
+      "mg": {
+       "$numberInt": "10"
+      },
+      "price": {
+       "$numberDouble": "79.99"
+      },
+      "url": "https://www.aminoclub.com/us/products/wolverine-stack",
+      "inStock": false,
+      "_id": {
+       "$oid": "6b204bb3871466886271fe84"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b204bb3871466886271fe52"
+      },
+      "size": "20mg",
+      "mg": {
+       "$numberInt": "20"
+      },
+      "price": {
+       "$numberDouble": "149.99"
+      },
+      "url": "https://www.aminoclub.com/us/products/wolverine-stack",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b204bb3871466886271fe85"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b2960189a45d54716ef3b20"
+      },
+      "size": "10mg (5/5)",
+      "mg": {
+       "$numberInt": "10"
+      },
+      "price": {
+       "$numberInt": "55"
+      },
+      "url": "https://eonpeptides.com/product/bpc-157-tb500/?size=10mg",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b2960189a45d54716ef3b97"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b2960189a45d54716ef3b20"
+      },
+      "size": "20mg (10/10)",
+      "mg": {
+       "$numberInt": "20"
+      },
+      "price": {
+       "$numberInt": "80"
+      },
+      "url": "https://eonpeptides.com/product/bpc-157-tb500/?size=20mg",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b2960189a45d54716ef3b98"
+      }
+     }
+    ],
+    "featured": false,
+    "sortOrder": {
+     "$numberInt": "6"
+    },
+    "active": true,
+    "faqs": [],
+    "seo": {
+     "title": "",
+     "description": "",
+     "keywords": "",
+     "ogImage": "",
+     "canonical": "",
+     "noindex": false
+    },
+    "slug": "bpc-157-tb-500-blend",
+    "createdAt": {
+     "$date": {
+      "$numberLong": "1797108799235"
+     }
+    },
+    "updatedAt": {
+     "$date": {
+      "$numberLong": "1797873688975"
+     }
+    },
+    "__v": {
+     "$numberInt": "2"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b1db43f1d5a73436587cddc"
+    },
+    "name": "Semaglutide",
+    "aka": "GLP-1 analogue",
+    "image": "",
+    "tagline": "A long-acting GLP-1 receptor agonist studied in metabolic research.",
+    "about": "",
+    "benefits": [
+     "Metabolic Health",
+     "Weight Management",
+     "GLP-1 Agonist"
+    ],
+    "intake": [
+     "Injection"
+    ],
+    "forms": [
+     "Vial"
+    ],
+    "coaCount": {
+     "$numberInt": "0"
+    },
+    "listings": [
+     {
+      "brand": {
+       "$oid": "6b1c72f83b62724a61455872"
+      },
+      "size": "10mg",
+      "mg": {
+       "$numberInt": "10"
+      },
+      "price": {
+       "$numberDouble": "40.99"
+      },
+      "url": "https://www.biologixlabsresearch.com/shop/semaglutide",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b1db43f1d5a73436587cddd"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b204bb3871466886271fe4a"
+      },
+      "size": "2mg",
+      "mg": {
+       "$numberInt": "2"
+      },
+      "price": {
+       "$numberDouble": "35.9"
+      },
+      "url": "https://www.evolvepeptides.com/product/semaglutide-2-mg/",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b204bb3871466886271fec3"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b204bb3871466886271fe4a"
+      },
+      "size": "5mg",
+      "mg": {
+       "$numberInt": "5"
+      },
+      "price": {
+       "$numberDouble": "62.9"
+      },
+      "url": "https://www.evolvepeptides.com/product/semaglutide-5-mg/",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b204bb3871466886271fec4"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b204bb3871466886271fe4a"
+      },
+      "size": "10mg",
+      "mg": {
+       "$numberInt": "10"
+      },
+      "price": {
+       "$numberDouble": "116.9"
+      },
+      "url": "https://www.evolvepeptides.com/product/semaglutide-10-mg/",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b204bb3871466886271fec5"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b204bb3871466886271fe4a"
+      },
+      "size": "15mg",
+      "mg": {
+       "$numberInt": "15"
+      },
+      "price": {
+       "$numberDouble": "139.9"
+      },
+      "url": "https://www.evolvepeptides.com/product/semaglutide-15-mg/",
+      "inStock": false,
+      "_id": {
+       "$oid": "6b204bb3871466886271fec6"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b204bb3871466886271fe4a"
+      },
+      "size": "20mg",
+      "mg": {
+       "$numberInt": "20"
+      },
+      "price": {
+       "$numberDouble": "179.9"
+      },
+      "url": "https://www.evolvepeptides.com/product/semaglutide-20-mg/",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b204bb3871466886271fec7"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b204bb3871466886271fe4a"
+      },
+      "size": "25mg",
+      "mg": {
+       "$numberInt": "25"
+      },
+      "price": {
+       "$numberDouble": "215.9"
+      },
+      "url": "https://www.evolvepeptides.com/product/semaglutide-25-mg/",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b204bb3871466886271fec8"
+      }
+     }
+    ],
+    "featured": false,
+    "sortOrder": {
+     "$numberInt": "7"
+    },
+    "active": true,
+    "faqs": [],
+    "seo": {
+     "title": "",
+     "description": "",
+     "keywords": "",
+     "ogImage": "",
+     "canonical": "",
+     "noindex": false
+    },
+    "slug": "semaglutide",
+    "createdAt": {
+     "$date": {
+      "$numberLong": "1797108799241"
+     }
+    },
+    "updatedAt": {
+     "$date": {
+      "$numberLong": "1797278643684"
+     }
+    },
+    "__v": {
+     "$numberInt": "1"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b1db43f1d5a73436587cde0"
+    },
+    "name": "Cagrilintide",
+    "aka": "Amylin analogue",
+    "image": "",
+    "tagline": "A long-acting amylin analogue studied in appetite and metabolic research.",
+    "about": "",
+    "benefits": [
+     "Weight Management",
+     "Metabolic Health",
+     "Amylin Analogue"
+    ],
+    "intake": [
+     "Injection"
+    ],
+    "forms": [
+     "Vial"
+    ],
+    "coaCount": {
+     "$numberInt": "0"
+    },
+    "listings": [
+     {
+      "brand": {
+       "$oid": "6b1c72f83b62724a61455872"
+      },
+      "size": "5mg",
+      "mg": {
+       "$numberInt": "5"
+      },
+      "price": {
+       "$numberDouble": "49.99"
+      },
+      "url": "https://www.biologixlabsresearch.com/shop/cagrilintide-peptide",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b1db43f1d5a73436587cde1"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b1c72f83b62724a61455872"
+      },
+      "size": "10mg",
+      "mg": {
+       "$numberInt": "10"
+      },
+      "price": {
+       "$numberDouble": "81.99"
+      },
+      "url": "https://www.biologixlabsresearch.com/shop/cagrilintide-peptide",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b1db43f1d5a73436587cde2"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b1da3e16c45a8c5fdc0bd10"
+      },
+      "size": "5mg",
+      "mg": {
+       "$numberInt": "5"
+      },
+      "price": {
+       "$numberDouble": "62.99"
+      },
+      "url": "https://synthesispeptides.co/products/cagrilintide-amylin-analogue",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b1db43f1d5a73436587cde3"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b204bb3871466886271fe4a"
+      },
+      "size": "5mg",
+      "mg": {
+       "$numberInt": "5"
+      },
+      "price": {
+       "$numberDouble": "85.9"
+      },
+      "url": "https://www.evolvepeptides.com/product/cagrilintide-5-mg/",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b204bb3871466886271ff74"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b204bb3871466886271fe4a"
+      },
+      "size": "10mg",
+      "mg": {
+       "$numberInt": "10"
+      },
+      "price": {
+       "$numberDouble": "134.9"
+      },
+      "url": "https://www.evolvepeptides.com/product/cagrilintide-10-mg/",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b204bb3871466886271ff75"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b204bb3871466886271fe52"
+      },
+      "size": "10mg",
+      "mg": {
+       "$numberInt": "10"
+      },
+      "price": {
+       "$numberDouble": "69.99"
+      },
+      "url": "https://www.aminoclub.com/us/products/cagrilintide",
+      "inStock": false,
+      "_id": {
+       "$oid": "6b204bb3871466886271ff76"
+      }
+     }
+    ],
+    "featured": false,
+    "sortOrder": {
+     "$numberInt": "8"
+    },
+    "active": true,
+    "faqs": [],
+    "seo": {
+     "title": "",
+     "description": "",
+     "keywords": "",
+     "ogImage": "",
+     "canonical": "",
+     "noindex": false
+    },
+    "slug": "cagrilintide",
+    "createdAt": {
+     "$date": {
+      "$numberLong": "1797108799246"
+     }
+    },
+    "updatedAt": {
+     "$date": {
+      "$numberLong": "1797278643875"
+     }
+    },
+    "__v": {
+     "$numberInt": "1"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b1db43f1d5a73436587cde6"
+    },
+    "name": "Tesamorelin",
+    "aka": "GHRH analogue",
+    "image": "",
+    "tagline": "A growth-hormone-releasing hormone analogue studied in body-composition research.",
+    "about": "",
+    "benefits": [
+     "Growth Hormone Secretagogue",
+     "Body Composition",
+     "GHRH Analogue"
+    ],
+    "intake": [
+     "Injection"
+    ],
+    "forms": [
+     "Vial"
+    ],
+    "coaCount": {
+     "$numberInt": "0"
+    },
+    "listings": [
+     {
+      "brand": {
+       "$oid": "6b1c72f83b62724a61455872"
+      },
+      "size": "5mg",
+      "mg": {
+       "$numberInt": "5"
+      },
+      "price": {
+       "$numberDouble": "43.99"
+      },
+      "url": "https://www.biologixlabsresearch.com/shop/tesamorelin",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b1db43f1d5a73436587cde7"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b1c72f83b62724a61455872"
+      },
+      "size": "10mg",
+      "mg": {
+       "$numberInt": "10"
+      },
+      "price": {
+       "$numberDouble": "63.99"
+      },
+      "url": "https://www.biologixlabsresearch.com/shop/tesamorelin",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b1db43f1d5a73436587cde8"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b1c72f83b62724a61455872"
+      },
+      "size": "20mg",
+      "mg": {
+       "$numberInt": "20"
+      },
+      "price": {
+       "$numberDouble": "109.99"
+      },
+      "url": "https://www.biologixlabsresearch.com/shop/tesamorelin",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b1db43f1d5a73436587cde9"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b1da3e16c45a8c5fdc0bd10"
+      },
+      "size": "10mg",
+      "mg": {
+       "$numberInt": "10"
+      },
+      "price": {
+       "$numberDouble": "79.99"
+      },
+      "url": "https://synthesispeptides.co/products/tesamorelin",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b1db43f1d5a73436587cdea"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b204bb3871466886271fe4a"
+      },
+      "size": "5mg",
+      "mg": {
+       "$numberInt": "5"
+      },
+      "price": {
+       "$numberDouble": "58.9"
+      },
+      "url": "https://www.evolvepeptides.com/product/tesamorelin-5-mg/",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b204bb3871466886271fee6"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b204bb3871466886271fe4a"
+      },
+      "size": "10mg",
+      "mg": {
+       "$numberInt": "10"
+      },
+      "price": {
+       "$numberDouble": "85.9"
+      },
+      "url": "https://www.evolvepeptides.com/product/tesamorelin-10-mg/",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b204bb3871466886271fee7"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b204bb3871466886271fe5a"
+      },
+      "size": "10mg",
+      "mg": {
+       "$numberInt": "10"
+      },
+      "price": {
+       "$numberDouble": "84.99"
+      },
+      "url": "https://glowpeptides.com/products/tesamorelin",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b204bb3871466886271fee8"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b2960189a45d54716ef3b20"
+      },
+      "size": "5mg",
+      "mg": {
+       "$numberInt": "5"
+      },
+      "price": {
+       "$numberInt": "45"
+      },
+      "url": "https://eonpeptides.com/product/tesamorelin/?size=5mg",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b2960189a45d54716ef3b70"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b2960189a45d54716ef3b20"
+      },
+      "size": "10mg",
+      "mg": {
+       "$numberInt": "10"
+      },
+      "price": {
+       "$numberInt": "85"
+      },
+      "url": "https://eonpeptides.com/product/tesamorelin/?size=10mg",
+      "inStock": false,
+      "_id": {
+       "$oid": "6b2960189a45d54716ef3b71"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b2960189a45d54716ef3b20"
+      },
+      "size": "20mg",
+      "mg": {
+       "$numberInt": "20"
+      },
+      "price": {
+       "$numberInt": "165"
+      },
+      "url": "https://eonpeptides.com/product/tesamorelin/?size=20mg",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b2960189a45d54716ef3b72"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b2960189a45d54716ef3b20"
+      },
+      "size": "40mg",
+      "mg": {
+       "$numberInt": "40"
+      },
+      "price": {
+       "$numberInt": "265"
+      },
+      "url": "https://eonpeptides.com/product/tesamorelin/?size=40mg",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b2960189a45d54716ef3b73"
+      }
+     }
+    ],
+    "featured": false,
+    "sortOrder": {
+     "$numberInt": "9"
+    },
+    "active": true,
+    "faqs": [],
+    "seo": {
+     "title": "",
+     "description": "",
+     "keywords": "",
+     "ogImage": "",
+     "canonical": "",
+     "noindex": false
+    },
+    "slug": "tesamorelin",
+    "createdAt": {
+     "$date": {
+      "$numberLong": "1797108799253"
+     }
+    },
+    "updatedAt": {
+     "$date": {
+      "$numberLong": "1797873688945"
+     }
+    },
+    "__v": {
+     "$numberInt": "2"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b1db43f1d5a73436587cded"
+    },
+    "name": "MOTS-c",
+    "aka": "Mitochondrial-derived peptide",
+    "image": "",
+    "tagline": "A mitochondrial-encoded peptide studied in metabolism and longevity research.",
+    "about": "",
+    "benefits": [
+     "Metabolic Health",
+     "Mitochondrial",
+     "Longevity"
+    ],
+    "intake": [
+     "Injection"
+    ],
+    "forms": [
+     "Vial"
+    ],
+    "coaCount": {
+     "$numberInt": "0"
+    },
+    "listings": [
+     {
+      "brand": {
+       "$oid": "6b1da3e16c45a8c5fdc0bd10"
+      },
+      "size": "10mg",
+      "mg": {
+       "$numberInt": "10"
+      },
+      "price": {
+       "$numberDouble": "49.99"
+      },
+      "url": "https://synthesispeptides.co/products/mots-c",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b1db43f1d5a73436587cdee"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b1da3e16c45a8c5fdc0bd10"
+      },
+      "size": "40mg",
+      "mg": {
+       "$numberInt": "40"
+      },
+      "price": {
+       "$numberDouble": "149.99"
+      },
+      "url": "https://synthesispeptides.co/products/mots-c",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b1db43f1d5a73436587cdef"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b204bb3871466886271fe4a"
+      },
+      "size": "10mg",
+      "mg": {
+       "$numberInt": "10"
+      },
+      "price": {
+       "$numberDouble": "53.9"
+      },
+      "url": "https://www.evolvepeptides.com/product/mots-c-10-mg/",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b204bb3871466886271fefd"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b204bb3871466886271fe4a"
+      },
+      "size": "40mg",
+      "mg": {
+       "$numberInt": "40"
+      },
+      "price": {
+       "$numberDouble": "161.9"
+      },
+      "url": "https://www.evolvepeptides.com/product/mots-c-40mg/",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b204bb3871466886271fefe"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b217e606660657477963b9c"
+      },
+      "size": "10mg",
+      "mg": {
+       "$numberInt": "10"
+      },
+      "price": {
+       "$numberDouble": "44.99"
+      },
+      "url": "https://disguisedalpha.com/product/mots-c/?attribute_net-content=10MG",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b217e616660657477963bb2"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b2960189a45d54716ef3b20"
+      },
+      "size": "10mg",
+      "mg": {
+       "$numberInt": "10"
+      },
+      "price": {
+       "$numberInt": "50"
+      },
+      "url": "https://eonpeptides.com/product/mots-c/?size=10mg",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b2960189a45d54716ef3b4b"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b2960189a45d54716ef3b20"
+      },
+      "size": "30mg",
+      "mg": {
+       "$numberInt": "30"
+      },
+      "price": {
+       "$numberInt": "145"
+      },
+      "url": "https://eonpeptides.com/product/mots-c/?size=30mg",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b2960189a45d54716ef3b4c"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b2960189a45d54716ef3b20"
+      },
+      "size": "40mg",
+      "mg": {
+       "$numberInt": "40"
+      },
+      "price": {
+       "$numberInt": "170"
+      },
+      "url": "https://eonpeptides.com/product/mots-c/?size=40mg",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b2960189a45d54716ef3b4d"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b2960189a45d54716ef3b20"
+      },
+      "size": "50mg",
+      "mg": {
+       "$numberInt": "50"
+      },
+      "price": {
+       "$numberInt": "195"
+      },
+      "url": "https://eonpeptides.com/product/mots-c/?size=50mg",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b2960189a45d54716ef3b4e"
+      }
+     }
+    ],
+    "featured": false,
+    "sortOrder": {
+     "$numberInt": "10"
+    },
+    "active": true,
+    "faqs": [],
+    "seo": {
+     "title": "",
+     "description": "",
+     "keywords": "",
+     "ogImage": "",
+     "canonical": "",
+     "noindex": false
+    },
+    "slug": "mots-c",
+    "createdAt": {
+     "$date": {
+      "$numberLong": "1797108799259"
+     }
+    },
+    "updatedAt": {
+     "$date": {
+      "$numberLong": "1797873688910"
+     }
+    },
+    "__v": {
+     "$numberInt": "3"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b1db43f1d5a73436587cdf2"
+    },
+    "name": "NAD+",
+    "aka": "Nicotinamide adenine dinucleotide",
+    "image": "",
+    "tagline": "A coenzyme central to cellular energy, studied in ageing research.",
+    "about": "",
+    "benefits": [
+     "Longevity",
+     "Cellular Energy",
+     "Anti-Aging"
+    ],
+    "intake": [
+     "Injection"
+    ],
+    "forms": [
+     "Vial"
+    ],
+    "coaCount": {
+     "$numberInt": "0"
+    },
+    "listings": [
+     {
+      "brand": {
+       "$oid": "6b1c72f83b62724a61455872"
+      },
+      "size": "500mg",
+      "mg": {
+       "$numberInt": "500"
+      },
+      "price": {
+       "$numberDouble": "43.99"
+      },
+      "url": "https://www.biologixlabsresearch.com/shop/nad-buffered",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b1db43f1d5a73436587cdf3"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b1c72f83b62724a61455872"
+      },
+      "size": "1000mg",
+      "mg": {
+       "$numberInt": "1000"
+      },
+      "price": {
+       "$numberDouble": "84.99"
+      },
+      "url": "https://www.biologixlabsresearch.com/shop/nad-buffered",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b1db43f1d5a73436587cdf4"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b1da3e16c45a8c5fdc0bd10"
+      },
+      "size": "500mg",
+      "mg": {
+       "$numberInt": "500"
+      },
+      "price": {
+       "$numberDouble": "63.99"
+      },
+      "url": "https://synthesispeptides.co/products/nad",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b1db43f1d5a73436587cdf5"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b204bb3871466886271fe4a"
+      },
+      "size": "500mg",
+      "mg": {
+       "$numberInt": "500"
+      },
+      "price": {
+       "$numberDouble": "112.9"
+      },
+      "url": "https://www.evolvepeptides.com/product/nad-500-mg/",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b204bb3871466886271ff08"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b204bb3871466886271fe4a"
+      },
+      "size": "1000mg",
+      "mg": {
+       "$numberInt": "1000"
+      },
+      "price": {
+       "$numberDouble": "179.9"
+      },
+      "url": "https://www.evolvepeptides.com/product/nad-1000-mg/",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b204bb3871466886271ff09"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b2960189a45d54716ef3b20"
+      },
+      "size": "100mg",
+      "mg": {
+       "$numberInt": "100"
+      },
+      "price": {
+       "$numberInt": "50"
+      },
+      "url": "https://eonpeptides.com/product/nad/?size=100mg",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b2960189a45d54716ef3b5c"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b2960189a45d54716ef3b20"
+      },
+      "size": "500mg",
+      "mg": {
+       "$numberInt": "500"
+      },
+      "price": {
+       "$numberInt": "85"
+      },
+      "url": "https://eonpeptides.com/product/nad/?size=500mg",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b2960189a45d54716ef3b5d"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b2960189a45d54716ef3b20"
+      },
+      "size": "1000mg",
+      "mg": {
+       "$numberInt": "1000"
+      },
+      "price": {
+       "$numberInt": "105"
+      },
+      "url": "https://eonpeptides.com/product/nad/?size=1000mg",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b2960189a45d54716ef3b5e"
+      }
+     }
+    ],
+    "featured": false,
+    "sortOrder": {
+     "$numberInt": "11"
+    },
+    "active": true,
+    "faqs": [],
+    "seo": {
+     "title": "",
+     "description": "",
+     "keywords": "",
+     "ogImage": "",
+     "canonical": "",
+     "noindex": false
+    },
+    "slug": "nad",
+    "createdAt": {
+     "$date": {
+      "$numberLong": "1797108799264"
+     }
+    },
+    "updatedAt": {
+     "$date": {
+      "$numberLong": "1797873688927"
+     }
+    },
+    "__v": {
+     "$numberInt": "2"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b1db43f1d5a73436587cdf8"
+    },
+    "name": "CJC-1295 (No DAC)",
+    "aka": "Mod GRF 1-29",
+    "image": "",
+    "tagline": "A short-acting GHRH analogue studied for growth-hormone release.",
+    "about": "",
+    "benefits": [
+     "Growth Hormone Secretagogue",
+     "GHRH Analogue"
+    ],
+    "intake": [
+     "Injection"
+    ],
+    "forms": [
+     "Vial"
+    ],
+    "coaCount": {
+     "$numberInt": "0"
+    },
+    "listings": [
+     {
+      "brand": {
+       "$oid": "6b1c72f83b62724a61455872"
+      },
+      "size": "5mg",
+      "mg": {
+       "$numberInt": "5"
+      },
+      "price": {
+       "$numberDouble": "29.99"
+      },
+      "url": "https://www.biologixlabsresearch.com/shop/cjc-1295-without-dac",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b1db43f1d5a73436587cdf9"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b1c72f83b62724a61455872"
+      },
+      "size": "10mg",
+      "mg": {
+       "$numberInt": "10"
+      },
+      "price": {
+       "$numberDouble": "44.99"
+      },
+      "url": "https://www.biologixlabsresearch.com/shop/cjc-1295-without-dac",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b1db43f1d5a73436587cdfa"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b204bb3871466886271fe4a"
+      },
+      "size": "5mg",
+      "mg": {
+       "$numberInt": "5"
+      },
+      "price": {
+       "$numberDouble": "40.9"
+      },
+      "url": "https://www.evolvepeptides.com/product/cjc-1295-5-mg/",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b204bb3871466886271fed9"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b204bb3871466886271fe4a"
+      },
+      "size": "10mg",
+      "mg": {
+       "$numberInt": "10"
+      },
+      "price": {
+       "$numberDouble": "66.9"
+      },
+      "url": "https://www.evolvepeptides.com/product/cjc-1295-10-mg/",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b204bb3871466886271feda"
+      }
+     }
+    ],
+    "featured": false,
+    "sortOrder": {
+     "$numberInt": "12"
+    },
+    "active": true,
+    "faqs": [],
+    "seo": {
+     "title": "",
+     "description": "",
+     "keywords": "",
+     "ogImage": "",
+     "canonical": "",
+     "noindex": false
+    },
+    "slug": "cjc-1295-no-dac",
+    "createdAt": {
+     "$date": {
+      "$numberLong": "1797108799269"
+     }
+    },
+    "updatedAt": {
+     "$date": {
+      "$numberLong": "1797278643705"
+     }
+    },
+    "__v": {
+     "$numberInt": "1"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b1db43f1d5a73436587cdfd"
+    },
+    "name": "Ipamorelin",
+    "aka": "Selective GHRP",
+    "image": "",
+    "tagline": "A selective growth-hormone secretagogue (ghrelin receptor agonist).",
+    "about": "",
+    "benefits": [
+     "Growth Hormone Secretagogue",
+     "Body Composition"
+    ],
+    "intake": [
+     "Injection"
+    ],
+    "forms": [
+     "Vial"
+    ],
+    "coaCount": {
+     "$numberInt": "0"
+    },
+    "listings": [
+     {
+      "brand": {
+       "$oid": "6b1da3e16c45a8c5fdc0bd10"
+      },
+      "size": "10mg",
+      "mg": {
+       "$numberInt": "10"
+      },
+      "price": {
+       "$numberDouble": "64.99"
+      },
+      "url": "https://synthesispeptides.co/products/ipamorelin",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b1db43f1d5a73436587cdfe"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b204bb3871466886271fe4a"
+      },
+      "size": "5mg",
+      "mg": {
+       "$numberInt": "5"
+      },
+      "price": {
+       "$numberDouble": "35.9"
+      },
+      "url": "https://www.evolvepeptides.com/product/ipamorelin-5-mg/",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b204bb3871466886271feee"
+      }
+     }
+    ],
+    "featured": false,
+    "sortOrder": {
+     "$numberInt": "13"
+    },
+    "active": true,
+    "faqs": [],
+    "seo": {
+     "title": "",
+     "description": "",
+     "keywords": "",
+     "ogImage": "",
+     "canonical": "",
+     "noindex": false
+    },
+    "slug": "ipamorelin",
+    "createdAt": {
+     "$date": {
+      "$numberLong": "1797108799274"
+     }
+    },
+    "updatedAt": {
+     "$date": {
+      "$numberLong": "1797278643726"
+     }
+    },
+    "__v": {
+     "$numberInt": "1"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b1db43f1d5a73436587ce01"
+    },
+    "name": "CJC-1295 + Ipamorelin",
+    "aka": "CJC / Ipa blend",
+    "image": "",
+    "tagline": "CJC-1295 (no DAC) and ipamorelin combined in one vial.",
+    "about": "",
+    "benefits": [
+     "Growth Hormone Secretagogue",
+     "Body Composition"
+    ],
+    "intake": [
+     "Injection"
+    ],
+    "forms": [
+     "Vial"
+    ],
+    "coaCount": {
+     "$numberInt": "0"
+    },
+    "listings": [
+     {
+      "brand": {
+       "$oid": "6b1da3e16c45a8c5fdc0bd10"
+      },
+      "size": "10mg",
+      "mg": {
+       "$numberInt": "10"
+      },
+      "price": {
+       "$numberDouble": "63.99"
+      },
+      "url": "https://synthesispeptides.co/products/cjc-1295-no-dac-ipamorelin",
+      "inStock": false,
+      "_id": {
+       "$oid": "6b1db43f1d5a73436587ce02"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b204bb3871466886271fe4a"
+      },
+      "size": "10mg (5/5)",
+      "mg": {
+       "$numberInt": "10"
+      },
+      "price": {
+       "$numberDouble": "65.9"
+      },
+      "url": "https://www.evolvepeptides.com/product/cjc-1295-ipamorelin-blend-5-5-mg/",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b204bb3871466886271fece"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b204bb3871466886271fe4a"
+      },
+      "size": "20mg (10/10)",
+      "mg": {
+       "$numberInt": "20"
+      },
+      "price": {
+       "$numberDouble": "121.9"
+      },
+      "url": "https://www.evolvepeptides.com/product/cjc-1295-ipamorelin-10-10-mg-no-dac/",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b204bb3871466886271fecf"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b204bb3871466886271fe42"
+      },
+      "size": "10mg (5/5)",
+      "mg": {
+       "$numberInt": "10"
+      },
+      "price": {
+       "$numberDouble": "49.99"
+      },
+      "url": "https://hlxlabs.shop/product/cjc-1295-no-dac-ipamorelin-blend-5mg-5mg/",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b204bb3871466886271fed0"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b204bb3871466886271fe5a"
+      },
+      "size": "10mg",
+      "mg": {
+       "$numberInt": "10"
+      },
+      "price": {
+       "$numberDouble": "79.99"
+      },
+      "url": "https://glowpeptides.com/products/cjc-ipamorelin",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b204bb3871466886271fed1"
+      }
+     }
+    ],
+    "featured": false,
+    "sortOrder": {
+     "$numberInt": "14"
+    },
+    "active": true,
+    "faqs": [],
+    "seo": {
+     "title": "",
+     "description": "",
+     "keywords": "",
+     "ogImage": "",
+     "canonical": "",
+     "noindex": false
+    },
+    "slug": "cjc-1295-ipamorelin",
+    "createdAt": {
+     "$date": {
+      "$numberLong": "1797108799279"
+     }
+    },
+    "updatedAt": {
+     "$date": {
+      "$numberLong": "1797278643695"
+     }
+    },
+    "__v": {
+     "$numberInt": "1"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b1db43f1d5a73436587ce05"
+    },
+    "name": "Semax",
+    "aka": "ACTH(4-10) analogue",
+    "image": "",
+    "tagline": "A synthetic heptapeptide studied in cognition and neuroprotection research.",
+    "about": "",
+    "benefits": [
+     "Cognitive Enhancement",
+     "Nootropic",
+     "Neuroprotective"
+    ],
+    "intake": [
+     "Injection",
+     "Nasal"
+    ],
+    "forms": [
+     "Vial",
+     "Spray"
+    ],
+    "coaCount": {
+     "$numberInt": "0"
+    },
+    "listings": [
+     {
+      "brand": {
+       "$oid": "6b1da3e16c45a8c5fdc0bd10"
+      },
+      "size": "10mg",
+      "mg": {
+       "$numberInt": "10"
+      },
+      "price": {
+       "$numberDouble": "36.99"
+      },
+      "url": "https://synthesispeptides.co/products/semax",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b1db43f1d5a73436587ce06"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b1da3e16c45a8c5fdc0bd10"
+      },
+      "size": "30mg",
+      "mg": {
+       "$numberInt": "30"
+      },
+      "price": {
+       "$numberDouble": "74.99"
+      },
+      "url": "https://synthesispeptides.co/products/semax",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b1db43f1d5a73436587ce07"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b204bb3871466886271fe4a"
+      },
+      "size": "5mg",
+      "mg": {
+       "$numberInt": "5"
+      },
+      "price": {
+       "$numberDouble": "22.9"
+      },
+      "url": "https://www.evolvepeptides.com/product/semax-5-mg/",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b204bb3871466886271ff38"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b204bb3871466886271fe5a"
+      },
+      "size": "10mg",
+      "mg": {
+       "$numberInt": "10"
+      },
+      "price": {
+       "$numberDouble": "49.99"
+      },
+      "url": "https://glowpeptides.com/products/semax",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b204bb3871466886271ff39"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b2960189a45d54716ef3b20"
+      },
+      "size": "10mg",
+      "mg": {
+       "$numberInt": "10"
+      },
+      "price": {
+       "$numberInt": "75"
+      },
+      "url": "https://eonpeptides.com/product/semax/?size=10mg",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b2960189a45d54716ef3ba4"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b2960189a45d54716ef3b20"
+      },
+      "size": "50mg",
+      "mg": {
+       "$numberInt": "50"
+      },
+      "price": {
+       "$numberInt": "195"
+      },
+      "url": "https://eonpeptides.com/product/semax/?size=50mg",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b2960189a45d54716ef3ba5"
+      }
+     }
+    ],
+    "featured": false,
+    "sortOrder": {
+     "$numberInt": "15"
+    },
+    "active": true,
+    "faqs": [],
+    "seo": {
+     "title": "",
+     "description": "",
+     "keywords": "",
+     "ogImage": "",
+     "canonical": "",
+     "noindex": false
+    },
+    "slug": "semax",
+    "createdAt": {
+     "$date": {
+      "$numberLong": "1797108799283"
+     }
+    },
+    "updatedAt": {
+     "$date": {
+      "$numberLong": "1797873688989"
+     }
+    },
+    "__v": {
+     "$numberInt": "2"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b1db43f1d5a73436587ce0a"
+    },
+    "name": "Selank",
+    "aka": "Tuftsin analogue",
+    "image": "",
+    "tagline": "A synthetic tuftsin analogue studied in anxiety and cognition research.",
+    "about": "",
+    "benefits": [
+     "Cognitive Enhancement",
+     "Nootropic",
+     "Stress & Mood"
+    ],
+    "intake": [
+     "Injection",
+     "Nasal"
+    ],
+    "forms": [
+     "Vial",
+     "Spray"
+    ],
+    "coaCount": {
+     "$numberInt": "0"
+    },
+    "listings": [
+     {
+      "brand": {
+       "$oid": "6b1da3e16c45a8c5fdc0bd10"
+      },
+      "size": "10mg",
+      "mg": {
+       "$numberInt": "10"
+      },
+      "price": {
+       "$numberDouble": "41.99"
+      },
+      "url": "https://synthesispeptides.co/products/selank",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b1db43f1d5a73436587ce0b"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b1da3e16c45a8c5fdc0bd10"
+      },
+      "size": "30mg",
+      "mg": {
+       "$numberInt": "30"
+      },
+      "price": {
+       "$numberDouble": "74.99"
+      },
+      "url": "https://synthesispeptides.co/products/selank",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b1db43f1d5a73436587ce0c"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b204bb3871466886271fe4a"
+      },
+      "size": "5mg",
+      "mg": {
+       "$numberInt": "5"
+      },
+      "price": {
+       "$numberDouble": "26.9"
+      },
+      "url": "https://www.evolvepeptides.com/product/selank-5-mg/",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b204bb3871466886271ff41"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b204bb3871466886271fe5a"
+      },
+      "size": "10mg",
+      "mg": {
+       "$numberInt": "10"
+      },
+      "price": {
+       "$numberDouble": "49.99"
+      },
+      "url": "https://glowpeptides.com/products/selank",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b204bb3871466886271ff42"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b2960189a45d54716ef3b20"
+      },
+      "size": "10mg",
+      "mg": {
+       "$numberInt": "10"
+      },
+      "price": {
+       "$numberInt": "75"
+      },
+      "url": "https://eonpeptides.com/product/selank/?size=10mg",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b2960199a45d54716ef3bb1"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b2960189a45d54716ef3b20"
+      },
+      "size": "60mg",
+      "mg": {
+       "$numberInt": "60"
+      },
+      "price": {
+       "$numberInt": "170"
+      },
+      "url": "https://eonpeptides.com/product/selank/?size=60mg",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b2960199a45d54716ef3bb2"
+      }
+     }
+    ],
+    "featured": false,
+    "sortOrder": {
+     "$numberInt": "16"
+    },
+    "active": true,
+    "faqs": [],
+    "seo": {
+     "title": "",
+     "description": "",
+     "keywords": "",
+     "ogImage": "",
+     "canonical": "",
+     "noindex": false
+    },
+    "slug": "selank",
+    "createdAt": {
+     "$date": {
+      "$numberLong": "1797108799288"
+     }
+    },
+    "updatedAt": {
+     "$date": {
+      "$numberLong": "1797873689002"
+     }
+    },
+    "__v": {
+     "$numberInt": "2"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b1db43f1d5a73436587ce0f"
+    },
+    "name": "Epitalon",
+    "aka": "Epithalon",
+    "image": "",
+    "tagline": "A synthetic tetrapeptide studied in telomere and ageing research.",
+    "about": "",
+    "benefits": [
+     "Longevity",
+     "Anti-Aging",
+     "Sleep Support"
+    ],
+    "intake": [
+     "Injection"
+    ],
+    "forms": [
+     "Vial"
+    ],
+    "coaCount": {
+     "$numberInt": "0"
+    },
+    "listings": [
+     {
+      "brand": {
+       "$oid": "6b1c72f83b62724a61455872"
+      },
+      "size": "10mg",
+      "mg": {
+       "$numberInt": "10"
+      },
+      "price": {
+       "$numberDouble": "34.99"
+      },
+      "url": "https://www.biologixlabsresearch.com/shop/epithalon",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b1db43f1d5a73436587ce10"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b1c72f83b62724a61455872"
+      },
+      "size": "50mg",
+      "mg": {
+       "$numberInt": "50"
+      },
+      "price": {
+       "$numberDouble": "118.99"
+      },
+      "url": "https://www.biologixlabsresearch.com/shop/epithalon",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b1db43f1d5a73436587ce11"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b1da3e16c45a8c5fdc0bd10"
+      },
+      "size": "10mg",
+      "mg": {
+       "$numberInt": "10"
+      },
+      "price": {
+       "$numberDouble": "43.99"
+      },
+      "url": "https://synthesispeptides.co/products/epithalon",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b1db43f1d5a73436587ce12"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b1da3e16c45a8c5fdc0bd10"
+      },
+      "size": "50mg",
+      "mg": {
+       "$numberInt": "50"
+      },
+      "price": {
+       "$numberDouble": "139.99"
+      },
+      "url": "https://synthesispeptides.co/products/epithalon",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b1db43f1d5a73436587ce13"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b204bb3871466886271fe4a"
+      },
+      "size": "5mg",
+      "mg": {
+       "$numberInt": "5"
+      },
+      "price": {
+       "$numberDouble": "22.9"
+      },
+      "url": "https://www.evolvepeptides.com/product/epithalon-5-mg/",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b204bb3871466886271ff4e"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b204bb3871466886271fe4a"
+      },
+      "size": "10mg",
+      "mg": {
+       "$numberInt": "10"
+      },
+      "price": {
+       "$numberDouble": "43.9"
+      },
+      "url": "https://www.evolvepeptides.com/product/epithalon-10-mg/",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b204bb3871466886271ff4f"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b204bb3871466886271fe4a"
+      },
+      "size": "50mg",
+      "mg": {
+       "$numberInt": "50"
+      },
+      "price": {
+       "$numberDouble": "116.9"
+      },
+      "url": "https://www.evolvepeptides.com/product/epithalon-50-mg/",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b204bb3871466886271ff50"
+      }
+     }
+    ],
+    "featured": false,
+    "sortOrder": {
+     "$numberInt": "17"
+    },
+    "active": true,
+    "faqs": [],
+    "seo": {
+     "title": "",
+     "description": "",
+     "keywords": "",
+     "ogImage": "",
+     "canonical": "",
+     "noindex": false
+    },
+    "slug": "epitalon",
+    "createdAt": {
+     "$date": {
+      "$numberLong": "1797108799293"
+     }
+    },
+    "updatedAt": {
+     "$date": {
+      "$numberLong": "1797278643826"
+     }
+    },
+    "__v": {
+     "$numberInt": "1"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b1db43f1d5a73436587ce16"
+    },
+    "name": "DSIP",
+    "aka": "Delta sleep-inducing peptide",
+    "image": "",
+    "tagline": "A neuropeptide studied in sleep research.",
+    "about": "",
+    "benefits": [
+     "Sleep Support",
+     "Stress & Mood"
+    ],
+    "intake": [
+     "Injection",
+     "Nasal"
+    ],
+    "forms": [
+     "Vial",
+     "Spray"
+    ],
+    "coaCount": {
+     "$numberInt": "0"
+    },
+    "listings": [
+     {
+      "brand": {
+       "$oid": "6b1c72f83b62724a61455872"
+      },
+      "size": "5mg",
+      "mg": {
+       "$numberInt": "5"
+      },
+      "price": {
+       "$numberDouble": "25.99"
+      },
+      "url": "https://www.biologixlabsresearch.com/shop/dsip",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b1db43f1d5a73436587ce17"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b1c72f83b62724a61455872"
+      },
+      "size": "10mg",
+      "mg": {
+       "$numberInt": "10"
+      },
+      "price": {
+       "$numberDouble": "41.99"
+      },
+      "url": "https://www.biologixlabsresearch.com/shop/dsip",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b1db43f1d5a73436587ce18"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b1da3e16c45a8c5fdc0bd10"
+      },
+      "size": "30mg spray",
+      "mg": {
+       "$numberInt": "30"
+      },
+      "price": {
+       "$numberDouble": "149.99"
+      },
+      "url": "https://synthesispeptides.co/products/dsip-spray",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b1db43f1d5a73436587ce19"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b204bb3871466886271fe4a"
+      },
+      "size": "5mg",
+      "mg": {
+       "$numberInt": "5"
+      },
+      "price": {
+       "$numberDouble": "40.9"
+      },
+      "url": "https://www.evolvepeptides.com/product/dsip-5-mg/",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b204bb3871466886271ff69"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b204bb3871466886271fe42"
+      },
+      "size": "10mg",
+      "mg": {
+       "$numberInt": "10"
+      },
+      "price": {
+       "$numberDouble": "43.11"
+      },
+      "url": "https://hlxlabs.shop/product/dsip-10mg/",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b204bb3871466886271ff6a"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b2960189a45d54716ef3b20"
+      },
+      "size": "5mg",
+      "mg": {
+       "$numberInt": "5"
+      },
+      "price": {
+       "$numberInt": "40"
+      },
+      "url": "https://eonpeptides.com/product/dsip/?size=5mg",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b2960199a45d54716ef3bd6"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b2960189a45d54716ef3b20"
+      },
+      "size": "10mg",
+      "mg": {
+       "$numberInt": "10"
+      },
+      "price": {
+       "$numberInt": "75"
+      },
+      "url": "https://eonpeptides.com/product/dsip/?size=10mg",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b2960199a45d54716ef3bd7"
+      }
+     }
+    ],
+    "featured": false,
+    "sortOrder": {
+     "$numberInt": "18"
+    },
+    "active": true,
+    "faqs": [],
+    "seo": {
+     "title": "",
+     "description": "",
+     "keywords": "",
+     "ogImage": "",
+     "canonical": "",
+     "noindex": false
+    },
+    "slug": "dsip",
+    "createdAt": {
+     "$date": {
+      "$numberLong": "1797108799299"
+     }
+    },
+    "updatedAt": {
+     "$date": {
+      "$numberLong": "1797873689040"
+     }
+    },
+    "__v": {
+     "$numberInt": "2"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b1db43f1d5a73436587ce1c"
+    },
+    "name": "SS-31",
+    "aka": "Elamipretide",
+    "image": "",
+    "tagline": "A mitochondria-targeting tetrapeptide studied in cellular-energy research.",
+    "about": "",
+    "benefits": [
+     "Mitochondrial",
+     "Longevity",
+     "Cellular Energy"
+    ],
+    "intake": [
+     "Injection"
+    ],
+    "forms": [
+     "Vial"
+    ],
+    "coaCount": {
+     "$numberInt": "0"
+    },
+    "listings": [
+     {
+      "brand": {
+       "$oid": "6b1da3e16c45a8c5fdc0bd10"
+      },
+      "size": "10mg",
+      "mg": {
+       "$numberInt": "10"
+      },
+      "price": {
+       "$numberDouble": "57.99"
+      },
+      "url": "https://synthesispeptides.co/products/mitoss-31",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b1db43f1d5a73436587ce1d"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b1da3e16c45a8c5fdc0bd10"
+      },
+      "size": "50mg",
+      "mg": {
+       "$numberInt": "50"
+      },
+      "price": {
+       "$numberDouble": "162.99"
+      },
+      "url": "https://synthesispeptides.co/products/mitoss-31",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b1db43f1d5a73436587ce1e"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b204bb3871466886271fe4a"
+      },
+      "size": "10mg",
+      "mg": {
+       "$numberInt": "10"
+      },
+      "price": {
+       "$numberDouble": "53.9"
+      },
+      "url": "https://www.evolvepeptides.com/product/ss-31-10mg/",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b204bb3871466886271ff1f"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b204bb3871466886271fe4a"
+      },
+      "size": "50mg",
+      "mg": {
+       "$numberInt": "50"
+      },
+      "price": {
+       "$numberDouble": "152.9"
+      },
+      "url": "https://www.evolvepeptides.com/product/ss-31-50mg/",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b204bb3871466886271ff20"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b2960189a45d54716ef3b20"
+      },
+      "size": "10mg",
+      "mg": {
+       "$numberInt": "10"
+      },
+      "price": {
+       "$numberInt": "75"
+      },
+      "url": "https://eonpeptides.com/product/ss-31/?size=10mg",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b2960189a45d54716ef3b7f"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b2960189a45d54716ef3b20"
+      },
+      "size": "30mg",
+      "mg": {
+       "$numberInt": "30"
+      },
+      "price": {
+       "$numberInt": "145"
+      },
+      "url": "https://eonpeptides.com/product/ss-31/?size=30mg",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b2960189a45d54716ef3b80"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b2960189a45d54716ef3b20"
+      },
+      "size": "50mg",
+      "mg": {
+       "$numberInt": "50"
+      },
+      "price": {
+       "$numberInt": "195"
+      },
+      "url": "https://eonpeptides.com/product/ss-31/?size=50mg",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b2960189a45d54716ef3b81"
+      }
+     }
+    ],
+    "featured": false,
+    "sortOrder": {
+     "$numberInt": "19"
+    },
+    "active": true,
+    "faqs": [],
+    "seo": {
+     "title": "",
+     "description": "",
+     "keywords": "",
+     "ogImage": "",
+     "canonical": "",
+     "noindex": false
+    },
+    "slug": "ss-31",
+    "createdAt": {
+     "$date": {
+      "$numberLong": "1797108799304"
+     }
+    },
+    "updatedAt": {
+     "$date": {
+      "$numberLong": "1797873688959"
+     }
+    },
+    "__v": {
+     "$numberInt": "2"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b1db43f1d5a73436587ce21"
+    },
+    "name": "KPV",
+    "aka": "Lys-Pro-Val",
+    "image": "",
+    "tagline": "An alpha-MSH-derived tripeptide studied in inflammation research.",
+    "about": "",
+    "benefits": [
+     "Anti-Inflammatory",
+     "Gut Health",
+     "Skin Health"
+    ],
+    "intake": [
+     "Injection",
+     "Oral"
+    ],
+    "forms": [
+     "Vial"
+    ],
+    "coaCount": {
+     "$numberInt": "0"
+    },
+    "listings": [
+     {
+      "brand": {
+       "$oid": "6b1da3e16c45a8c5fdc0bd10"
+      },
+      "size": "10mg",
+      "mg": {
+       "$numberInt": "10"
+      },
+      "price": {
+       "$numberDouble": "57.99"
+      },
+      "url": "https://synthesispeptides.co/products/kpv",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b1db43f1d5a73436587ce22"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b204bb3871466886271fe4a"
+      },
+      "size": "5mg",
+      "mg": {
+       "$numberInt": "5"
+      },
+      "price": {
+       "$numberDouble": "35.9"
+      },
+      "url": "https://www.evolvepeptides.com/product/kpv-5-mg/",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b204bb3871466886271ff56"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b204bb3871466886271fe4a"
+      },
+      "size": "10mg",
+      "mg": {
+       "$numberInt": "10"
+      },
+      "price": {
+       "$numberDouble": "53.9"
+      },
+      "url": "https://www.evolvepeptides.com/product/kpv-10-mg/",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b204bb3871466886271ff57"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b204bb3871466886271fe5a"
+      },
+      "size": "10mg",
+      "mg": {
+       "$numberInt": "10"
+      },
+      "price": {
+       "$numberDouble": "54.99"
+      },
+      "url": "https://glowpeptides.com/products/kpv",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b204bb3871466886271ff58"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b2960189a45d54716ef3b20"
+      },
+      "size": "10mg",
+      "mg": {
+       "$numberInt": "10"
+      },
+      "price": {
+       "$numberInt": "50"
+      },
+      "url": "https://eonpeptides.com/product/kpv/?size=10mg",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b2960199a45d54716ef3bbe"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b2960189a45d54716ef3b20"
+      },
+      "size": "30mg",
+      "mg": {
+       "$numberInt": "30"
+      },
+      "price": {
+       "$numberInt": "145"
+      },
+      "url": "https://eonpeptides.com/product/kpv/?size=30mg",
+      "inStock": false,
+      "_id": {
+       "$oid": "6b2960199a45d54716ef3bbf"
+      }
+     }
+    ],
+    "featured": false,
+    "sortOrder": {
+     "$numberInt": "20"
+    },
+    "active": true,
+    "faqs": [],
+    "seo": {
+     "title": "",
+     "description": "",
+     "keywords": "",
+     "ogImage": "",
+     "canonical": "",
+     "noindex": false
+    },
+    "slug": "kpv",
+    "createdAt": {
+     "$date": {
+      "$numberLong": "1797108799309"
+     }
+    },
+    "updatedAt": {
+     "$date": {
+      "$numberLong": "1797873689014"
+     }
+    },
+    "__v": {
+     "$numberInt": "2"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b1db43f1d5a73436587ce25"
+    },
+    "name": "AOD-9604",
+    "aka": "hGH fragment 177-191",
+    "image": "",
+    "tagline": "A modified fragment of growth hormone studied in fat-metabolism research.",
+    "about": "",
+    "benefits": [
+     "Body Composition",
+     "Weight Management"
+    ],
+    "intake": [
+     "Injection"
+    ],
+    "forms": [
+     "Vial"
+    ],
+    "coaCount": {
+     "$numberInt": "0"
+    },
+    "listings": [
+     {
+      "brand": {
+       "$oid": "6b1da3e16c45a8c5fdc0bd10"
+      },
+      "size": "5mg",
+      "mg": {
+       "$numberInt": "5"
+      },
+      "price": {
+       "$numberDouble": "59.99"
+      },
+      "url": "https://synthesispeptides.co/products/aod-9604",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b1db43f1d5a73436587ce26"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b204bb3871466886271fe4a"
+      },
+      "size": "5mg",
+      "mg": {
+       "$numberInt": "5"
+      },
+      "price": {
+       "$numberDouble": "49.9"
+      },
+      "url": "https://www.evolvepeptides.com/product/aod-9604-5-mg/",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b204bb3871466886271ff26"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b204bb3871466886271fe4a"
+      },
+      "size": "10mg",
+      "mg": {
+       "$numberInt": "10"
+      },
+      "price": {
+       "$numberDouble": "71.9"
+      },
+      "url": "https://www.evolvepeptides.com/product/aod-9604-10-mg/",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b204bb3871466886271ff27"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b204bb3871466886271fe4a"
+      },
+      "size": "20mg",
+      "mg": {
+       "$numberInt": "20"
+      },
+      "price": {
+       "$numberDouble": "121.9"
+      },
+      "url": "https://www.evolvepeptides.com/product/aod-9604-20-mg/",
+      "inStock": false,
+      "_id": {
+       "$oid": "6b204bb3871466886271ff28"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b204bb3871466886271fe42"
+      },
+      "size": "10mg",
+      "mg": {
+       "$numberInt": "10"
+      },
+      "price": {
+       "$numberDouble": "54.99"
+      },
+      "url": "https://hlxlabs.shop/product/aod-9604-10mg/",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b204bb3871466886271ff29"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b204bb3871466886271fe52"
+      },
+      "size": "5mg",
+      "mg": {
+       "$numberInt": "5"
+      },
+      "price": {
+       "$numberDouble": "49.99"
+      },
+      "url": "https://www.aminoclub.com/us/products/aod-9604",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b204bb3871466886271ff2a"
+      }
+     }
+    ],
+    "featured": false,
+    "sortOrder": {
+     "$numberInt": "21"
+    },
+    "active": true,
+    "faqs": [],
+    "seo": {
+     "title": "",
+     "description": "",
+     "keywords": "",
+     "ogImage": "",
+     "canonical": "",
+     "noindex": false
+    },
+    "slug": "aod-9604",
+    "createdAt": {
+     "$date": {
+      "$numberLong": "1797108799313"
+     }
+    },
+    "updatedAt": {
+     "$date": {
+      "$numberLong": "1797278643782"
+     }
+    },
+    "__v": {
+     "$numberInt": "1"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b1db43f1d5a73436587ce29"
+    },
+    "name": "Sermorelin",
+    "aka": "GRF 1-29",
+    "image": "",
+    "tagline": "A GHRH analogue (first 29 amino acids) studied for growth-hormone release.",
+    "about": "",
+    "benefits": [
+     "Growth Hormone Secretagogue",
+     "GHRH Analogue"
+    ],
+    "intake": [
+     "Injection"
+    ],
+    "forms": [
+     "Vial"
+    ],
+    "coaCount": {
+     "$numberInt": "0"
+    },
+    "listings": [
+     {
+      "brand": {
+       "$oid": "6b1da3e16c45a8c5fdc0bd10"
+      },
+      "size": "10mg",
+      "mg": {
+       "$numberInt": "10"
+      },
+      "price": {
+       "$numberDouble": "74.99"
+      },
+      "url": "https://synthesispeptides.co/products/sermorelin-10mg",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b1db43f1d5a73436587ce2a"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b204bb3871466886271fe4a"
+      },
+      "size": "5mg",
+      "mg": {
+       "$numberInt": "5"
+      },
+      "price": {
+       "$numberDouble": "40.9"
+      },
+      "url": "https://www.evolvepeptides.com/product/sermorelin-5-mg/",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b204bb3871466886271fef4"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b204bb3871466886271fe4a"
+      },
+      "size": "10mg",
+      "mg": {
+       "$numberInt": "10"
+      },
+      "price": {
+       "$numberDouble": "67.9"
+      },
+      "url": "https://www.evolvepeptides.com/product/sermorelin-10-mg/",
+      "inStock": false,
+      "_id": {
+       "$oid": "6b204bb3871466886271fef5"
+      }
+     }
+    ],
+    "featured": false,
+    "sortOrder": {
+     "$numberInt": "22"
+    },
+    "active": true,
+    "faqs": [],
+    "seo": {
+     "title": "",
+     "description": "",
+     "keywords": "",
+     "ogImage": "",
+     "canonical": "",
+     "noindex": false
+    },
+    "slug": "sermorelin",
+    "createdAt": {
+     "$date": {
+      "$numberLong": "1797108799317"
+     }
+    },
+    "updatedAt": {
+     "$date": {
+      "$numberLong": "1797278643733"
+     }
+    },
+    "__v": {
+     "$numberInt": "1"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b1db43f1d5a73436587ce2d"
+    },
+    "name": "Thymosin Alpha-1",
+    "aka": "Thymalfasin",
+    "image": "",
+    "tagline": "A thymus-derived peptide studied in immune research.",
+    "about": "",
+    "benefits": [
+     "Immune Support"
+    ],
+    "intake": [
+     "Injection"
+    ],
+    "forms": [
+     "Vial"
+    ],
+    "coaCount": {
+     "$numberInt": "0"
+    },
+    "listings": [
+     {
+      "brand": {
+       "$oid": "6b1da3e16c45a8c5fdc0bd10"
+      },
+      "size": "10mg",
+      "mg": {
+       "$numberInt": "10"
+      },
+      "price": {
+       "$numberDouble": "74.99"
+      },
+      "url": "https://synthesispeptides.co/products/thymosin-alpha-1",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b1db43f1d5a73436587ce2e"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b204bb3871466886271fe4a"
+      },
+      "size": "5mg",
+      "mg": {
+       "$numberInt": "5"
+      },
+      "price": {
+       "$numberDouble": "53.9"
+      },
+      "url": "https://www.evolvepeptides.com/product/thymosin-alpha-1-5-mg/",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b204bb3871466886271ff5e"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b204bb3871466886271fe4a"
+      },
+      "size": "10mg",
+      "mg": {
+       "$numberInt": "10"
+      },
+      "price": {
+       "$numberDouble": "85.9"
+      },
+      "url": "https://www.evolvepeptides.com/product/thymosin-alpha-1-10-mg/",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b204bb3871466886271ff5f"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b2960189a45d54716ef3b20"
+      },
+      "size": "5mg",
+      "mg": {
+       "$numberInt": "5"
+      },
+      "price": {
+       "$numberInt": "70"
+      },
+      "url": "https://eonpeptides.com/product/thymosin-alpha-1-copy/?size=5mg",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b2960199a45d54716ef3be1"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b2960189a45d54716ef3b20"
+      },
+      "size": "10mg",
+      "mg": {
+       "$numberInt": "10"
+      },
+      "price": {
+       "$numberInt": "105"
+      },
+      "url": "https://eonpeptides.com/product/thymosin-alpha-1-copy/?size=10mg",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b2960199a45d54716ef3be2"
+      }
+     }
+    ],
+    "featured": false,
+    "sortOrder": {
+     "$numberInt": "23"
+    },
+    "active": true,
+    "faqs": [],
+    "seo": {
+     "title": "",
+     "description": "",
+     "keywords": "",
+     "ogImage": "",
+     "canonical": "",
+     "noindex": false
+    },
+    "slug": "thymosin-alpha-1",
+    "createdAt": {
+     "$date": {
+      "$numberLong": "1797108799322"
+     }
+    },
+    "updatedAt": {
+     "$date": {
+      "$numberLong": "1797873689053"
+     }
+    },
+    "__v": {
+     "$numberInt": "2"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b1db43f1d5a73436587ce31"
+    },
+    "name": "Melanotan II",
+    "aka": "MT-2",
+    "image": "",
+    "tagline": "A synthetic melanocortin agonist studied in pigmentation research.",
+    "about": "",
+    "benefits": [
+     "Tanning",
+     "Melanocortin Agonist"
+    ],
+    "intake": [
+     "Injection"
+    ],
+    "forms": [
+     "Vial"
+    ],
+    "coaCount": {
+     "$numberInt": "0"
+    },
+    "listings": [
+     {
+      "brand": {
+       "$oid": "6b1da3e16c45a8c5fdc0bd10"
+      },
+      "size": "10mg",
+      "mg": {
+       "$numberInt": "10"
+      },
+      "price": {
+       "$numberDouble": "34.99"
+      },
+      "url": "https://synthesispeptides.co/products/mt2-melanotan-2",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b1db43f1d5a73436587ce32"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b204bb3871466886271fe4a"
+      },
+      "size": "10mg",
+      "mg": {
+       "$numberInt": "10"
+      },
+      "price": {
+       "$numberDouble": "31.9"
+      },
+      "url": "https://www.evolvepeptides.com/product/mt-2-10-mg/",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b204bb3871466886271ff30"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b2960189a45d54716ef3b20"
+      },
+      "size": "5mg",
+      "mg": {
+       "$numberInt": "5"
+      },
+      "price": {
+       "$numberInt": "35"
+      },
+      "url": "https://eonpeptides.com/product/melanotan-ii/?size=5mg",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b2960199a45d54716ef3bc7"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b2960189a45d54716ef3b20"
+      },
+      "size": "10mg",
+      "mg": {
+       "$numberInt": "10"
+      },
+      "price": {
+       "$numberInt": "55"
+      },
+      "url": "https://eonpeptides.com/product/melanotan-ii/?size=10mg",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b2960199a45d54716ef3bc8"
+      }
+     }
+    ],
+    "featured": false,
+    "sortOrder": {
+     "$numberInt": "24"
+    },
+    "active": true,
+    "faqs": [],
+    "seo": {
+     "title": "",
+     "description": "",
+     "keywords": "",
+     "ogImage": "",
+     "canonical": "",
+     "noindex": false
+    },
+    "slug": "melanotan-ii",
+    "createdAt": {
+     "$date": {
+      "$numberLong": "1797108799326"
+     }
+    },
+    "updatedAt": {
+     "$date": {
+      "$numberLong": "1797873689026"
+     }
+    },
+    "__v": {
+     "$numberInt": "2"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b1db43f1d5a73436587ce35"
+    },
+    "name": "PT-141",
+    "aka": "Bremelanotide",
+    "image": "",
+    "tagline": "A melanocortin receptor agonist studied in sexual-function research.",
+    "about": "",
+    "benefits": [
+     "Sexual Health",
+     "Melanocortin Agonist"
+    ],
+    "intake": [
+     "Injection"
+    ],
+    "forms": [
+     "Vial"
+    ],
+    "coaCount": {
+     "$numberInt": "0"
+    },
+    "listings": [
+     {
+      "brand": {
+       "$oid": "6b1da3e16c45a8c5fdc0bd10"
+      },
+      "size": "10mg",
+      "mg": {
+       "$numberInt": "10"
+      },
+      "price": {
+       "$numberDouble": "52.99"
+      },
+      "url": "https://synthesispeptides.co/products/pt-141",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b1db43f1d5a73436587ce36"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b204bb3871466886271fe4a"
+      },
+      "size": "10mg",
+      "mg": {
+       "$numberInt": "10"
+      },
+      "price": {
+       "$numberDouble": "40.9"
+      },
+      "url": "https://www.evolvepeptides.com/product/pt-141-10-mg/",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b204bb3871466886271ff7c"
+      }
+     },
+     {
+      "brand": {
+       "$oid": "6b204bb3871466886271fe5a"
+      },
+      "size": "10mg",
+      "mg": {
+       "$numberInt": "10"
+      },
+      "price": {
+       "$numberDouble": "49.99"
+      },
+      "url": "https://glowpeptides.com/products/pt-141",
+      "inStock": true,
+      "_id": {
+       "$oid": "6b204bb3871466886271ff7d"
+      }
+     }
+    ],
+    "featured": false,
+    "sortOrder": {
+     "$numberInt": "25"
+    },
+    "active": true,
+    "faqs": [],
+    "seo": {
+     "title": "",
+     "description": "",
+     "keywords": "",
+     "ogImage": "",
+     "canonical": "",
+     "noindex": false
+    },
+    "slug": "pt-141",
+    "createdAt": {
+     "$date": {
+      "$numberLong": "1797108799329"
+     }
+    },
+    "updatedAt": {
+     "$date": {
+      "$numberLong": "1797278643884"
+     }
+    },
+    "__v": {
+     "$numberInt": "1"
+    }
+   }
+  ],
+  "posts": [
+   {
+    "_id": {
+     "$oid": "6b1c55bde4dc1e05c9ab22d2"
+    },
+    "title": "Coupon code vs promo code vs discount code",
+    "excerpt": "Three names, one idea — and a few real differences in how vendors apply them.",
+    "content": "Vendors use the three terms interchangeably, but there are small differences worth knowing.\n\n## Coupon codes\n\nUsually a fixed string, shared publicly, that takes a percentage or amount off.\n\n## Promo codes\n\nOften tied to a campaign — a holiday sale or a newsletter — and tend to expire sooner.\n\n## Discount codes\n\nThe catch-all term. Referral and partner codes usually fall here.\n\n## What matters\n\nWhatever it is called, check three things: what it covers, whether it stacks, and when it expires.",
+    "coverImage": "",
+    "author": "Editorial team",
+    "readingMinutes": {
+     "$numberInt": "1"
+    },
+    "published": true,
+    "publishedAt": {
+     "$date": {
+      "$numberLong": "1797019069095"
+     }
+    },
+    "seo": {
+     "title": "",
+     "description": "",
+     "keywords": "",
+     "ogImage": "",
+     "canonical": "",
+     "noindex": false
+    },
+    "slug": "coupon-code-vs-promo-code-vs-discount-code",
+    "createdAt": {
+     "$date": {
+      "$numberLong": "1797019069096"
+     }
+    },
+    "updatedAt": {
+     "$date": {
+      "$numberLong": "1797019069096"
+     }
+    },
+    "__v": {
+     "$numberInt": "0"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b1c55bde4dc1e05c9ab22d4"
+    },
+    "title": "Why your peptide coupon code isn’t working",
+    "excerpt": "Seven common reasons a code gets rejected at checkout, and how to fix each one.",
+    "content": "A rejected code is almost always one of a handful of issues.\n\n1. **Sale items in the cart.** Many codes exclude discounted products.\n2. **Minimum spend.** Some codes only apply above a set order value.\n3. **First order only.** Welcome codes usually need a new account.\n4. **Typos and spaces.** Copy the code rather than typing it.\n5. **Another discount applied.** Remove it, then try again.\n6. **Product exclusions.** Some vendors exclude bundles or specific items.\n7. **The code was retired.** Check the verified date on the listing.",
+    "coverImage": "",
+    "author": "Editorial team",
+    "readingMinutes": {
+     "$numberInt": "1"
+    },
+    "published": true,
+    "publishedAt": {
+     "$date": {
+      "$numberLong": "1797019069098"
+     }
+    },
+    "seo": {
+     "title": "",
+     "description": "",
+     "keywords": "",
+     "ogImage": "",
+     "canonical": "",
+     "noindex": false
+    },
+    "slug": "why-your-peptide-coupon-code-isnt-working",
+    "createdAt": {
+     "$date": {
+      "$numberLong": "1797019069099"
+     }
+    },
+    "updatedAt": {
+     "$date": {
+      "$numberLong": "1797019069099"
+     }
+    },
+    "__v": {
+     "$numberInt": "0"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b1c55bde4dc1e05c9ab22d6"
+    },
+    "title": "How to compare peptide prices by the milligram",
+    "excerpt": "The percentage off is not the price you pay. Here’s the quick maths that is.",
+    "content": "Divide the price after discount by the total milligrams in the vial. That single number lets you compare any two vendors fairly.\n\n## Example\n\nA 10 mg vial at $60 with a 20% code costs $48, or **$4.80 per mg**. A 5 mg vial at $28 with no code costs **$5.60 per mg**. The discounted vendor is cheaper despite the higher sticker price.",
+    "coverImage": "",
+    "author": "Editorial team",
+    "readingMinutes": {
+     "$numberInt": "1"
+    },
+    "published": true,
+    "publishedAt": {
+     "$date": {
+      "$numberLong": "1797019069102"
+     }
+    },
+    "seo": {
+     "title": "",
+     "description": "",
+     "keywords": "",
+     "ogImage": "",
+     "canonical": "",
+     "noindex": false
+    },
+    "slug": "how-to-compare-peptide-prices-by-the-milligram",
+    "createdAt": {
+     "$date": {
+      "$numberLong": "1797019069102"
+     }
+    },
+    "updatedAt": {
+     "$date": {
+      "$numberLong": "1797019069102"
+     }
+    },
+    "__v": {
+     "$numberInt": "0"
+    }
+   }
+  ],
+  "pages": [
+   {
+    "_id": {
+     "$oid": "6b1c55bde4dc1e05c9ab22d9"
+    },
+    "title": "About",
+    "slug": "about",
+    "content": "**Peptide Codes is an independent directory of peptide vendors, peptide prices and verified peptide discount codes.** We compare research peptide suppliers side by side — their coupon codes, prices per milligram, lab testing (COAs), shipping and payment options — so you can choose a vendor and pay less without opening a dozen tabs.\n\nWe are not a store. We don't sell peptides, take orders or handle payments. Every product is sold by the vendor listed, on the vendor's own website.\n\n## What you'll find here\n\n### Peptide coupon codes and discount codes\nOur [peptide coupon codes](/peptide-coupons) page lists the current code for every vendor we track, with the discount, what it applies to, and the date we last saw it work. Each vendor also has its own coupon page — for example the [HLX Labs discount code](/coupons/hlx-labs-discount-code) page — with every live code and deal, terms such as minimum order or first-order limits, and step-by-step instructions for applying the code at checkout.\n\n### Peptide vendor reviews and comparisons\nThe [peptide vendors](/vendors) page ranks every supplier we list. For each vendor you can compare at a glance:\n\n- **COAs and product count** — how many certificates of analysis the vendor publishes and how many products it sells\n- **Shipping** — where it ships from, where it ships to, and the stated delivery time\n- **Payment methods** — cards, Apple Pay, Google Pay, PayPal, Zelle, Venmo, Cash App, bank transfer or crypto, as each vendor states them\n- **Best coupon** — the strongest code we could verify, ready to copy\n\nEvery vendor has a review page (for example [Amino Club review & prices](/vendors/amino-club)) with a written overview, pros and cons, its full price list, shipping and payment details and answers to common questions.\n\n### Peptide prices and price per mg\nThe [peptide catalog](/peptides) compares prices for the same peptide across vendors. We convert every listing to **price per milligram**, because a cheaper vial is not always better value. Where a coupon applies, we also show the price after the code. You can [sort the whole catalog by price per mg](/peptides?sort=permg) to find the best value quickly.\n\n### Buying guides\nOur [guides](/guides) explain things like how to compare peptide prices by the milligram, why a coupon code fails at checkout and what to do about it, and the difference between coupon codes, promo codes and discount codes.\n\n## How vendors, peptides and coupons are organised\n\n- **Vendors** are the stores. Each has one vendor review page (`/vendors/vendor-name`) and one coupon page (`/coupons/vendor-name-discount-code`).\n- **Peptides** are the compounds. Each peptide page lists every vendor that sells it, with size, price, price per mg and stock status.\n- **Coupons** belong to a vendor. Each vendor has one main code, plus any extra codes or deals (free shipping, first-order offers) listed underneath it.\n- **Trending order.** By default the vendor list is ordered by how actively people are buying from and reviewing each vendor right now — we use public review activity from the last 12 months — with clicks from our own visitors as a tiebreak. You can re-sort by discount, COAs, delivery speed or name at any time.\n\n## How we check codes and data\n\n1. **We find the code** — from the vendor directly, from the vendor's own website, or from our affiliate partnership with the vendor.\n2. **We test it at checkout** with a real cart, and record the discount it gives and any conditions.\n3. **We keep it current.** We re-check codes regularly. When a code stops working we update it or remove it.\n4. **We take vendor facts from the vendor.** COA counts, product counts, shipping times and payment methods come from each vendor's own website and policies. Where a vendor doesn't publish something, we show a dash rather than guess.\n\nPrices and policies change often. Always confirm the final price, shipping and terms on the vendor's site before you pay — see our [Disclaimer](/disclaimer).\n\n## Why people use Peptide Codes\n\n- **To save money** with a working peptide discount code instead of trying expired codes from old forum posts.\n- **To compare vendors fairly** on the things that matter — lab testing, shipping, payment options and real price per mg.\n- **To save time.** One page instead of a dozen vendor tabs.\n\n## How we make money\n\nSome links on this site are affiliate links. If you click through and buy, the vendor may pay us a commission, **at no extra cost to you**. This is how we keep the site free.\n\nCommissions never decide whether a vendor is listed, which code we show or what we write about a vendor. A vendor cannot pay to change its COA count, shipping details or ranking.\n\n## Get in touch\n\nFound a code that doesn't work, spotted a price that's out of date, or run a peptide store you'd like listed? [List your store](/list-your-store) for free, or [contact us](/contact) or email [wayne.enterprises.585@gmail.com](mailto:wayne.enterprises.585@gmail.com) — we read every message.\n",
+    "showInFooter": true,
+    "published": true,
+    "seo": {
+     "title": "About Us – Peptide Vendor Reviews, Prices & Discount Codes",
+     "description": "Peptide Codes is an independent directory comparing peptide vendors, prices per mg, COAs and verified peptide coupon codes. Learn how we test codes and rank vendors.",
+     "keywords": "",
+     "ogImage": "",
+     "canonical": "",
+     "noindex": false
+    },
+    "createdAt": {
+     "$date": {
+      "$numberLong": "1797019069108"
+     }
+    },
+    "updatedAt": {
+     "$date": {
+      "$numberLong": "1797282452390"
+     }
+    },
+    "__v": {
+     "$numberInt": "0"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b1c55bde4dc1e05c9ab22db"
+    },
+    "title": "Disclaimer",
+    "slug": "disclaimer",
+    "content": "Please read this disclaimer before using Peptide Codes (\"we\", \"us\", \"this site\"). By using the site you agree to it.\n\n## Informational purposes only\n\nEverything on Peptide Codes — vendor listings, peptide prices, price-per-mg comparisons, coupon codes, COA counts, shipping and payment details, reviews, rankings and guides — is provided **for general informational purposes only**. It is not an offer to sell, a recommendation to buy, or professional advice of any kind.\n\n## Research use only\n\nPeptides and related products listed by the vendors on this site are sold by those vendors **for laboratory and research use only**. They are **not intended for human or animal consumption**, and are not drugs, foods, dietary supplements or cosmetics. They have not been evaluated or approved by the U.S. Food and Drug Administration (FDA) or any other regulator to diagnose, treat, cure or prevent any disease.\n\nNothing on this site describes or suggests personal use, dosing or administration. It is your responsibility to make sure that buying, owning and using any product complies with the laws and regulations where you live. Rules differ between countries and states, and products are intended for adults and qualified researchers only.\n\n## Not medical advice\n\nWe are not doctors, pharmacists or a medical service. Content on this site is **not medical advice** and must not replace advice from a licensed healthcare professional. Never ignore professional advice or delay seeking it because of something you read here.\n\n## We don't sell products\n\nPeptide Codes is an independent comparison and coupon directory. **We do not manufacture, sell, ship or handle any products.** All purchases are made directly with third-party vendors, on their websites and under their terms. Questions about orders, payments, shipping, refunds, product quality or purity must go to the vendor.\n\nListing a vendor is **not an endorsement or guarantee** of that vendor, its products, its lab results, its legality or its customer service.\n\n## Verify every detail yourself\n\nWe work hard to keep information accurate and current, but vendors change prices, codes, stock, shipping and policies frequently and without notice. Information here may be out of date, incomplete or wrong. In particular:\n\n- **Coupon codes** can expire, change value, or carry conditions (first order only, minimum spend, one use per customer, not combinable with sales). A \"verified\" date means the code worked when we checked it, not that it will work for you.\n- **Prices and price per mg** are taken from vendor websites at a point in time and may not include shipping, taxes, fees or currency conversion.\n- **COA counts, testing labs, product counts, shipping times and payment methods** are as stated by each vendor. We do not independently test products or audit certificates of analysis.\n- **Rankings and \"trending\" order** reflect our methods and public signals such as review activity. They are opinions, not guarantees of quality.\n\n**Always confirm the final price, code terms, shipping and policies on the vendor's website before you pay.**\n\n## Affiliate disclosure\n\nSome links on this site are affiliate links. If you click one and make a purchase, the vendor may pay us a commission **at no extra cost to you**. Affiliate relationships do not affect whether a vendor is listed, the facts we show about it, or how we describe it.\n\n## Third-party websites\n\nLinks take you to websites we don't control. We are not responsible for their content, products, privacy practices, security or availability. Visiting them is at your own risk, and their own terms and privacy policies apply.\n\n## Trademarks\n\nVendor names, logos and product names belong to their respective owners and are used only to identify the vendors and products we compare. Their use does not imply any affiliation with, or endorsement by, those owners.\n\n## Limitation of liability\n\nTo the fullest extent the law allows, Peptide Codes and its operators are not liable for any loss or damage — direct, indirect, incidental or consequential — arising from your use of this site, your reliance on any information on it, or any purchase or dealing with a vendor listed here. The site is provided \"as is\" and \"as available\", without warranties of any kind.\n\n## Changes and questions\n\nWe may update this disclaimer at any time. The version on this page is always the current one. If you have a question or spot an error, please [contact us](/contact) or email [wayne.enterprises.585@gmail.com](mailto:wayne.enterprises.585@gmail.com).\n",
+    "showInFooter": true,
+    "published": true,
+    "seo": {
+     "title": "Disclaimer – Research Use Only & Informational Purposes",
+     "description": "Peptide Codes lists peptide vendors, prices and discount codes for informational purposes only. Products are for research use only. Always verify details with the vendor.",
+     "keywords": "",
+     "ogImage": "",
+     "canonical": "",
+     "noindex": false
+    },
+    "createdAt": {
+     "$date": {
+      "$numberLong": "1797019069112"
+     }
+    },
+    "updatedAt": {
+     "$date": {
+      "$numberLong": "1797282162361"
+     }
+    },
+    "__v": {
+     "$numberInt": "0"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b1c55bde4dc1e05c9ab22dd"
+    },
+    "title": "Privacy Policy",
+    "slug": "privacy",
+    "content": "This Privacy Policy explains what information Peptide Codes (\"we\", \"us\") collects when you use this website, how we use it, and the choices you have. We keep data collection to a minimum: **you can browse every page, compare vendors and copy coupon codes without creating an account or giving us any personal information.**\n\n## Information we collect\n\n### Information you give us\nWhen you send a message through our [contact form](/contact), we collect:\n\n- your **name** and **email address**\n- the **topic**, any **vendor** you mention, and your **message**\n- the page you sent it from\n\nWe use this only to read and reply to your message, and to fix any listing you report.\n\n### Information collected automatically\n- **Anonymous click and copy counts.** When you click a \"Visit\" or \"Get deal\" button, our server adds one to that vendor's click count before sending you to the vendor's website. When you copy a code, we add one to that code's use count. These are simple totals. **They are not linked to you, your device or your IP address.**\n- **Basic server logs.** Like nearly every website, our server records technical request details (the page requested, the time, the response status and size) to keep the site running, secure and fast. Hosting providers may also log IP addresses for security and abuse prevention.\n- **Analytics (only if enabled).** We may use a privacy-respecting analytics service, such as Google Analytics, to understand which pages are useful. If enabled, it may set cookies and collect information such as pages viewed, approximate location (country or city), device and browser type, and how you arrived at the site. We do not use analytics to identify you personally.\n\n## Cookies and similar technologies\n\nThe public pages of Peptide Codes **do not set their own cookies** for tracking or advertising, and we do not show third-party ads.\n\n- **Analytics cookies** may be set only if we enable an analytics service, as described above. You can block or delete cookies in your browser settings, and you can opt out of Google Analytics with Google's [browser opt-out add-on](https://tools.google.com/dlpage/gaoptout).\n- **Admin sign-in.** Our site administrators sign in to a private dashboard, which stores a sign-in token in their own browser. This does not apply to visitors.\n- **Vendor websites.** When you click through to a vendor, that vendor (and its affiliate tracking provider) may set its own cookies to record that you came from us, so that any commission can be credited. Those cookies are controlled by the vendor and covered by **the vendor's** privacy policy, not this one.\n\n## How we use information\n\nWe use the information above to:\n\n- reply to your messages and handle requests\n- correct and update coupon codes, prices and vendor details\n- understand which vendors, codes and pages visitors find useful\n- keep the site secure, prevent spam and abuse, and fix problems\n- meet legal obligations\n\n## What we don't do\n\n- We **do not sell** your personal information.\n- We **do not share** your contact details with vendors without your permission.\n- We **do not use** your information for advertising profiles.\n- We **do not knowingly collect** information from anyone under 18.\n\n## When we share information\n\nWe share information only:\n\n- with **service providers** who help us run the site (for example hosting and, if enabled, analytics), under agreements that limit their use of the data\n- if **required by law**, or to protect the rights, property or safety of our users, the public or us\n- as part of a **business transfer**, such as a merger or sale, in which case this policy continues to apply to your information\n\n## How long we keep it\n\n- **Contact messages** are kept for as long as needed to deal with your request, and normally deleted within 24 months.\n- **Click and copy counts** are anonymous totals and may be kept indefinitely.\n- **Server logs** are kept for a short period for security and troubleshooting, then deleted or anonymised.\n\n## Security\n\nWe protect information with reasonable technical and organisational measures, including encrypted connections (HTTPS) when the site is served over HTTPS, access controls on our admin dashboard, and rate limiting and spam filtering on our forms. No method of storage or transmission is completely secure, so we cannot guarantee absolute security.\n\n## Your rights and choices\n\nDepending on where you live — for example under the GDPR in the EU and UK, or the CCPA/CPRA in California — you may have the right to:\n\n- **access** the personal information we hold about you\n- **correct** information that is inaccurate\n- **delete** your information\n- **object to or restrict** certain processing\n- **withdraw consent** where we rely on it\n- **complain** to your local data protection authority\n\nTo make a request, email [wayne.enterprises.585@gmail.com](mailto:wayne.enterprises.585@gmail.com) or use our [contact form](/contact) and choose \"Privacy request\". We will respond within the time required by applicable law, and we will not treat you differently for exercising your rights.\n\n## International visitors\n\nOur service providers may process information in the United States and other countries whose data protection laws may differ from those where you live. Where required, we rely on appropriate safeguards for these transfers.\n\n## Changes to this policy\n\nWe may update this Privacy Policy from time to time. The version on this page is always the current one, and significant changes will be highlighted here.\n\n## Contact us\n\nQuestions about this policy or your information? Email us at [wayne.enterprises.585@gmail.com](mailto:wayne.enterprises.585@gmail.com), or use our [contact form](/contact) and choose \"Privacy request\".\n",
+    "showInFooter": true,
+    "published": true,
+    "seo": {
+     "title": "Privacy Policy – Cookies, Analytics & Your Data",
+     "description": "How Peptide Codes handles your information: contact form data, anonymous click counts, cookies and analytics, affiliate links, data retention and your privacy rights.",
+     "keywords": "",
+     "ogImage": "",
+     "canonical": "",
+     "noindex": false
+    },
+    "createdAt": {
+     "$date": {
+      "$numberLong": "1797019069114"
+     }
+    },
+    "updatedAt": {
+     "$date": {
+      "$numberLong": "1797282162371"
+     }
+    },
+    "__v": {
+     "$numberInt": "0"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b1c55bde4dc1e05c9ab22df"
+    },
+    "title": "Contact",
+    "slug": "contact",
+    "content": "Have a question about a peptide vendor, a discount code that didn't work, or a correction to one of our pages? Use the form below and we'll get back to you — usually within **2 business days**.\n\n**[Send us a message ↓](#contact-form)**\n\n## How we can help\n\n- **A coupon code isn't working.** Tell us the vendor, the exact code, what was in your cart and the message checkout showed. We'll re-test it and update or remove the listing.\n- **Prices, COAs or vendor details look wrong.** Point us to the page and what has changed. We correct vendor facts from the vendor's own website.\n- **Questions about a vendor or a peptide listing.** We can explain how we compare vendors and calculate price per mg. We can't give medical or dosing advice.\n- **Privacy requests.** Ask what personal information we hold about you, or ask us to delete it. See our [Privacy Policy](/privacy).\n\n## For peptide vendors\n\nWant your store listed, or need to update your details? Use our **[vendor listing page](/list-your-store)** — it has a form for new listings and updates. Or send us:\n\n- your store name and website\n- current discount codes, with the discount, terms and any expiry date\n- shipping origin, destinations and delivery times\n- accepted payment methods\n- your COA or lab-testing page and your product count\n\nListing is free, and a listing is never conditional on an affiliate agreement. We check every detail against your website before publishing it.\n\n## Before you write\n\n- **Order problems** — tracking, refunds, damaged or missing packages — must go to the vendor you bought from. We are not the seller and cannot see or change orders.\n- **Coupon terms** are set by each vendor. Some codes are limited to one use, first orders, or a minimum spend.\n",
+    "showInFooter": true,
+    "published": true,
+    "seo": {
+     "title": "Contact Us – Report a Code, Vendor Updates & Support",
+     "description": "Contact Peptide Codes to report a peptide coupon code that isn’t working, correct a price or vendor detail, list your peptide store, or make a privacy request.",
+     "keywords": "",
+     "ogImage": "",
+     "canonical": "",
+     "noindex": false
+    },
+    "createdAt": {
+     "$date": {
+      "$numberLong": "1797019069117"
+     }
+    },
+    "updatedAt": {
+     "$date": {
+      "$numberLong": "1797282452399"
+     }
+    },
+    "__v": {
+     "$numberInt": "0"
+    }
+   }
+  ]
+ }
+}

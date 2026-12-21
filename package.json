@@ -1,0 +1,22 @@
+{
+  "name": "peptide-codes",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Peptide coupon code website (MERN) with admin dashboard",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "install:all": "npm install && npm install --prefix server && npm install --prefix client",
+    "dev": "concurrently -k -n server,client -c green,cyan \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
+    "build": "npm run build --prefix client",
+    "pages": "npm run pages --prefix server",
+    "export-data": "npm run export-data --prefix server",
+    "render-build": "npm ci --prefix client --include=dev && npm ci --prefix server --omit=dev && npm run build --prefix client",
+    "start": "node server/src/index.js",
+    "seed": "npm run seed --prefix server"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}

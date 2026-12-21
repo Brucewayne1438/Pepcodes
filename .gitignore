@@ -1,0 +1,23 @@
+node_modules/
+client/dist/
+client/dist-server/
+client/dist-pages/
+client/dist-pages.tmp/
+client/dist-pages.old/
+server/.env
+server/.data/
+server/uploads/*
+!server/uploads/.gitkeep
+*.log
+.DS_Store
+
+# Local tool settings
+.claude/
+
+# Clean copy made for uploading to GitHub
+upload-to-github/
+
+# Exported static HTML copy
+site-html/
+site-html.zip
+site-text/
