@@ -9,7 +9,8 @@
     "start": "node src/index.js",
     "pages": "node -e \"process.env.NODE_ENV='production';process.env.GENERATE_PAGES_ONLY='1';import('./src/index.js')\"",
     "seed": "node src/seed.js --force",
-    "export-data": "node src/snapshot.js export"
+    "export-data": "node src/snapshot.js export",
+    "export-static": "node -e \"process.env.NODE_ENV='production';process.env.STATIC_EXPORT='1';process.env.PORT=process.env.PORT||'5071';import('./src/index.js')\""
   },
   "dependencies": {
     "bcryptjs": "^2.4.3",

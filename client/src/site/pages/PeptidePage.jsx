@@ -1,7 +1,7 @@
 import { useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { useFetch } from '../../lib/useFetch.js';
-import { md, vendorPath } from '../../lib/util.js';
+import { md, vendorPath, goListingPath } from '../../lib/util.js';
 import { Crumbs, Seo, Loading, Faq, BrandLogo, CodeTicket } from '../components/Bits.jsx';
 import { Ico } from '../components/Icons.jsx';
 import NotFound from './NotFound.jsx';
@@ -124,7 +124,7 @@ export default function PeptidePage({ slug }) {
                       : <span className="vl-none">No code</span>}
                   </div>
                   <div className="ot-go">
-                    <a className="btn btn-primary ot-buy" href={`/go/${l.brand.slug}?l=${l._id}`} target="_blank" rel="nofollow sponsored noopener">
+                    <a className="btn btn-primary ot-buy" href={goListingPath(l.brand.slug, l._id)} target="_blank" rel="nofollow sponsored noopener">
                       Buy <Ico name="arrowRight" size={14} />
                     </a>
                   </div>

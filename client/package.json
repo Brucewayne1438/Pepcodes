@@ -6,7 +6,8 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build && vite build --ssr src/entry-server.jsx --outDir dist-server",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "build:static": "vite build --mode static --outDir dist-static-client && vite build --mode static --ssr src/entry-server.jsx --outDir dist-static-server"
   },
   "dependencies": {
     "dompurify": "^3.2.0",

@@ -7,7 +7,10 @@ import CouponTable from '../components/CouponTable.jsx';
 export default function Search() {
   const [params] = useSearchParams();
   const q = params.get('q') || '';
-  const { data, loading } = useFetch(`/api/search?q=${encodeURIComponent(q)}`, [q]);
+  const res = useFetch(`/api/search?q=${encodeURIComponent(q)}`, [q]);
+  const loading = res.loading;
+  // Never crash on a failed or not-yet-arrived result: show 'no matches' instead
+  const data = res.data || { brands: [], posts: [], peptides: [] };
 
   return (
     <>

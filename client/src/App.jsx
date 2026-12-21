@@ -16,7 +16,16 @@ import ListYourStore from './site/pages/ListYourStore.jsx';
 import BestCodes from './site/pages/BestCodes.jsx';
 import NotFound from './site/pages/NotFound.jsx';
 
-const AdminApp = lazy(() => import('./admin/AdminApp.jsx'));
+// Static build (GitHub Pages) has no server, so the admin runs only on the owner's computer
+const AdminApp = import.meta.env.VITE_STATIC === '1'
+  ? () => (
+      <main style={{ maxWidth: 560, margin: '96px auto', padding: '0 24px', fontFamily: 'system-ui, sans-serif', lineHeight: 1.6 }}>
+        <h1 style={{ fontSize: 28 }}>Admin isn't available here</h1>
+        <p>This version of the site is published as static pages. The admin dashboard runs on the owner's computer; changes made there are published to this site.</p>
+        <p><a href="/">← Back to the site</a></p>
+      </main>
+    )
+  : lazy(() => import('./admin/AdminApp.jsx'));
 
 const SUFFIX = '-discount-code';
 

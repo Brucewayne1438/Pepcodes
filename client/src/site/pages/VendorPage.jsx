@@ -2,7 +2,7 @@ import { useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { siteOrigin } from '../../lib/ssr.js';
 import { useFetch } from '../../lib/useFetch.js';
-import { md, fmtDate, brandPath, vendorPath, fillTokens, APPLIES } from '../../lib/util.js';
+import { md, fmtDate, brandPath, vendorPath, fillTokens, APPLIES, goListingPath } from '../../lib/util.js';
 import { BrandLogo, CodeTicket, VisitLink, Crumbs, Faq, Seo, Loading } from '../components/Bits.jsx';
 import { Ico, Flag } from '../components/Icons.jsx';
 import { GradeBadge, PayIcons } from '../components/CouponTable.jsx';
@@ -165,7 +165,7 @@ export default function VendorPage({ slug }) {
                         </div>
                         <div className="ot-mg num">{r.perMg != null ? money(r.perMg) : '—'}</div>
                         <div className="ot-go">
-                          <a className="btn btn-primary ot-buy" href={`/go/${brand.slug}?l=${r._id}`} target="_blank" rel="nofollow sponsored noopener">Buy <Ico name="arrowRight" size={14} /></a>
+                          <a className="btn btn-primary ot-buy" href={goListingPath(brand.slug, r._id)} target="_blank" rel="nofollow sponsored noopener">Buy <Ico name="arrowRight" size={14} /></a>
                         </div>
                       </div>
                     ))}

@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { api } from '../../lib/api.js';
+import { IS_STATIC, openEmailDraft } from '../../lib/util.js';
 import { useFetch } from '../../lib/useFetch.js';
 import { useSite } from '../SiteLayout.jsx';
 import { Crumbs, Faq, Seo } from '../components/Bits.jsx';
@@ -46,6 +47,24 @@ export default function ListYourStore() {
     setError('');
     if (!isUpdate && !f.codes.some((c) => c.code || c.discount)) return setError('Please add at least one discount code or deal.');
     if (isUpdate && !f.changes.trim() && !f.codes.some((c) => c.code)) return setError('Tell us what has changed.');
+    // Static site (GitHub Pages): no server, so prepare an email with every answer instead
+    if (IS_STATIC) {
+      const codes = f.codes.filter((c) => c.code || c.discount).map((c) => `- ${c.code || '(no code)'}: ${c.discount}${c.terms ? ` (${c.terms})` : ''}${c.expires ? `, ends ${c.expires}` : ''}`).join('\n');
+      const lines = [
+        `Request: ${isUpdate ? 'Update my listing' : 'New listing'}`,
+        `Store: ${f.storeName} (${f.storeUrl})`,
+        `Contact: ${f.name} <${f.email}>${f.role ? `, ${f.role}` : ''}`,
+        codes && `Codes:\n${codes}`,
+        (f.shipsFrom || f.shipsTo || f.deliveryTime || f.freeShipping) && `Shipping: from ${f.shipsFrom || '-'} to ${f.shipsTo || '-'}, ${f.deliveryTime || '-'}${f.freeShipping ? `, free shipping ${f.freeShipping}` : ''}`,
+        (f.payments.length || f.otherPayments) && `Payments: ${[...f.payments, f.otherPayments].filter(Boolean).join(', ')}`,
+        (f.coaUrl || f.testingLabs || f.productCount) && `Lab testing: ${f.coaUrl || '-'} · labs: ${f.testingLabs || '-'} · products: ${f.productCount || '-'}`,
+        f.shippingUrl && `Shipping/refund policy: ${f.shippingUrl}`,
+        f.affiliateUrl && `Affiliate program: ${f.affiliateUrl}`,
+        f.changes && `\n${isUpdate ? 'What changed' : 'Notes'}:\n${f.changes}`,
+      ].filter(Boolean);
+      if (openEmailDraft(email, `[Peptide Codes] ${isUpdate ? 'Listing update' : 'New listing'}: ${f.storeName}`, lines.join('\n'))) { setSentType('mailed'); setState('sent'); return; }
+      return setError('Email is not available right now. Please try again later.');
+    }
     setState('sending');
     try {
       await api.post('/api/vendor-listing', f);
@@ -136,8 +155,17 @@ export default function ListYourStore() {
             <div className="contact-sent" role="status">
               <span className="contact-ico" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="m5 12 5 5 9-10" /></svg></span>
               <div>
-                <b>Thanks — we've received your {sentType === 'update' ? 'update' : 'listing request'}.</b>
-                <p>We'll check the details against your website and reply to the email you gave us, usually within 3–5 business days.</p>
+                {sentType === 'mailed' ? (
+                  <>
+                    <b>Your email app should now be open with all your details filled in.</b>
+                    <p>Just press <strong>Send</strong> there. If nothing opened, email us at <a href={`mailto:${email}`}>{email}</a>.</p>
+                  </>
+                ) : (
+                  <>
+                    <b>Thanks — we've received your {sentType === 'update' ? 'update' : 'listing request'}.</b>
+                    <p>We'll check the details against your website and reply to the email you gave us, usually within 3–5 business days.</p>
+                  </>
+                )}
                 <button type="button" className="btn btn-ghost btn-sm" onClick={() => setState('idle')}>Send another</button>
               </div>
             </div>

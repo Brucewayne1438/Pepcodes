@@ -16,6 +16,7 @@ import { sitemap, robots, headFor, siteHeadExtras } from './seo.js';
 import { asyncH, escapeHtml } from './utils.js';
 import { ensureSeed } from './seed.js';
 import { importSnapshotIfEmpty } from './snapshot.js';
+import { exportStatic } from './static-export.js';
 import { fileForPath, generatePages, makeScheduler } from './pages.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -74,8 +75,10 @@ app.get('/robots.txt', asyncH(robots));
 
 /* Production: every page is rendered to complete HTML on the server (content, title, description, links),
    so each URL is its own page for Google. The browser then takes over for fast navigation. */
-const dist = path.resolve(__dirname, '../../client/dist');
-const ssrEntry = path.resolve(__dirname, '../../client/dist-server/entry-server.js');
+// STATIC_EXPORT=1 renders the GitHub Pages build (client/dist-static-client + dist-static-server) instead
+const STATIC_EXPORT = !!process.env.STATIC_EXPORT;
+const dist = path.resolve(__dirname, STATIC_EXPORT ? '../../client/dist-static-client' : '../../client/dist');
+const ssrEntry = path.resolve(__dirname, STATIC_EXPORT ? '../../client/dist-static-server/entry-server.js' : '../../client/dist-server/entry-server.js');
 const port = Number(process.env.PORT) || 5000;
 
 let htmlFor = null;
@@ -97,7 +100,7 @@ if (isProd && fs.existsSync(dist)) {
       .replace(/<title>.*?<\/title>/, page.head.includes('<title') ? '' : '<title>Peptide Codes</title>')
       .replace('<!--app-head-->', `${page.head}\n    ${extras}`)
       .replace('<div id="root"></div>', `<div id="root">${page.html}</div><script>window.__DATA__=${safeJson(page.data)}</script>`);
-    return { status: page.status, html };
+    return { status: page.status, html, data: page.data };
   };
   if (!render) htmlFor = null;
 
@@ -148,7 +151,7 @@ async function renderPage(render, url, origin) {
         const body = await r.json().catch(() => ({}));
         data[u] = r.ok ? { data: body } : { error: { status: r.status, message: body.error || `Request failed (${r.status})` } };
       } catch (e) {
-        data[u] = { error: { status: 500, message: 'Unavailable' } };
+        data[u] = { error: { status: 500, message: `Unavailable (${e.cause?.code || e.cause?.message || e.message})` } };
       }
     }));
   }
@@ -171,6 +174,11 @@ await ensureSeed();
 app.listen(port, async () => {
   console.log(`[server] http://localhost:${port}`);
   if (!htmlFor) return;
+  if (STATIC_EXPORT) {
+    const origin = (process.env.SITE_URL || `http://localhost:${port}`).replace(/\/$/, '');
+    await exportStatic({ htmlFor, origin, port, distDir: dist }).catch((e) => { console.error('[static] export failed:', e); process.exitCode = 1; });
+    process.exit();
+  }
   // Build one HTML file per page at start-up, then again after each content change
   const origin = (process.env.SITE_URL || `http://localhost:${port}`).replace(/\/$/, '');
   const run = () => generatePages((url) => htmlFor(url, origin));

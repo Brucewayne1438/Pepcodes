@@ -1,6 +1,9 @@
 node_modules/
 client/dist/
 client/dist-server/
+client/dist-static/
+client/dist-static-client/
+client/dist-static-server/
 client/dist-pages/
 client/dist-pages.tmp/
 client/dist-pages.old/

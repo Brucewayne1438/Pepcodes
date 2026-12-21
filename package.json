@@ -12,6 +12,7 @@
     "build": "npm run build --prefix client",
     "pages": "npm run pages --prefix server",
     "export-data": "npm run export-data --prefix server",
+    "static": "npm run build:static --prefix client && npm run export-static --prefix server",
     "render-build": "npm ci --prefix client --include=dev && npm ci --prefix server --omit=dev && npm run build --prefix client",
     "start": "node server/src/index.js",
     "seed": "npm run seed --prefix server"

@@ -59,7 +59,17 @@ export function freshness(d) {
 export const brandPath = (slug) => `/coupons/${slug}-discount-code`;
 /** Vendor review & prices page — targets "brand review / legit / prices / COA" searches */
 export const vendorPath = (slug) => `/vendors/${slug}`;
-export const goPath = (slug, couponId) => `/go/${slug}${couponId ? `?c=${couponId}` : ''}`;
+// Static (GitHub Pages) build: redirect pages live at /go/<slug>/ (trailing slash keeps the query on static hosts)
+export const IS_STATIC = import.meta.env.VITE_STATIC === '1';
+export const goPath = (slug, couponId) => `/go/${slug}${IS_STATIC ? '/' : ''}${couponId ? `?c=${couponId}` : ''}`;
+export const goListingPath = (slug, listingId) => `/go/${slug}${IS_STATIC ? '/' : ''}?l=${listingId}`;
+
+/** Opens the visitor's email app with a ready-to-send message (static site: forms have no server). */
+export function openEmailDraft(to, subject, body) {
+  if (typeof window === 'undefined' || !to) return false;
+  window.location.href = `mailto:${to}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+  return true;
+}
 
 export const APPLIES = {
   sitewide: 'Sitewide',

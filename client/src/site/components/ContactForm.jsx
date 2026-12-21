@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { api } from '../../lib/api.js';
+import { IS_STATIC, openEmailDraft } from '../../lib/util.js';
 import { useSite } from '../SiteLayout.jsx';
 
 const TOPICS = [
@@ -30,6 +31,12 @@ export default function ContactForm() {
     e.preventDefault();
     setError('');
     if (f.message.trim().length < 10) return setError('Please add a little more detail to your message.');
+    // Static site (GitHub Pages): no server to save messages, so prepare an email instead
+    if (IS_STATIC) {
+      const body = `Name: ${f.name}\nEmail: ${f.email}\nTopic: ${f.topic}${f.vendor ? `\nVendor: ${f.vendor}` : ''}\n\n${f.message}`;
+      if (openEmailDraft(email, `[Peptide Codes] ${f.topic}${f.vendor ? ` – ${f.vendor}` : ''}`, body)) { setState('mailed'); return; }
+      return setError('Email is not available right now. Please try again later.');
+    }
     setState('sending');
     try {
       await api.post('/api/contact', { ...f, pageUrl: typeof window !== 'undefined' ? window.location.pathname : '' });
@@ -60,7 +67,16 @@ export default function ContactForm() {
         <h2 id="contact-form-title" className="display h-md">Send us a message</h2>
         <p className="muted">We read every message and usually reply within 2 business days.{email && <> You can also email <a href={`mailto:${email}`}>{email}</a>.</>}</p>
 
-        {state === 'sent' ? (
+        {state === 'mailed' ? (
+          <div className="contact-sent" role="status">
+            <span className="contact-ico" aria-hidden="true">{ICONS.check}</span>
+            <div>
+              <b>Your email app should now be open with your message ready.</b>
+              <p>Just press <strong>Send</strong> there. If nothing opened, email us at <a href={`mailto:${email}`}>{email}</a>.</p>
+              <button type="button" className="btn btn-ghost btn-sm" onClick={() => setState('idle')}>Back to the form</button>
+            </div>
+          </div>
+        ) : state === 'sent' ? (
           <div className="contact-sent" role="status">
             <span className="contact-ico" aria-hidden="true">{ICONS.check}</span>
             <div>
