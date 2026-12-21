@@ -24,3 +24,6 @@ upload-to-github/
 site-html/
 site-html.zip
 site-text/
+
+# Published GitHub Pages copy (its own repository)
+github-pages/
