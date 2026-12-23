@@ -167,14 +167,14 @@
      "homeTitle": "Peptide Coupon & Discount Codes",
      "homeDescription": "Verified peptide vendor coupon codes, tested at checkout and dated. Compare discounts, coverage and vendors in one place.",
      "couponsTitle": "Peptide Promo Codes: {count} Verified Coupons",
-     "couponsDescription": "Every active peptide promo code in one sortable table, with discount, coverage and last-verified date.",
+     "couponsDescription": "Every active peptide promo code in one sortable table: discount, coverage, shipping and payment options for {count} vendors, each code checked by hand.",
      "brandsTitle": "Peptide Vendors A–Z | Peptide Codes",
-     "brandsDescription": "Browse every peptide vendor we track, with their best current discount.",
-     "guidesTitle": "Peptide Buying Guides | Peptide Codes",
-     "guidesDescription": "Plain-language guides to coupon codes, price per mg and reading a COA.",
+     "brandsDescription": "Compare peptide vendors side by side: COA lab reports, product counts, shipping times, payment methods and each vendor’s best discount code.",
+     "guidesTitle": "Peptide Buying Guides: Codes, Prices & COAs",
+     "guidesDescription": "Plain-language peptide buying guides: compare prices per mg, fix coupon codes that fail at checkout, and understand codes, deals and lab reports.",
      "brandTitleTemplate": "{brand} Discount Code: {discount} Off",
      "brandDescriptionTemplate": "The current {brand} discount code gives {discount} off. Checked by hand, with terms, coverage and how to apply it.",
-     "ogImage": "",
+     "ogImage": "/og-image.png",
      "twitterHandle": "",
      "googleVerification": "",
      "bingVerification": "",
@@ -189,7 +189,7 @@
     },
     "updatedAt": {
      "$date": {
-      "$numberLong": "1797875613899"
+      "$numberLong": "1798044358178"
      }
     },
     "__v": {
@@ -6667,7 +6667,7 @@
     },
     "seo": {
      "title": "",
-     "description": "",
+     "description": "Coupon code, promo code or discount code? Learn the real differences, how peptide vendors apply each one, and which saves you more at checkout.",
      "keywords": "",
      "ogImage": "",
      "canonical": "",
@@ -6681,7 +6681,7 @@
     },
     "updatedAt": {
      "$date": {
-      "$numberLong": "1797019069096"
+      "$numberLong": "1798044358290"
      }
     },
     "__v": {
@@ -6708,7 +6708,7 @@
     },
     "seo": {
      "title": "",
-     "description": "",
+     "description": "Seven common reasons a peptide coupon code is rejected at checkout — sale items, minimums, first-order limits — and how to fix each one fast.",
      "keywords": "",
      "ogImage": "",
      "canonical": "",
@@ -6722,7 +6722,7 @@
     },
     "updatedAt": {
      "$date": {
-      "$numberLong": "1797019069099"
+      "$numberLong": "1798044358284"
      }
     },
     "__v": {
@@ -6749,7 +6749,7 @@
     },
     "seo": {
      "title": "",
-     "description": "",
+     "description": "The percentage off isn’t the price you pay. Learn the quick maths to compare peptide prices by the milligram and find the real best deal.",
      "keywords": "",
      "ogImage": "",
      "canonical": "",
@@ -6763,7 +6763,7 @@
     },
     "updatedAt": {
      "$date": {
-      "$numberLong": "1797019069102"
+      "$numberLong": "1798044358278"
      }
     },
     "__v": {
@@ -6782,8 +6782,8 @@
     "showInFooter": true,
     "published": true,
     "seo": {
-     "title": "About Us – Peptide Vendor Reviews, Prices & Discount Codes",
-     "description": "Peptide Codes is an independent directory comparing peptide vendors, prices per mg, COAs and verified peptide coupon codes. Learn how we test codes and rank vendors.",
+     "title": "About Us: Peptide Vendor Reviews & Codes",
+     "description": "Peptide Codes is an independent directory comparing peptide vendors, prices per mg, COAs and verified coupon codes. See how we test codes and rank vendors.",
      "keywords": "",
      "ogImage": "",
      "canonical": "",
@@ -6796,7 +6796,7 @@
     },
     "updatedAt": {
      "$date": {
-      "$numberLong": "1797282452390"
+      "$numberLong": "1798044358225"
      }
     },
     "__v": {
@@ -6813,8 +6813,8 @@
     "showInFooter": true,
     "published": true,
     "seo": {
-     "title": "Disclaimer – Research Use Only & Informational Purposes",
-     "description": "Peptide Codes lists peptide vendors, prices and discount codes for informational purposes only. Products are for research use only. Always verify details with the vendor.",
+     "title": "Disclaimer: Research Use Only",
+     "description": "Peptide Codes lists peptide vendors, prices and discount codes for information only. Products are research use only; always verify details with the vendor.",
      "keywords": "",
      "ogImage": "",
      "canonical": "",
@@ -6827,7 +6827,7 @@
     },
     "updatedAt": {
      "$date": {
-      "$numberLong": "1797282162361"
+      "$numberLong": "1798044408434"
      }
     },
     "__v": {
@@ -6844,8 +6844,8 @@
     "showInFooter": true,
     "published": true,
     "seo": {
-     "title": "Privacy Policy – Cookies, Analytics & Your Data",
-     "description": "How Peptide Codes handles your information: contact form data, anonymous click counts, cookies and analytics, affiliate links, data retention and your privacy rights.",
+     "title": "Privacy Policy: Cookies & Your Data",
+     "description": "How Peptide Codes handles your information: contact messages, cookies and analytics, affiliate links, data retention and the privacy rights you have.",
      "keywords": "",
      "ogImage": "",
      "canonical": "",
@@ -6858,7 +6858,7 @@
     },
     "updatedAt": {
      "$date": {
-      "$numberLong": "1797282162371"
+      "$numberLong": "1798044358248"
      }
     },
     "__v": {
@@ -6875,8 +6875,8 @@
     "showInFooter": true,
     "published": true,
     "seo": {
-     "title": "Contact Us – Report a Code, Vendor Updates & Support",
-     "description": "Contact Peptide Codes to report a peptide coupon code that isn’t working, correct a price or vendor detail, list your peptide store, or make a privacy request.",
+     "title": "Contact Us: Report a Code or Vendor Update",
+     "description": "Contact Peptide Codes to report a coupon code that isn’t working, correct a price or vendor detail, list your peptide store, or make a privacy request.",
      "keywords": "",
      "ogImage": "",
      "canonical": "",
@@ -6889,7 +6889,7 @@
     },
     "updatedAt": {
      "$date": {
-      "$numberLong": "1797282452399"
+      "$numberLong": "1798044358232"
      }
     },
     "__v": {
