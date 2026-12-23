@@ -35,7 +35,9 @@ r.get('/home', asyncH(async (_req, res) => {
   const cards = await brandCards();
   const posts = await Post.find({ published: true }).sort({ publishedAt: -1 }).limit(3)
     .select('title slug excerpt coverImage publishedAt readingMinutes').lean();
-  res.json({ brands: cards, stats: stats(cards), posts, peptides: await homePeptides() });
+  const [lc, lb] = await Promise.all([Coupon.findOne().sort({ updatedAt: -1 }).select('updatedAt').lean(), Brand.findOne().sort({ updatedAt: -1 }).select('updatedAt').lean()]);
+  const contentUpdatedAt = [lc?.updatedAt, lb?.updatedAt].filter(Boolean).sort((a, b) => b - a)[0] || null;
+  res.json({ brands: cards, stats: { ...stats(cards), contentUpdatedAt }, posts, peptides: await homePeptides() });
 }));
 
 r.get('/brands', asyncH(async (_req, res) => {

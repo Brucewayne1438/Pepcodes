@@ -132,8 +132,7 @@ function Footer({ settings, brands }) {
   const top = brands
     .filter((b) => b.bestCode || b.primary)
     .map((b) => ({ ...b, show: b.bestCode || b.primary }))
-    .sort((a, b) => (b.show.rank ?? b.bestRank ?? 0) - (a.show.rank ?? a.bestRank ?? 0) || (b.trendScore || 0) - (a.trendScore || 0))
-    .slice(0, 8);
+    .sort((a, b) => (b.show.rank ?? b.bestRank ?? 0) - (a.show.rank ?? a.bestRank ?? 0) || (b.trendScore || 0) - (a.trendScore || 0));
   const { data: posts } = useFetch('/api/posts');
 
   return (

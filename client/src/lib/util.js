@@ -36,6 +36,9 @@ export function mdInline(src) {
 }
 
 // Month and day only (no year). Used for coupon expiry dates; the site shows no update dates.
+/** "Dec 23, 2026" — fixed time zone so the server-rendered and browser text match */
+export const fmtDay = (d) => (d ? new Date(d).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'America/New_York' }) : '');
+
 export function fmtDate(d, opts = { month: 'short', day: 'numeric' }) {
   if (!d) return '—';
   return new Date(d).toLocaleDateString('en-US', opts);

@@ -3,7 +3,7 @@ import { Link, useLocation } from 'react-router-dom';
 import { Helmet } from 'react-helmet-async';
 import { siteOrigin, pageUrl, trimDescription } from '../../lib/ssr.js';
 import { useSite } from '../SiteLayout.jsx';
-import { initials, copyText, fmtDate, md, goPath } from '../../lib/util.js';
+import { fmtDay, initials, copyText, fmtDate, md, goPath } from '../../lib/util.js';
 import { api } from '../../lib/api.js';
 import { Check, External } from './Icons.jsx';
 
@@ -60,7 +60,7 @@ export function Verified({ date }) {
   if (!date) return null;
   return (
     <span className="badge badge-verified">
-      <Check size={11} /> Verified
+      <Check size={11} /> Verified {fmtDay(date)}
     </span>
   );
 }
@@ -124,7 +124,7 @@ export function Faq({ items, withSchema = true }) {
 }
 
 /** Per-page <head>. Titles support {month} {year} tokens. */
-export function Seo({ title, description, image, noindex, canonical, type = 'website', children }) {
+export function Seo({ title, description, image, noindex, canonical, type = 'website', descMax = 158, children }) {
   const { settings } = useSite();
   const { pathname } = useLocation();
   const origin = siteOrigin();
@@ -132,7 +132,7 @@ export function Seo({ title, description, image, noindex, canonical, type = 'web
   // Every page gets a share image: the page's own, else the site default (Admin → SEO), else /og-image.png
   const img = image || settings?.seo?.ogImage || '/og-image.png';
   const abs = img && img.startsWith('/') ? origin + img : img;
-  const desc = description ? trimDescription(description) : '';
+  const desc = description ? trimDescription(description, descMax) : '';
   return (
     // defer={false}: update the title/canonical immediately on navigation (no wait for a repaint)
     <Helmet defer={false}>

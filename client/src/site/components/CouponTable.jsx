@@ -2,9 +2,9 @@ import { useEffect, useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { BrandLogo, VisitLink } from './Bits.jsx';
 import { useSite } from '../SiteLayout.jsx';
-import { brandPath, vendorPath, copyText } from '../../lib/util.js';
+import { fmtDay, brandPath, vendorPath, copyText } from '../../lib/util.js';
 import { api } from '../../lib/api.js';
-import { Ico, Flag, SearchIcon } from './Icons.jsx';
+import { Ico, Flag, SearchIcon, Check } from './Icons.jsx';
 import { isPriorityVendor } from '../priority.js';
 
 /* ---------- helpers ---------- */
@@ -337,7 +337,7 @@ export default function CouponTable({ brands, linkTo = 'coupon' }) {
                 <span className="vl-ship-pay"><PayIcons methods={b.paymentMethods} max={5} /></span>
               </div>
               <div className="vl-c-pay" role="cell"><span className="vl-m">Payment</span><PayIcons methods={b.paymentMethods} /></div>
-              <div className="vl-coupon" role="cell"><CouponBox brand={b} /></div>
+              <div className="vl-coupon" role="cell"><CouponBox brand={b} />{b.primary?.verifiedAt && <span className="vl-verified"><Check size={11} /> Verified {fmtDay(b.primary.verifiedAt)}</span>}</div>
               <div className="vl-actions" role="cell">
                 <Link to={pagePath(b.slug)} className="btn btn-ghost vl-profile">{pageLabel} <Ico name="arrowRight" size={14} /></Link>
                 <VisitLink slug={b.slug} couponId={b.primary._id} className="btn btn-primary vl-visit">Visit</VisitLink>
@@ -363,6 +363,7 @@ export default function CouponTable({ brands, linkTo = 'coupon' }) {
                 <div><span className="vl-m">Payment</span><PayIcons methods={b.paymentMethods} max={3} /></div>
               </div>
               <CouponBox brand={b} />
+              {b.primary?.verifiedAt && <span className="vl-verified"><Check size={11} /> Verified {fmtDay(b.primary.verifiedAt)}</span>}
               <div className="vl-actions">
                 <Link to={pagePath(b.slug)} className="btn btn-ghost vl-profile">{pageLabel} <Ico name="arrowRight" size={14} /></Link>
                 <VisitLink slug={b.slug} couponId={b.primary._id} className="btn btn-primary vl-visit">Visit</VisitLink>

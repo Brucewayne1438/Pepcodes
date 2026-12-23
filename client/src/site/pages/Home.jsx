@@ -4,7 +4,7 @@ import { Link, useNavigate } from 'react-router-dom';
 import { Helmet } from 'react-helmet-async';
 import { useFetch } from '../../lib/useFetch.js';
 import { useSite } from '../SiteLayout.jsx';
-import { fillTokens, md, mdInline, brandPath, vendorPath, fmtDate, APPLIES } from '../../lib/util.js';
+import { fillTokens, md, mdInline, brandPath, vendorPath, fmtDate, fmtDay, APPLIES } from '../../lib/util.js';
 import { BrandLogo, CodeTicket, VisitLink, Verified, Faq, Seo, Loading } from '../components/Bits.jsx';
 import CouponTable from '../components/CouponTable.jsx';
 import { SearchIcon, Ico } from '../components/Icons.jsx';
@@ -64,9 +64,10 @@ export default function Home() {
   return (
     <>
       <Seo
-        title={fillTokens(settings.seo.homeTitle, ctx)}
+        descMax={170}
+        title={vs ? `Peptide Coupon & Discount Codes (Up to ${vs.top}% Off) — Beat Simple Peptide` : fillTokens(settings.seo.homeTitle, ctx)}
         description={vs
-          ? `Peptide coupon codes up to ${vs.top}% off, checked by hand — bigger savings than the ${vs.competitor.percent}% Simple Peptide coupon code. Compare ${withCodes.length} vendors, COAs and prices.`
+          ? `Compare verified peptide coupon codes up to ${vs.top}% off, beating Simple Peptide's ${vs.competitor.code} (${vs.competitor.percent}% off). Check COAs, shipping, and real price per mg across ${withCodes.length} US vendors.`
           : fillTokens(settings.seo.homeDescription, ctx)}
       >
         <script type="application/ld+json">{JSON.stringify(orgLd)}</script>
@@ -87,6 +88,7 @@ export default function Home() {
                   Simple Peptide's standard code takes <strong>{vs.competitor.percent}% off</strong>. The vendors on our list go up to{' '}
                   <strong className="hero-vs-top">{vs.top}% off</strong> — every code tested against the vendor's checkout and re-checked regularly.
                 </p>
+                {data.stats?.contentUpdatedAt && <p className="hero-updated">Updated {fmtDay(data.stats.contentUpdatedAt)}</p>}
               </>
             ) : (
               <>
@@ -139,6 +141,16 @@ export default function Home() {
               <div style={{ marginTop: 18 }}><Verified date={spotlight.primary.verifiedAt} /></div>
             </article>
           )}
+        </div>
+      </section>
+
+      {/* All codes table */}
+      <section className="section" id="codes">
+        <div className="wrap">
+          <div className="section-head">
+            <h2 className="display h-lg" dangerouslySetInnerHTML={mdInline(fillTokens(h.tableTitle))} />
+          </div>
+          <CouponTable brands={brands} />
         </div>
       </section>
 
@@ -209,90 +221,12 @@ export default function Home() {
         </section>
       )}
 
-      {/* All codes table */}
-      <section className="section" id="codes">
-        <div className="wrap">
-          <div className="section-head">
-            <h2 className="display h-lg" dangerouslySetInnerHTML={mdInline(fillTokens(h.tableTitle))} />
-          </div>
-          <CouponTable brands={brands} />
-        </div>
-      </section>
-
       {/* Explainer */}
       {h.explainer && (
         <section className="section">
           <div className="wrap two-col">
             <h2 className="display h-md" dangerouslySetInnerHTML={mdInline(h.explainerTitle)} />
             <div className="prose" dangerouslySetInnerHTML={md(h.explainer)} />
-          </div>
-        </section>
-      )}
-
-      {/* How to + method */}
-      {(h.howToSteps?.length > 0 || h.methodSteps?.length > 0) && (
-        <section className="section">
-          <div className="wrap">
-            {h.howToSteps?.length > 0 && (
-              <>
-                <h2 className="display h-md" style={{ marginBottom: 28 }}>{h.howToTitle}</h2>
-                <div className="steps" style={{ '--cols': h.howToSteps.length }}>
-                  {h.howToSteps.map((st, i) => (
-                    <div className="step" key={i}><h3>{st.title}</h3><p>{st.body}</p></div>
-                  ))}
-                </div>
-              </>
-            )}
-            {h.methodSteps?.length > 0 && (
-              <div style={{ marginTop: 72 }}>
-                <h2 className="display h-md" style={{ marginBottom: 28 }}>{h.methodTitle}</h2>
-                <div className="steps" style={{ '--cols': h.methodSteps.length }}>
-                  {h.methodSteps.map((st, i) => (
-                    <div className="step" key={i}><h3>{st.title}</h3><p>{st.body}</p></div>
-                  ))}
-                </div>
-              </div>
-            )}
-          </div>
-        </section>
-      )}
-
-      {/* Checklist */}
-      {h.checklist?.length > 0 && (
-        <section className="section">
-          <div className="wrap two-col">
-            <div>
-              <h2 className="display h-md">{h.checklistTitle}</h2>
-              <p className="muted" style={{ marginTop: 14 }}>
-                A discount is only worth it from a vendor you trust. <Link to="/guides" className="arrow-link">Read the guides <span>→</span></Link>
-              </p>
-            </div>
-            <div className="checklist">
-              {h.checklist.map((c, i) => (
-                <div key={i}><h4>{c.title}</h4><p>{c.body}</p></div>
-              ))}
-            </div>
-          </div>
-        </section>
-      )}
-
-      {/* Guides */}
-      {data.posts?.length > 0 && (
-        <section className="section">
-          <div className="wrap">
-            <div className="section-head">
-              <h2 className="display h-lg">Guides</h2>
-              <Link to="/guides" className="arrow-link">All guides <span>→</span></Link>
-            </div>
-            <div className="guide-grid">
-              {data.posts.map((p) => (
-                <Link to={`/guides/${p.slug}`} className="guide-card" key={p._id}>
-                  <span className="eyebrow">{p.readingMinutes} min read</span>
-                  <h3>{p.title}</h3>
-                  <p>{p.excerpt}</p>
-                </Link>
-              ))}
-            </div>
           </div>
         </section>
       )}
