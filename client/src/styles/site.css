@@ -2693,3 +2693,12 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
   .home-find .section-head p, .home-ppm .section-head p { font-size: 14.5px; }
 }
 .coa-note { display: block; margin-top: 6px; font-size: 12px; color: var(--muted); }
+
+/* Tier chip beside the vendor name ("A · 7.4/10") */
+.vl-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; }
+.tier { display: inline-flex; align-items: center; height: 22px; padding: 0 8px; border-radius: 7px; font-size: 12px; font-weight: 600; color: #fff; white-space: nowrap; cursor: help; }
+.tier b { font-weight: 800; }
+.tier-s { background: linear-gradient(160deg, #22a053, #157a3c); }
+.tier-a { background: linear-gradient(160deg, #1f9d8a, #0f766e); }
+.tier-b { background: linear-gradient(160deg, #3b6cf0, #1d4ed8); }
+.tier-c, .tier-d, .tier-e { background: linear-gradient(160deg, #f0b429, #c98a06); }

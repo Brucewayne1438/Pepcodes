@@ -6,7 +6,7 @@
  *
  * Add or remove a prefix here to change which codes get pinned (matching ignores upper/lower case).
  */
-export const PRIORITY_CODE_PREFIXES = ['BRUCE', 'WELLCOME'];
+export const PRIORITY_CODE_PREFIXES = ['BRUCE', 'WELCOME'];
 
 export function isPriorityVendor(brand) {
   const codes = [brand?.primary?.code, brand?.bestCode?.code].filter(Boolean).map((c) => c.toUpperCase());

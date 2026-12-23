@@ -72,8 +72,8 @@
        "body": "We place a cart on the vendor’s site and apply the code before it is published."
       },
       {
-       "title": "Date",
-       "body": "Every code carries the date it last worked. Stale codes are re-tested or removed."
+       "title": "Re-check",
+       "body": "Codes are re-tested at checkout on a regular schedule. Codes that stop working are fixed or removed."
       },
       {
        "title": "Compare",
@@ -134,7 +134,7 @@
     "couponsPage": {
      "title": "All peptide promo codes",
      "intro": "Every active code we track, in one table. Filter by discount, sort by vendor or freshness.",
-     "body": "## How each code is tracked\n\nEach listing records the code itself, the discount it gives, what it applies to, and the date it last worked at checkout. If a vendor runs an automatic discount with no code, it is listed as a deal.\n\n## Why a code might not work\n\n- The cart contains sale items the code excludes\n- The order is below the minimum spend\n- The code is limited to first orders or new accounts\n- Another discount is already applied\n- The code has been retired since we last checked",
+     "body": "## How each code is tracked\n\nEach listing records the code itself, the discount it gives, what it applies to, and that it still works at checkout. If a vendor runs an automatic discount with no code, it is listed as a deal.\n\n## Why a code might not work\n\n- The cart contains sale items the code excludes\n- The order is below the minimum spend\n- The code is limited to first orders or new accounts\n- Another discount is already applied\n- The code has been retired since we last checked",
      "faqs": []
     },
     "brandDefaults": {
@@ -161,7 +161,7 @@
     "seo": {
      "titleSuffix": "| Peptide Codes",
      "homeTitle": "Peptide Coupon & Discount Codes",
-     "homeDescription": "Verified peptide vendor coupon codes, tested at checkout and dated. Compare discounts, coverage and vendors in one place.",
+     "homeDescription": "Verified peptide vendor coupon codes, tested at checkout and re-checked regularly. Compare discounts, coverage and vendors in one place.",
      "couponsTitle": "Peptide Promo Codes: {count} Verified Coupons",
      "couponsDescription": "Every active peptide promo code in one sortable table: discount, coverage, shipping and payment options for {count} vendors, each code checked by hand.",
      "brandsTitle": "Peptide Vendors A–Z | Peptide Codes",
@@ -185,7 +185,7 @@
     },
     "updatedAt": {
      "$date": {
-      "$numberLong": "1798045509832"
+      "$numberLong": "1798046327821"
      }
     },
     "__v": {
@@ -201,7 +201,7 @@
     "name": "Biologix Labs Research",
     "logo": "https://res.cloudinary.com/mjfii8xr/image/upload/v1789127701/Biologix/p4l8hshcamtaeylsogtz.png",
     "website": "https://biologixlabsresearch.com/",
-    "affiliateUrl": "https://www.biologixlabsresearch.com/r/WELLCOME10",
+    "affiliateUrl": "https://www.biologixlabsresearch.com/r/WELCOME10",
     "tagline": "USA-made research peptides, HPLC-verified every batch",
     "about": "Biologix Labs Research sells research-grade peptides and lab compounds, manufactured and fulfilled in the USA. Orders are dispatched from their U.S. facility, with same-day shipping on orders placed before 2pm EST.\n\nEvery batch comes with a COA. They list third-party testing for purity, content and endotoxin (Janoshik and ILS Labs appear on their sample COA), and keep a COA library on their site.\n\nFor research use only.",
     "offerNote": "",
@@ -232,7 +232,7 @@
     },
     "howToUse": [
      "Add the products you want to your cart on biologixlabsresearch.com.",
-     "Copy the code WELLCOME10 above.",
+     "Copy the code WELCOME10 above.",
      "Paste it into the discount field at checkout and press Apply.",
      "Confirm the discount shows in the total before you pay."
     ],
@@ -244,7 +244,7 @@
     "faqs": [
      {
       "q": "Does Biologix Labs Research have a discount code?",
-      "a": "Yes. Use WELLCOME10 at checkout for 10% off."
+      "a": "Yes. Use WELCOME10 at checkout for 10% off."
      },
      {
       "q": "Does Biologix Labs Research offer free shipping?",
@@ -279,11 +279,11 @@
     },
     "updatedAt": {
      "$date": {
-      "$numberLong": "1797282039180"
+      "$numberLong": "1798046377180"
      }
     },
     "__v": {
-     "$numberInt": "2"
+     "$numberInt": "4"
     },
     "country": "United States",
     "grade": "",
@@ -1163,14 +1163,14 @@
      "$oid": "6b1c72f83b62724a61455872"
     },
     "title": "10% off sitewide",
-    "code": "WELLCOME10",
+    "code": "WELCOME10",
     "discountType": "percent",
     "discountValue": {
      "$numberInt": "10"
     },
     "discountText": "",
     "appliesTo": "sitewide",
-    "description": "Enter WELLCOME10 at checkout.",
+    "description": "Enter WELCOME10 at checkout.",
     "terms": "",
     "minOrder": "None published",
     "combinable": "No",
@@ -1198,7 +1198,7 @@
     },
     "updatedAt": {
      "$date": {
-      "$numberLong": "1797026552597"
+      "$numberLong": "1798045926002"
      }
     },
     "__v": {
@@ -1762,15 +1762,15 @@
     "brand": {
      "$oid": "6b204bb3871466886271fe5a"
     },
-    "title": "Glow Peptides promo code",
+    "title": "10% off with code PEPTIDEGRADING",
     "code": "PEPTIDEGRADING",
-    "discountType": "text",
+    "discountType": "percent",
     "discountValue": {
-     "$numberInt": "0"
+     "$numberInt": "10"
     },
-    "discountText": "Promo code",
+    "discountText": "",
     "appliesTo": "sitewide",
-    "description": "Enter PEPTIDEGRADING at checkout on Glow Peptides. The discount is applied by Glow Peptides; check your order summary before paying.",
+    "description": "Enter PEPTIDEGRADING at checkout on Glow Peptides for 10% off. Check your order summary before paying; vendor terms apply.",
     "terms": "",
     "minOrder": "",
     "combinable": "",
@@ -1798,7 +1798,7 @@
     },
     "updatedAt": {
      "$date": {
-      "$numberLong": "1797279524604"
+      "$numberLong": "1798046213536"
      }
     },
     "__v": {
@@ -1812,15 +1812,15 @@
     "brand": {
      "$oid": "6b204bb3871466886271fe52"
     },
-    "title": "Amino Club promo code",
+    "title": "20% off with code PEPGRADING",
     "code": "PEPGRADING",
-    "discountType": "text",
+    "discountType": "percent",
     "discountValue": {
-     "$numberInt": "0"
+     "$numberInt": "20"
     },
-    "discountText": "Promo code",
+    "discountText": "",
     "appliesTo": "sitewide",
-    "description": "Enter PEPGRADING at checkout on Amino Club. The discount is applied by Amino Club; check your order summary before paying.",
+    "description": "Enter PEPGRADING at checkout on Amino Club for 20% off. Check your order summary before paying; vendor terms apply.",
     "terms": "",
     "minOrder": "",
     "combinable": "",
@@ -1848,7 +1848,7 @@
     },
     "updatedAt": {
      "$date": {
-      "$numberLong": "1797279524623"
+      "$numberLong": "1798046213509"
      }
     },
     "__v": {
@@ -1862,15 +1862,15 @@
     "brand": {
      "$oid": "6b204bb3871466886271fe4a"
     },
-    "title": "Evolve Peptides promo code",
+    "title": "15% off with code PEPTIDEGRADING",
     "code": "PEPTIDEGRADING",
-    "discountType": "text",
+    "discountType": "percent",
     "discountValue": {
-     "$numberInt": "0"
+     "$numberInt": "15"
     },
-    "discountText": "Promo code",
+    "discountText": "",
     "appliesTo": "sitewide",
-    "description": "Enter PEPTIDEGRADING at checkout on Evolve Peptides. The discount is applied by Evolve Peptides; check your order summary before paying.",
+    "description": "Enter PEPTIDEGRADING at checkout on Evolve Peptides for 15% off. Check your order summary before paying; vendor terms apply.",
     "terms": "",
     "minOrder": "",
     "combinable": "",
@@ -1898,7 +1898,7 @@
     },
     "updatedAt": {
      "$date": {
-      "$numberLong": "1797279524639"
+      "$numberLong": "1798046213549"
      }
     },
     "__v": {
@@ -1912,15 +1912,15 @@
     "brand": {
      "$oid": "6b204bb3871466886271fe42"
     },
-    "title": "HLX Labs promo code",
+    "title": "15% off with code peptidegrading",
     "code": "peptidegrading",
-    "discountType": "text",
+    "discountType": "percent",
     "discountValue": {
-     "$numberInt": "0"
+     "$numberInt": "15"
     },
-    "discountText": "Promo code",
+    "discountText": "",
     "appliesTo": "sitewide",
-    "description": "Enter peptidegrading at checkout on HLX Labs. The discount is applied by HLX Labs; check your order summary before paying.",
+    "description": "Enter peptidegrading at checkout on HLX Labs for 15% off. Check your order summary before paying; vendor terms apply.",
     "terms": "",
     "minOrder": "",
     "combinable": "",
@@ -1948,7 +1948,7 @@
     },
     "updatedAt": {
      "$date": {
-      "$numberLong": "1797279524652"
+      "$numberLong": "1798046213522"
      }
     },
     "__v": {
@@ -2220,15 +2220,15 @@
     "brand": {
      "$oid": "6b2960189a45d54716ef3b20"
     },
-    "title": "Eon Peptides promo code BRUCE10",
+    "title": "10% off with code BRUCE10",
     "code": "BRUCE10",
-    "discountType": "text",
+    "discountType": "percent",
     "discountValue": {
-     "$numberInt": "0"
+     "$numberInt": "10"
     },
-    "discountText": "Promo code",
+    "discountText": "",
     "appliesTo": "sitewide",
-    "description": "Enter BRUCE10 at checkout on Eon Peptides. The discount is applied by Eon Peptides; check your order summary before paying.",
+    "description": "Enter BRUCE10 at checkout on Eon Peptides for 10% off. Check your order summary before paying; vendor terms apply.",
     "terms": "",
     "minOrder": "",
     "combinable": "",
@@ -2256,7 +2256,7 @@
     },
     "updatedAt": {
      "$date": {
-      "$numberLong": "1797873688823"
+      "$numberLong": "1798046213493"
      }
     },
     "__v": {

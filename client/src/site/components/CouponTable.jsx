@@ -31,7 +31,7 @@ const percentOf = (b) => (b.primary?.discountType === 'percent' ? b.primary.disc
 const SORTS = {
   trending: {
     label: 'Trending',
-    // BRUCE / WELLCOME code vendors first (see ../priority.js), then by popularity inside each group
+    // BRUCE / WELCOME code vendors first (see ../priority.js), then by popularity inside each group
     fn: (a, b) =>
       Number(isPriorityVendor(b)) - Number(isPriorityVendor(a)) ||
       (b.trendScore || 0) - (a.trendScore || 0) || (b.clicks || 0) - (a.clicks || 0) || SORTS.top.fn(a, b),
@@ -96,6 +96,16 @@ export function PayIcons({ methods = [], max = 6 }) {
       {shown.map((m) => <PayBadge key={m} method={m} />)}
       {rest > 0 && <span className="pay pay-more" title={methods.slice(max).join(', ')}>+{rest}</span>}
     </div>
+  );
+}
+
+const RANK_HELP = 'Score out of 10: lab reports (COAs) up to 3, shipping speed up to 2.5, payment options up to 1.5, code discount up to 2, verified active code 1. Tier S = 8.0+, A = 6.5+, B = below 6.5.';
+/** Compact "A · 7.4/10" tier chip for the vendor table */
+export function TierBadge({ grade, score }) {
+  return (
+    <span className={`tier tier-${grade.toLowerCase()}`} title={RANK_HELP}>
+      <b>{grade}</b>{score > 0 && <span className="num">{` · ${score.toFixed(1)}/10`}</span>}
+    </span>
   );
 }
 
@@ -311,7 +321,7 @@ export default function CouponTable({ brands, linkTo = 'coupon' }) {
                 <BrandLogo brand={b} size={52} />
                 <div className="vl-name-wrap">
                   <Link to={pagePath(b.slug)} className="vl-name">{b.name}</Link>
-                  {b.country && <span className="vl-country"><Flag country={b.country} size={16} /> {b.country}</span>}
+                  <span className="vl-meta">{b.grade && <TierBadge grade={b.grade} score={b.score} />}{b.country && <span className="vl-country"><Flag country={b.country} size={16} /> {b.country}</span>}</span>
                 </div>
               </div>
               <div className="vl-coas" role="cell">
@@ -344,7 +354,7 @@ export default function CouponTable({ brands, linkTo = 'coupon' }) {
                 <BrandLogo brand={b} size={48} />
                 <div className="vl-name-wrap">
                   <Link to={pagePath(b.slug)} className="vl-name">{b.name}</Link>
-                  {b.country && <span className="vl-country"><Flag country={b.country} size={16} /> {b.country}</span>}
+                  <span className="vl-meta">{b.grade && <TierBadge grade={b.grade} score={b.score} />}{b.country && <span className="vl-country"><Flag country={b.country} size={16} /> {b.country}</span>}</span>
                 </div>
               </div>
               <div className="vcard-facts">
@@ -368,7 +378,7 @@ export default function CouponTable({ brands, linkTo = 'coupon' }) {
         </div>
       )}
       <p className="small muted" style={{ marginTop: 12 }}>
-        Showing {rows.length} of {listed.length} vendors. <span className="coa-note">* COA counts are the total lab reports each vendor publishes, across all batches (older lots included), so they are higher than the number of products tested.</span>
+        Showing {rows.length} of {listed.length} vendors. <span className="coa-note"><b>How scores work:</b> each vendor is scored out of 10 for lab reports (up to 3), shipping speed (up to 2.5), payment options (up to 1.5), code discount (up to 2) and a verified active code (1). Tier S is 8.0+, A is 6.5+, B is below. Vendors using our partner codes are listed first, so order and score can differ.</span> <span className="coa-note">* COA counts are the total lab reports each vendor publishes, across all batches (older lots included), so they are higher than the number of products tested.</span>
       </p>
     </div>
   );

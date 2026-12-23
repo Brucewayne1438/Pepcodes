@@ -158,7 +158,7 @@ export default function Home() {
                 {pep.shortcuts.map((s) => (
                   <Link role="listitem" key={s.slug} to={`/peptides/${s.slug}`} className="find-chip">
                     <b>{s.name}</b>
-                    <small>{s.vendorCount} vendor{s.vendorCount === 1 ? '' : 's'}{s.bestPerMg != null ? ` · from $${s.bestPerMg.toFixed(2)}/mg` : ''}</small>
+                    <small>{`${s.vendorCount} ${s.vendorCount === 1 ? 'vendor' : 'vendors'}${s.bestPerMg != null ? ` · from ${s.bestPerMg.toFixed(2)}/mg` : ''}`}</small>
                   </Link>
                 ))}
               </div>
@@ -193,7 +193,7 @@ export default function Home() {
               </div>
               {pep.priceRows.map((r) => (
                 <div className="ppm-row" role="row" key={r.slug}>
-                  <span className="ppm-pep" role="cell"><Link to={`/peptides/${r.slug}`}>{r.peptide}</Link><small>{r.vendorCount} vendor{r.vendorCount === 1 ? '' : 's'} compared</small></span>
+                  <span className="ppm-pep" role="cell"><Link to={`/peptides/${r.slug}`}>{r.peptide}</Link><small>{`${r.vendorCount} ${r.vendorCount === 1 ? 'vendor' : 'vendors'} compared`}</small></span>
                   <span className="ppm-vendor" role="cell"><Link to={vendorPath(r.vendorSlug)}>{r.vendor}</Link>{r.code && <small className="ppm-code">code {r.code}</small>}</span>
                   <span className="ppm-size" role="cell">{r.size}</span>
                   <span className="ppm-price num" role="cell">

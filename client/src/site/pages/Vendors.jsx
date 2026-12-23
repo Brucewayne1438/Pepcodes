@@ -48,7 +48,7 @@ export default function Vendors() {
                   <BrandLogo brand={b} size={34} />
                   <div>
                     <div className="n">{b.name}</div>
-                    <div className="o">{(b.headline || b.best) ? `${b.headline || b.best}${/\d/.test(b.headline || b.best) ? ' off' : ''} ·${b.couponCount} offer${b.couponCount === 1 ? '' : 's'}` : 'No active code'}</div>
+                    <div className="o">{(b.headline || b.best) ? `${b.headline || b.best}${/\d/.test(b.headline || b.best) ? ' off' : ''} · ${b.couponCount} offer${b.couponCount === 1 ? '' : 's'}` : 'No active code'}</div>
                   </div>
                 </Link>
               ))}
