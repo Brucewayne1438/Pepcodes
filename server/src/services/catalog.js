@@ -120,27 +120,3 @@ export async function expiredCouponsFor(brandId) {
   return Coupon.find({ brand: brandId, expiresAt: { $lte: new Date() } }).sort({ expiresAt: -1 }).limit(10).lean();
 }
 
-/**
- * Every live coupon code across all active vendors, best saving first (percent codes, then $ amounts,
- * then codes without a published value). Ties: the vendor's own main code first, then the most trending vendor.
- * Feeds the /best-coupon-codes page.
- */
-export async function bestCodes() {
-  const brands = await Brand.find({ active: true }).lean();
-  const byId = new Map(brands.map((b) => [String(b._id), b]));
-  const coupons = await Coupon.find({ ...liveFilter(), brand: { $in: brands.map((b) => b._id) }, code: { $nin: ['', null] } }).lean();
-  return coupons
-    .map((c) => {
-      const b = byId.get(String(c.brand));
-      return {
-        ...couponJSON(c),
-        rank: rankValue(c),
-        brand: {
-          _id: b._id, name: b.name, slug: b.slug, logo: b.logo, tagline: b.tagline,
-          deliveryTime: b.deliveryTime, shipsTo: b.shipsTo || [], coaCount: b.coaCount || 0,
-          paymentMethods: b.paymentMethods || [], trendScore: b.trendScore || 0,
-        },
-      };
-    })
-    .sort((a, b) => b.rank - a.rank || Number(b.isPrimary) - Number(a.isPrimary) || b.brand.trendScore - a.brand.trendScore || a.brand.name.localeCompare(b.brand.name));
-}

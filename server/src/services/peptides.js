@@ -128,3 +128,44 @@ export async function peptideDetail(slug) {
   const { listings: _raw, ...rest } = p;
   return { peptide: rest, summary: peptideCard(p, byId), listings };
 }
+
+/**
+ * Home page data: peptide shortcuts, popular goals (benefits) and a "price per mg after code" preview for the
+ * most-compared compounds. Prices come from the same listings as the peptide pages (best in-stock $/mg).
+ */
+const HOME_TOP = ['bpc-157', 'retatrutide', 'tirzepatide', 'semaglutide', 'ghk-cu', 'tb-500', 'nad', 'mots-c'];
+export async function homePeptides() {
+  const [peptides, byId] = await Promise.all([Peptide.find({ active: true }).lean(), cardsMap()]);
+  const cards = peptides.map((p) => ({ p, card: peptideCard(p, byId), listings: joinListings(p, byId) }));
+
+  // Vials only: tablets/capsules aren't comparable per mg with injectable vials
+  const isVial = (l) => !/tablet|capsule|caps\b|softgel|spray|nasal/i.test(l.size || '');
+  const best = (listings) => listings.filter((l) => l.inStock && l.perMg != null && isVial(l)).sort((a, b) => a.perMg - b.perMg)[0];
+  const priceRows = HOME_TOP
+    .map((slug) => cards.find((c) => c.p.slug === slug))
+    .filter(Boolean)
+    .map(({ p, card, listings }) => {
+      const l = best(listings);
+      if (!l) return null;
+      return {
+        peptide: p.name, slug: p.slug, vendorCount: card.vendorCount,
+        vendor: l.brand.name, vendorSlug: l.brand.slug, size: l.size,
+        price: l.price, codePrice: l.codePrice, perMg: l.perMg,
+        code: l.codePrice != null ? l.brand.primary?.code || '' : '',
+      };
+    })
+    .filter(Boolean)
+    .slice(0, 6);
+
+  const shortcuts = cards
+    .filter((c) => c.card.vendorCount > 0)
+    .sort((a, b) => (HOME_TOP.indexOf(a.p.slug) + 1 || 99) - (HOME_TOP.indexOf(b.p.slug) + 1 || 99) || b.card.vendorCount - a.card.vendorCount)
+    .slice(0, 10)
+    .map(({ p, card, listings }) => ({ name: p.name, slug: p.slug, vendorCount: card.vendorCount, bestPerMg: best(listings)?.perMg ?? null }));
+
+  const goalCount = new Map();
+  for (const { p, card } of cards) if (card.vendorCount) for (const b of p.benefits || []) goalCount.set(b, (goalCount.get(b) || 0) + 1);
+  const goals = [...goalCount.entries()].sort((a, b) => b[1] - a[1]).slice(0, 8).map(([benefit, count]) => ({ benefit, count }));
+
+  return { priceRows, shortcuts, goals };
+}

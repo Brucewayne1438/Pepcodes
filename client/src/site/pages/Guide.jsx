@@ -53,8 +53,8 @@ export default function Guide() {
           <h2 style={{ marginTop: 0 }}>Put it into practice</h2>
           <p>
             Use the live tools on Peptide Codes to apply this guide: compare research peptide prices with the{' '}
-            <Link to="/peptides?sort=permg">price-per-mg comparison</Link>, grab the biggest saving from the{' '}
-            <Link to="/best-coupon-codes">best coupon codes right now</Link>, and check COAs, shipping and payment methods in every{' '}
+            <Link to="/peptides?sort=permg">price-per-mg comparison</Link>, pick a code from the{' '}
+            <Link to="/peptide-coupons">full list of verified coupon codes</Link>, and check COAs, shipping and payment methods in every{' '}
             <Link to="/vendors">peptide vendor review</Link> before you order.
           </p>
         </aside>

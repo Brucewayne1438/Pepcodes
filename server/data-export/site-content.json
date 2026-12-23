@@ -24,10 +24,6 @@
        "href": "/peptides"
       },
       {
-       "label": "Best codes",
-       "href": "/best-coupon-codes"
-      },
-      {
        "label": "Vendors",
        "href": "/vendors"
       },
@@ -189,7 +185,7 @@
     },
     "updatedAt": {
      "$date": {
-      "$numberLong": "1798044358178"
+      "$numberLong": "1798045509832"
      }
     },
     "__v": {

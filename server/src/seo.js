@@ -18,7 +18,7 @@ export async function sitePaths({ includeNoindex = false } = {}) {
     Peptide.find({ active: true, ...ni }).select('slug').lean(),
   ]);
   return [
-    '/', '/best-coupon-codes', '/peptide-coupons', '/vendors', '/peptides', '/guides', '/list-your-store',
+    '/', '/peptide-coupons', '/vendors', '/peptides', '/guides', '/list-your-store',
     ...peptides.map((p) => `/peptides/${p.slug}`),
     ...brands.map((b) => `/coupons/${b.slug}-discount-code`),
     ...brands.map((b) => `/vendors/${b.slug}`),
@@ -38,7 +38,6 @@ export async function sitemap(_req, res) {
   ]);
   const urls = [
     { loc: '/', priority: '1.0', freq: 'daily' },
-    { loc: '/best-coupon-codes', priority: '0.9', freq: 'daily' },
     { loc: '/peptide-coupons', priority: '0.9', freq: 'daily' },
     { loc: '/vendors', priority: '0.8', freq: 'weekly' },
     { loc: '/peptides', priority: '0.9', freq: 'daily' },
@@ -104,9 +103,6 @@ export async function headFor(urlPath) {
   } else if (urlPath === '/vendors') {
     title = fillTokens(s.seo.brandsTitle) || `All vendors${suffix}`;
     description = fillTokens(s.seo.brandsDescription) || description;
-  } else if (urlPath === '/best-coupon-codes') {
-    title = `Best Peptide Coupon Codes Right Now – Top Discount Codes Ranked${suffix}`;
-    description = 'The best peptide coupon codes right now, ranked by saving. Every code checked by hand, with terms and how to use it.';
   } else if (urlPath === '/list-your-store') {
     title = `List Your Peptide Store – Vendor Listing & Updates${suffix}`;
     description = 'Get your peptide store listed on Peptide Codes for free, or update your vendor listing: discount codes, shipping, payment methods, COAs and product count.';

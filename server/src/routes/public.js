@@ -5,8 +5,8 @@ import Post from '../models/Post.js';
 import Page from '../models/Page.js';
 import Settings from '../models/Settings.js';
 import { asyncH, escapeRegex } from '../utils.js';
-import { brandCards, brandCard, couponJSON, liveCouponsFor, expiredCouponsFor, bestCodes } from '../services/catalog.js';
-import { peptideCards, peptideDetail, vendorPrices } from '../services/peptides.js';
+import { brandCards, brandCard, couponJSON, liveCouponsFor, expiredCouponsFor } from '../services/catalog.js';
+import { peptideCards, peptideDetail, vendorPrices, homePeptides } from '../services/peptides.js';
 import Peptide from '../models/Peptide.js';
 import Message, { TOPICS } from '../models/Message.js';
 import rateLimit from 'express-rate-limit';
@@ -35,7 +35,7 @@ r.get('/home', asyncH(async (_req, res) => {
   const cards = await brandCards();
   const posts = await Post.find({ published: true }).sort({ publishedAt: -1 }).limit(3)
     .select('title slug excerpt coverImage publishedAt readingMinutes').lean();
-  res.json({ brands: cards, stats: stats(cards), posts });
+  res.json({ brands: cards, stats: stats(cards), posts, peptides: await homePeptides() });
 }));
 
 r.get('/brands', asyncH(async (_req, res) => {
@@ -79,10 +79,6 @@ r.get('/brands/:slug', asyncH(async (req, res) => {
     related,
     popular,
   });
-}));
-
-r.get('/best-codes', asyncH(async (_req, res) => {
-  res.json({ codes: await bestCodes() });
 }));
 
 r.get('/posts', asyncH(async (_req, res) => {

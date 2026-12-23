@@ -2654,3 +2654,42 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
   #simple-peptide-coupon-code { display: none !important; }
   .hero-vs-link { display: none !important; }
 }
+/* ── Home: find by peptide/goal + price per mg after code ── */
+.find-chips { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 10px; }
+.find-chip { display: grid; gap: 2px; padding: 14px 16px; border-radius: 14px; color: var(--ink); background: var(--surface-3d), var(--glass-card); box-shadow: var(--shadow-card); transition: transform .18s, box-shadow .18s; }
+.find-chip b { font-size: 16px; font-weight: 750; }
+.find-chip small { font-size: 12.5px; color: var(--muted); }
+.find-chip:hover { color: var(--forest); }
+@media (hover: hover) and (pointer: fine) { .find-chip:hover { transform: translateY(-3px); box-shadow: var(--shadow-lift); } }
+.find-goals { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 16px; }
+.find-goals-label { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 700; color: var(--muted); margin-right: 4px; }
+.find-goal { display: inline-flex; align-items: center; gap: 6px; min-height: 38px; padding: 0 14px; border-radius: 999px; font-size: 14px; font-weight: 600; color: var(--forest); background: var(--forest-tint); box-shadow: inset 0 1px 0 #fff, 0 1px 0 rgba(134,20,60,.10); }
+.find-goal span { font-size: 12px; color: var(--muted); font-weight: 600; }
+.find-goal:hover { background: #fbd0dd; color: var(--forest); }
+
+.ppm-table { border-radius: 16px; overflow: hidden; background: var(--surface-3d), var(--glass-card); box-shadow: var(--shadow-card); }
+.ppm-head, .ppm-row { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1.4fr) minmax(0, .9fr) minmax(0, 1fr) minmax(0, .8fr) auto; gap: 14px; align-items: center; padding: 14px 20px; }
+.ppm-head { font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); background: rgba(118,118,128,.06); }
+.ppm-row + .ppm-row { border-top: 1px solid var(--line); }
+.ppm-pep, .ppm-vendor { display: grid; gap: 2px; min-width: 0; }
+.ppm-pep a { font-weight: 750; font-size: 15.5px; color: var(--ink); }
+.ppm-vendor a { font-weight: 650; color: var(--ink-2); }
+.ppm-pep a:hover, .ppm-vendor a:hover { color: var(--forest); }
+.ppm-pep small, .ppm-vendor small { font-size: 12px; color: var(--muted); }
+.ppm-code { font-family: var(--mono); color: #15703c !important; }
+.ppm-price s { color: var(--faint); font-size: 13px; }
+.ppm-price b { color: var(--ink); }
+.ppm-mg b { font-size: 18px; font-weight: 800; color: var(--green); }
+.ppm-mg small { font-size: 12px; color: var(--muted); margin-left: 2px; }
+@media (max-width: 900px) {
+  .ppm-head { display: none; }
+  .ppm-row { grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: 'pep mg' 'vendor price' 'size go'; gap: 6px 12px; padding: 14px 16px; }
+  .ppm-pep { grid-area: pep; } .ppm-mg { grid-area: mg; text-align: right; } .ppm-vendor { grid-area: vendor; }
+  .ppm-price { grid-area: price; text-align: right; } .ppm-size { grid-area: size; font-size: 13px; color: var(--muted); } .ppm-go { grid-area: go; justify-self: end; }
+}
+@media (max-width: 720px) {
+  .find-chips { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .find-chips .find-chip:nth-child(n + 7) { display: none; }
+  .home-find .section-head p, .home-ppm .section-head p { font-size: 14.5px; }
+}
+.coa-note { display: block; margin-top: 6px; font-size: 12px; color: var(--muted); }

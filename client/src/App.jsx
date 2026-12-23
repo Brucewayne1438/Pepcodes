@@ -13,7 +13,6 @@ import BrandPage from './site/pages/BrandPage.jsx';
 import StaticPage from './site/pages/StaticPage.jsx';
 import Search from './site/pages/Search.jsx';
 import ListYourStore from './site/pages/ListYourStore.jsx';
-import BestCodes from './site/pages/BestCodes.jsx';
 import NotFound from './site/pages/NotFound.jsx';
 
 // Static build (GitHub Pages) has no server, so the admin runs only on the owner's computer
@@ -77,8 +76,9 @@ export default function App() {
         <Route path="guides/:slug" element={<Guide />} />
         <Route path="search" element={<Search />} />
         <Route path="list-your-store" element={<ListYourStore />} />
-        <Route path="best-coupon-codes" element={<BestCodes />} />
-        <Route path="best-codes" element={<Navigate to="/best-coupon-codes" replace />} />
+        {/* Best codes page was removed: old links go to the full coupon list */}
+        <Route path="best-coupon-codes" element={<Navigate to="/peptide-coupons" replace />} />
+        <Route path="best-codes" element={<Navigate to="/peptide-coupons" replace />} />
         <Route path="vendor-listing" element={<Navigate to="/list-your-store" replace />} />
         <Route path=":slug" element={<SlugRoute />} />
         <Route path="*" element={<NotFound />} />

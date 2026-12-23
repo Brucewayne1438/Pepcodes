@@ -116,7 +116,7 @@ export default function VendorPage({ slug }) {
               </div>
               <div className="vp-stat">
                 <span className="vp-stat-ico"><Ico name="flask" size={20} /></span>
-                <div><small>Lab tested</small><b>{brand.coaCount ? `${brand.coaCount} COAs` : (brand.testingLab || brand.links?.coa ? 'COAs published' : '—')}</b><span title={brand.testingLab}>{brand.testingLab || (brand.links?.coa ? 'COA library available' : '—')}</span></div>
+                <div title="Total lab reports (COAs) the vendor publishes on its COA page, across all batches including older lots"><small>Lab reports (all batches)</small><b>{brand.coaCount ? `${brand.coaCount} COAs` : (brand.testingLab || brand.links?.coa ? 'COAs published' : '—')}</b><span title={brand.testingLab}>{brand.testingLab || (brand.links?.coa ? 'COA library available' : '—')}</span></div>
               </div>
               <div className="vp-stat">
                 <span className="vp-stat-ico"><Ico name="truck" size={20} /></span>

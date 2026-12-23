@@ -298,7 +298,7 @@ export default function CouponTable({ brands, linkTo = 'coupon' }) {
           <div className="vl-head" role="row">
             <span role="columnheader" className="vl-c-rank"><span className="sr-only">Rank</span></span>
             <span role="columnheader">Vendor</span>
-            <span role="columnheader">COAs &amp; products</span>
+            <span role="columnheader" title="Total lab reports (COAs) the vendor publishes on its COA page, across all batches including older lots">Lab reports* &amp; products</span>
             <span role="columnheader">Shipping</span>
             <span role="columnheader" className="vl-c-pay">Payment</span>
             <span role="columnheader">Coupon</span>
@@ -316,7 +316,7 @@ export default function CouponTable({ brands, linkTo = 'coupon' }) {
               </div>
               <div className="vl-coas" role="cell">
                 <span className="vl-m">COAs &amp; products</span>
-                <span><Ico name="flask" /> <b className="num">{b.coaCount || '—'}</b> COAs</span>
+                <span title="Total lab reports (COAs) the vendor publishes on its COA page, across all batches including older lots"><Ico name="flask" /> <b className="num">{b.coaCount || '—'}</b> COAs</span>
                 <span><Ico name="box" /> <b className="num">{b.productCount || '—'}</b> products</span>
               </div>
               <div className="vl-ship" role="cell">
@@ -368,7 +368,7 @@ export default function CouponTable({ brands, linkTo = 'coupon' }) {
         </div>
       )}
       <p className="small muted" style={{ marginTop: 12 }}>
-        Showing {rows.length} of {listed.length} vendors.
+        Showing {rows.length} of {listed.length} vendors. <span className="coa-note">* COA counts are the total lab reports each vendor publishes, across all batches (older lots included), so they are higher than the number of products tested.</span>
       </p>
     </div>
   );

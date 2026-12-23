@@ -20,7 +20,7 @@ export default function Guides() {
           <p className="muted" style={{ maxWidth: '72ch', marginTop: 14 }}>
             Peptide prices, coupon codes and lab reports can be confusing. These guides explain how to compare research peptide prices by the milligram instead of by the vial,
             why a discount code sometimes fails at checkout and how to fix it, and what the difference is between coupon codes, promo codes and automatic deals.
-            Each guide links to the live tools on this site — the <Link to="/peptides?sort=permg">price-per-mg comparison</Link>, the <Link to="/best-coupon-codes">best coupon codes</Link> ranked by saving,
+            Each guide links to the live tools on this site — the <Link to="/peptides?sort=permg">price-per-mg comparison</Link>, every <Link to="/peptide-coupons">verified coupon code</Link> in one table,
             and every <Link to="/vendors">vendor review</Link> with COAs, shipping and payment methods.
           </p>
         </header>

@@ -4,7 +4,7 @@ import { Link, useNavigate } from 'react-router-dom';
 import { Helmet } from 'react-helmet-async';
 import { useFetch } from '../../lib/useFetch.js';
 import { useSite } from '../SiteLayout.jsx';
-import { fillTokens, md, mdInline, brandPath, fmtDate, APPLIES } from '../../lib/util.js';
+import { fillTokens, md, mdInline, brandPath, vendorPath, fmtDate, APPLIES } from '../../lib/util.js';
 import { BrandLogo, CodeTicket, VisitLink, Verified, Faq, Seo, Loading } from '../components/Bits.jsx';
 import CouponTable from '../components/CouponTable.jsx';
 import { SearchIcon, Ico } from '../components/Icons.jsx';
@@ -28,14 +28,9 @@ export default function Home() {
   const h = settings.home;
   const s = data.stats;
   const brands = data.brands;
+  const pep = data.peptides; // home shortcuts + price-per-mg preview
   const withCodes = brands.filter((b) => b.primary);
   const spotlight = [...withCodes].sort((a, b) => b.bestRank - a.bestRank)[0];
-  // Best codes right now: every vendor's biggest-saving code, largest first, trending breaks ties
-  const featured = brands
-    .filter((b) => b.bestCode && b._id !== spotlight?._id)
-    .sort((a, b) => b.bestCode.rank - a.bestCode.rank || (b.trendScore || 0) - (a.trendScore || 0))
-    .slice(0, 6)
-    .map((b) => ({ ...b, primary: b.bestCode }));
   const ctx = { count: withCodes.length };
   // "simple peptide coupon code": live comparison with Simple Peptide's public code (null = nothing true to claim)
   const vs = beatsCompetitor(brands);
@@ -90,8 +85,7 @@ export default function Home() {
                 </h1>
                 <p className="lede">
                   Simple Peptide's standard code takes <strong>{vs.competitor.percent}% off</strong>. The vendors on our list go up to{' '}
-                  <strong className="hero-vs-top">{vs.top}% off</strong> — every code tested against the vendor's checkout and re-checked regularly.{' '}
-                  <a href="#simple-peptide-coupon-code" className="hero-vs-link">See the comparison <Ico name="arrowRight" size={13} /></a>
+                  <strong className="hero-vs-top">{vs.top}% off</strong> — every code tested against the vendor's checkout and re-checked regularly.
                 </p>
               </>
             ) : (
@@ -148,85 +142,69 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Top deals */}
-      {featured.length > 0 && (
-        <section className="section" id="deals">
+      {/* Find by peptide or goal — jump straight to the vendors selling it */}
+      {pep && (pep.shortcuts?.length > 0 || pep.goals?.length > 0) && (
+        <section className="section home-find" aria-labelledby="find-title">
           <div className="wrap">
             <div className="section-head">
               <div>
-                <h2 className="display h-lg"><Link to="/best-coupon-codes" className="h-link" dangerouslySetInnerHTML={mdInline(fillTokens(h.topDealsTitle))} /></h2>
-                {h.topDealsSubtitle && <p>{h.topDealsSubtitle}</p>}
+                <h2 id="find-title" className="display h-lg">Find vendors by <em>peptide or goal</em></h2>
+                <p>Pick a compound to compare every vendor selling it, with sizes, price per mg and the best working code.</p>
               </div>
-              <Link to="/best-coupon-codes" className="arrow-link">See all best codes <span>→</span></Link>
+              <Link to="/peptides" className="arrow-link">All peptides <span>→</span></Link>
             </div>
-            <div className="deal-grid">
-              {featured.map((b) => (
-                <article className="deal" key={b._id}>
-                  <div className="deal-head">
-                    <BrandLogo brand={b} size={40} />
-                    <div>
-                      <Link to={brandPath(b.slug)} className="deal-name">{b.name}</Link>
-                      <div className="deal-sub">{APPLIES[b.primary.appliesTo]}</div>
-                    </div>
-                  </div>
-                  <div className={`deal-off num ${b.primary.discountType === 'text' ? 'is-text' : ''}`}>{b.primary.label}{b.primary.discountType !== 'text' && <span>off</span>}</div>
-                  <CodeTicket coupon={b.primary} />
-                  <div className="deal-foot">
-                    <span className="small muted">Verified code</span>
-                    <VisitLink slug={b.slug} couponId={b.primary._id} className="btn-link">Visit site</VisitLink>
-                  </div>
-                </article>
-              ))}
-            </div>
-            <div className="deals-more"><Link to="/best-coupon-codes" className="btn btn-primary">See all best coupon codes →</Link></div>
+            {pep.shortcuts?.length > 0 && (
+              <div className="find-chips" role="list" aria-label="Popular peptides">
+                {pep.shortcuts.map((s) => (
+                  <Link role="listitem" key={s.slug} to={`/peptides/${s.slug}`} className="find-chip">
+                    <b>{s.name}</b>
+                    <small>{s.vendorCount} vendor{s.vendorCount === 1 ? '' : 's'}{s.bestPerMg != null ? ` · from $${s.bestPerMg.toFixed(2)}/mg` : ''}</small>
+                  </Link>
+                ))}
+              </div>
+            )}
+            {pep.goals?.length > 0 && (
+              <div className="find-goals" aria-label="Research goals">
+                <span className="find-goals-label"><Ico name="star" size={14} /> By goal</span>
+                {pep.goals.map((g) => (
+                  <Link key={g.benefit} to={`/peptides?benefit=${encodeURIComponent(g.benefit)}`} className="find-goal">{g.benefit} <span>{g.count}</span></Link>
+                ))}
+              </div>
+            )}
           </div>
         </section>
       )}
 
-      {/* Simple Peptide coupon code comparison */}
-      {vs && (
-        <section className="section" id="simple-peptide-coupon-code">
+      {/* Price per mg after code — the real cost, not just the % off */}
+      {pep?.priceRows?.length > 0 && (
+        <section className="section home-ppm" aria-labelledby="ppm-title">
           <div className="wrap">
-            <div className="vs-card">
-              <div className="vs-copy">
-                <span className="lys-kicker">Compare before you buy</span>
-                <h2 className="display h-lg">Simple Peptide coupon code <em>vs. our codes</em></h2>
-                <p>
-                  Looking for a <strong>Simple Peptide coupon code</strong>? Simple Peptide's public code is{' '}
-                  <span className="vs-code">{vs.competitor.code}</span> — <strong>{vs.competitor.percent}% off</strong>, {vs.competitor.terms}.
-                </p>
-                <p>
-                  The vendors on our list go further: <strong>codes from {vs.vendors} vendors beat it</strong>, with up to <strong>{vs.top}% off</strong> at {vs.ours[0].brand.name}.
-                  Every code is checked by hand, with COAs, shipping and payment options side by side.
-                </p>
-                <div className="vs-cta">
-                  <Link to="/best-coupon-codes" className="btn btn-primary">See codes that beat {vs.competitor.percent}% →</Link>
-                  <Link to="/peptides?sort=permg" className="btn btn-ghost">Compare price per mg</Link>
-                </div>
+            <div className="section-head">
+              <div>
+                <h2 id="ppm-title" className="display h-lg">Price per mg <em>after code</em></h2>
+                <p>The biggest discount isn&apos;t always the cheapest order. Here is the lowest in-stock price per milligram for the most-compared compounds, with each vendor&apos;s code applied.</p>
               </div>
-
-              <div className="vs-chart" role="img" aria-label={`Discount comparison: our codes up to ${vs.top}% off versus Simple Peptide ${vs.competitor.percent}% off`}>
-                {vs.ours.slice(0, 5).map(({ brand, value, code }) => (
-                  <div className="vs-row" key={brand._id}>
-                    <span className="vs-name"><BrandLogo brand={brand} size={24} /> {brand.name}</span>
-                    <span className="vs-bar"><i style={{ width: `${(value / vs.top) * 100}%` }} /></span>
-                    <span className="vs-val num">{value}%</span>
-                    <span className="vs-codetag">{code.code}</span>
-                  </div>
-                ))}
-                <div className="vs-row vs-row-them">
-                  <span className="vs-name"><span className="vs-dot" aria-hidden="true" /> Simple Peptide</span>
-                  <span className="vs-bar"><i style={{ width: `${(vs.competitor.percent / vs.top) * 100}%` }} /></span>
-                  <span className="vs-val num">{vs.competitor.percent}%</span>
-                  <span className="vs-codetag">{vs.competitor.code}</span>
-                </div>
-              </div>
+              <Link to="/peptides?sort=permg" className="arrow-link">Compare all prices <span>→</span></Link>
             </div>
-            <p className="vs-note">
-              Simple Peptide is not affiliated with Peptide Codes. Its code and terms are as published on{' '}
-              <a href={vs.competitor.source} target="_blank" rel="nofollow noopener">{vs.competitor.site}</a> and can change.
-              The biggest percentage isn't always the cheapest order — compare the final price per mg and shipping too.
-            </p>
+            <div className="ppm-table" role="table" aria-label="Lowest price per mg after discount code">
+              <div className="ppm-head" role="row">
+                <span role="columnheader">Peptide</span><span role="columnheader">Cheapest vendor</span><span role="columnheader">Size</span>
+                <span role="columnheader">Price</span><span role="columnheader">Per mg</span><span role="columnheader"><span className="sr-only">Compare</span></span>
+              </div>
+              {pep.priceRows.map((r) => (
+                <div className="ppm-row" role="row" key={r.slug}>
+                  <span className="ppm-pep" role="cell"><Link to={`/peptides/${r.slug}`}>{r.peptide}</Link><small>{r.vendorCount} vendor{r.vendorCount === 1 ? '' : 's'} compared</small></span>
+                  <span className="ppm-vendor" role="cell"><Link to={vendorPath(r.vendorSlug)}>{r.vendor}</Link>{r.code && <small className="ppm-code">code {r.code}</small>}</span>
+                  <span className="ppm-size" role="cell">{r.size}</span>
+                  <span className="ppm-price num" role="cell">
+                    {r.codePrice != null && r.codePrice < r.price ? <><s>${r.price.toFixed(2)}</s> <b>${r.codePrice.toFixed(2)}</b></> : <b>${r.price.toFixed(2)}</b>}
+                  </span>
+                  <span className="ppm-mg num" role="cell"><b>${r.perMg.toFixed(2)}</b><small>/mg</small></span>
+                  <span className="ppm-go" role="cell"><Link to={`/peptides/${r.slug}`} className="btn btn-ghost btn-sm">Compare</Link></span>
+                </div>
+              ))}
+            </div>
+            <p className="small muted" style={{ marginTop: 12 }}>Prices from vendor websites, checked by hand; confirm the final price at checkout. For research use only.</p>
           </div>
         </section>
       )}

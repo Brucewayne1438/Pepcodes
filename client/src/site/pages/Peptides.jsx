@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import { useFetch } from '../../lib/useFetch.js';
 import { Crumbs, Seo, Loading } from '../components/Bits.jsx';
@@ -23,7 +23,13 @@ const uniq = (list) => [...new Set(list)].sort((a, b) => a.localeCompare(b));
 export default function Peptides() {
   const { data, loading } = useFetch('/api/peptides');
   const [params] = useSearchParams();
-  const [f, setF] = useState(() => ({ ...DEFAULTS, sort: SORTS[params.get('sort')] ? params.get('sort') : DEFAULTS.sort }));
+  // Links from the home page can pre-set the sort (?sort=permg) or a goal (?benefit=Weight%20Loss)
+  const [f, setF] = useState(() => ({ ...DEFAULTS, sort: SORTS[params.get('sort')] ? params.get('sort') : DEFAULTS.sort, benefit: params.get('benefit') || DEFAULTS.benefit }));
+  useEffect(() => {
+    const benefit = params.get('benefit');
+    if (benefit) setF((s) => ({ ...s, benefit }));
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [params]);
   const [view, setView] = useState('list');
   const set = (k) => (v) => setF((s) => ({ ...s, [k]: v }));
   const all = data?.peptides || [];
