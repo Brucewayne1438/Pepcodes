@@ -2727,14 +2727,5 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
 .sc-vial.is-permg .sc-permg b { color: var(--green); }
 @media (max-width: 560px) { .sc-pair { grid-template-columns: 1fr 1fr; } .sc-vs { display: none; } .size-compare { padding: 16px; } .sc-size { font-size: 19px; } }
 
-/* Extension banner */
-.section-tight { padding-top: 0; padding-bottom: 24px; }
-.ext-banner { display: flex; align-items: center; gap: 16px; padding: 16px 20px; border-radius: 16px; background: var(--surface-3d), var(--glass-card); box-shadow: var(--shadow-card); }
-.ext-ico { flex: none; width: 42px; height: 42px; border-radius: 12px; display: grid; place-items: center; color: #fff; background: linear-gradient(160deg, var(--forest), #a3164a); }
-.ext-copy { display: grid; gap: 2px; flex: 1; min-width: 0; }
-.ext-copy b { font-size: 16px; }
-.ext-copy span { font-size: 14px; color: var(--muted); }
-.ext-cta { flex: none; white-space: nowrap; }
-@media (max-width: 640px) { .ext-banner { flex-wrap: wrap; } .ext-cta { width: 100%; justify-content: center; } }
 .size-compare { grid-column: 1 / -1; }
 @media (min-width: 900px) { .size-compare { grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); align-items: center; column-gap: 32px; } .size-compare > .arrow-link { grid-column: 1; } }

@@ -236,22 +236,6 @@ export default function Home() {
         <section className="section"><div className="wrap"><SizeCompare d={pep.sizeCompare} /></div></section>
       )}
 
-      {/* Browser extension — shows only when a store link is set in Admin → Settings */}
-      {settings.general.extensionUrl && (
-        <section className="section section-tight">
-          <div className="wrap">
-            <div className="ext-banner">
-              <span className="ext-ico" aria-hidden="true"><Ico name="tag" size={20} /></span>
-              <div className="ext-copy">
-                <b>Peptide Coupon Code Finder</b>
-                <span>Free browser extension that shows the working code when you shop. Works on Chrome, Edge, Brave and Opera.</span>
-              </div>
-              <a href={settings.general.extensionUrl} className="btn btn-primary ext-cta" target="_blank" rel="noopener">Add to Chrome — it&apos;s free</a>
-            </div>
-          </div>
-        </section>
-      )}
-
       {/* FAQ */}
       {faqs.length > 0 && (
         <section className="section">

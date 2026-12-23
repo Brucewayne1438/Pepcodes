@@ -59,7 +59,6 @@ export default function SettingsPage() {
             <div className="frow">
               <Input label="Site name" {...form.bind('general.siteName')} />
               <Input label="Contact email" type="email" {...form.bind('general.contactEmail')} />
-              <Input label="Browser extension link" placeholder="https://chromewebstore.google.com/detail/…" hint="Shows the 'Add to Chrome' banner on the home page. Leave empty to hide it." {...form.bind('general.extensionUrl')} />
             </div>
             <Input label="Tagline" {...form.bind('general.tagline')} />
             <div className="frow">
