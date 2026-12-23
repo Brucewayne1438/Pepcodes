@@ -167,5 +167,31 @@ export async function homePeptides() {
   for (const { p, card } of cards) if (card.vendorCount) for (const b of p.benefits || []) goalCount.set(b, (goalCount.get(b) || 0) + 1);
   const goals = [...goalCount.entries()].sort((a, b) => b[1] - a[1]).slice(0, 8).map(([benefit, count]) => ({ benefit, count }));
 
-  return { priceRows, shortcuts, goals };
+  // "5 mg vs 10 mg": same vendor, same compound, in stock — smaller vial cheaper in total, bigger vial cheaper per mg
+  const sizeCompare = (() => {
+    for (const slug of HOME_TOP) {
+      const c = cards.find((x) => x.p.slug === slug);
+      if (!c) continue;
+      const vials = c.listings.filter((l) => l.inStock && l.perMg != null && l.mg && isVial(l));
+      const pairs = [];
+      for (const s of vials) for (const b of vials) {
+        if (s.brand.slug !== b.brand.slug || b.mg !== s.mg * 2) continue;
+        const sp = s.codePrice ?? s.price, bp = b.codePrice ?? b.price;
+        if (sp < bp && b.perMg < s.perMg) pairs.push({ s, b, gap: s.perMg - b.perMg, pref: s.mg === 5 ? 0 : 1 });
+      }
+      pairs.sort((x, y) => x.pref - y.pref || y.gap - x.gap);
+      const hit = pairs[0];
+      if (!hit) continue;
+      const vial = (l) => ({ size: l.size, mg: l.mg, price: l.price, codePrice: l.codePrice, perMg: l.perMg });
+      return {
+        peptide: c.p.name, slug: c.p.slug, vendor: hit.s.brand.name, vendorSlug: hit.s.brand.slug,
+        code: hit.s.codePrice != null ? hit.s.brand.primary?.code || '' : '',
+        small: vial(hit.s), big: vial(hit.b),
+        savePct: Math.round((1 - hit.b.perMg / hit.s.perMg) * 100),
+      };
+    }
+    return null;
+  })();
+
+  return { priceRows, shortcuts, goals, sizeCompare };
 }

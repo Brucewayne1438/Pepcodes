@@ -771,7 +771,7 @@
     "about": "Amino Club supplies research peptides to qualified researchers and labs. It says each batch runs a 12-assay panel at an independent laboratory, covering HPLC content and purity, identity, endotoxin, sterility, heavy metals and residual solvents, with COAs published per batch.\n\nFor research use only.",
     "offerNote": "",
     "location": "",
-    "country": "",
+    "country": "United States",
     "shipsFrom": "",
     "shipsTo": [
      "United States"
@@ -843,7 +843,7 @@
     },
     "updatedAt": {
      "$date": {
-      "$numberLong": "1797282039199"
+      "$numberLong": "1798047357060"
      }
     },
     "__v": {

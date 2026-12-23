@@ -227,6 +227,27 @@ export default function Home() {
           <div className="wrap two-col">
             <h2 className="display h-md" dangerouslySetInnerHTML={mdInline(h.explainerTitle)} />
             <div className="prose" dangerouslySetInnerHTML={md(h.explainer)} />
+            {pep?.sizeCompare && <SizeCompare d={pep.sizeCompare} />}
+          </div>
+        </section>
+      )}
+
+      {!h.explainerTitle && pep?.sizeCompare && (
+        <section className="section"><div className="wrap"><SizeCompare d={pep.sizeCompare} /></div></section>
+      )}
+
+      {/* Browser extension — shows only when a store link is set in Admin → Settings */}
+      {settings.general.extensionUrl && (
+        <section className="section section-tight">
+          <div className="wrap">
+            <div className="ext-banner">
+              <span className="ext-ico" aria-hidden="true"><Ico name="tag" size={20} /></span>
+              <div className="ext-copy">
+                <b>Peptide Coupon Code Finder</b>
+                <span>Free browser extension that shows the working code when you shop. Works on Chrome, Edge, Brave and Opera.</span>
+              </div>
+              <a href={settings.general.extensionUrl} className="btn btn-primary ext-cta" target="_blank" rel="noopener">Add to Chrome — it&apos;s free</a>
+            </div>
           </div>
         </section>
       )}
@@ -242,5 +263,35 @@ export default function Home() {
       )}
       <Helmet><html lang="en" /></Helmet>
     </>
+  );
+}
+
+/** Two vials of the same compound: the smaller one costs less in total, the bigger one less per mg */
+function SizeCompare({ d }) {
+  const money = (n) => `$${n.toFixed(2)}`;
+  const Vial = ({ v, win, tag }) => (
+    <div className={`sc-vial ${win}`}>
+      <span className="sc-tag">{tag}</span>
+      <b className="sc-size">{v.size}</b>
+      <span className="sc-price num">
+        {v.codePrice != null && v.codePrice < v.price && <s>{money(v.price)}</s>} {money(v.codePrice ?? v.price)}
+        <small>{d.code ? ' after code' : ''}</small>
+      </span>
+      <span className="sc-permg num"><b>{money(v.perMg)}</b>/mg</span>
+    </div>
+  );
+  return (
+    <figure className="size-compare" aria-labelledby="sc-title">
+      <figcaption>
+        <h3 id="sc-title">{d.peptide}: {d.small.size} vs {d.big.size}</h3>
+        <p>Same vendor ({d.vendor}{d.code ? <>, code <code>{d.code}</code></> : ''}). The smaller vial is cheaper to buy, but the bigger one costs <strong>{d.savePct}% less per mg</strong>. That is why we compare price per mg, not just the discount %.</p>
+      </figcaption>
+      <div className="sc-pair">
+        <Vial v={d.small} win="is-total" tag="Lower total" />
+        <span className="sc-vs" aria-hidden="true">vs</span>
+        <Vial v={d.big} win="is-permg" tag="Lower per mg" />
+      </div>
+      <Link to={`/peptides/${d.slug}`} className="arrow-link">Compare every {d.peptide} vial <span>→</span></Link>
+    </figure>
   );
 }

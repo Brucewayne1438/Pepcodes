@@ -23,6 +23,7 @@ const settingsSchema = new mongoose.Schema(
       logo: { type: String, default: '' },
       favicon: { type: String, default: '' },
       contactEmail: { type: String, default: '' },
+      extensionUrl: { type: String, default: '' }, // browser extension store link; home banner shows only when set
       announcement: { type: String, default: '' },
       navLinks: { type: [linkSchema], default: [] },
     },
