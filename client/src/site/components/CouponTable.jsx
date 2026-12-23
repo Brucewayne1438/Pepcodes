@@ -154,6 +154,7 @@ function CouponBox({ brand }) {
         <span className="cbox-value">{c.code}</span>
         <Ico name="copy" size={15} />
       </span>
+      {c.verifiedAt && <span className="cbox-ver"><Check size={10} /> Verified {fmtDay(c.verifiedAt)}</span>}
     </button>
   );
 }
@@ -340,7 +341,7 @@ export default function CouponTable({ brands, linkTo = 'coupon' }) {
                 <span className="vl-ship-pay"><PayIcons methods={b.paymentMethods} max={5} /></span>
               </div>
               <div className="vl-c-pay" role="cell"><span className="vl-m">Payment</span><PayIcons methods={b.paymentMethods} /></div>
-              <div className="vl-coupon" role="cell"><CouponBox brand={b} />{b.primary?.verifiedAt && <span className="vl-verified"><Check size={11} /> Verified {fmtDay(b.primary.verifiedAt)}</span>}</div>
+              <div className="vl-coupon" role="cell"><CouponBox brand={b} /></div>
               <div className="vl-actions" role="cell">
                 <Link to={pagePath(b.slug)} className="btn btn-ghost vl-profile">{pageLabel} <Ico name="arrowRight" size={14} /></Link>
                 <VisitLink slug={b.slug} couponId={b.primary._id} className="btn btn-primary vl-visit">Visit</VisitLink>
@@ -366,7 +367,6 @@ export default function CouponTable({ brands, linkTo = 'coupon' }) {
                 <div><span className="vl-m">Payment</span><PayIcons methods={b.paymentMethods} max={3} /></div>
               </div>
               <CouponBox brand={b} />
-              {b.primary?.verifiedAt && <span className="vl-verified"><Check size={11} /> Verified {fmtDay(b.primary.verifiedAt)}</span>}
               <div className="vl-actions">
                 <Link to={pagePath(b.slug)} className="btn btn-ghost vl-profile">{pageLabel} <Ico name="arrowRight" size={14} /></Link>
                 <VisitLink slug={b.slug} couponId={b.primary._id} className="btn btn-primary vl-visit">Visit</VisitLink>
