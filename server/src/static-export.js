@@ -36,6 +36,10 @@ const slashSitemap = (xml) => xml.replace(/<loc>(https?:\/\/[^<]+?)<\/loc>/g, (m
   return pathname === '/' || pathname.endsWith('/') || /\.[a-z0-9]+$/i.test(pathname) ? m : `<loc>${u}/</loc>`;
 });
 /** Same page without pre-rendered content: the browser renders it fresh for whatever address was requested */
+// Search results depend on what the visitor types: give the shell a title and keep it out of the index
+const searchShell = (html) => html
+  .replace(/<title[^>]*>[\s\S]*?<\/title>/, '')
+  .replace('</head>', '<title>Search vendors &amp; codes | Peptide Codes</title><meta name="description" content="Search peptide vendors and coupon codes."><meta name="robots" content="noindex, follow"></head>');
 const shell = (html) => html.replace(/<div id="root">[\s\S]*?<\/div><script>window\.__DATA__=/, '<div id="root"></div><script>window.__DATA__=');
 
 function goPage(name, map) {
@@ -79,7 +83,7 @@ export async function exportStatic({ htmlFor, origin, port, distDir, log = conso
       continue;
     }
     // /search depends on the ?q= typed by the visitor, so it is built in the browser (empty shell + data)
-    write(path.join(out, p.replace(/\/+$/, ''), 'index.html'), p === '/search' ? shell(r.html) : slashLinks(r.html));
+    write(path.join(out, p.replace(/\/+$/, ''), 'index.html'), p === '/search' ? searchShell(shell(r.html)) : slashLinks(r.html));
     Object.assign(data, r.data || {});
     pages++;
   }

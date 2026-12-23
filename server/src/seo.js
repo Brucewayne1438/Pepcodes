@@ -36,6 +36,8 @@ export async function sitemap(_req, res) {
     Page.find({ published: true, 'seo.noindex': { $ne: true } }).select('slug updatedAt').lean(),
     Peptide.find({ active: true, 'seo.noindex': { $ne: true } }).select('slug updatedAt').lean(),
   ]);
+  // List pages change whenever any code, vendor, peptide or guide changes: date them by the newest edit
+  const newest = [...peptides, ...brands, ...posts, ...pages].reduce((d, x) => (x.updatedAt && (!d || x.updatedAt > d) ? x.updatedAt : d), null);
   const urls = [
     { loc: '/', priority: '1.0', freq: 'daily' },
     { loc: '/peptide-coupons', priority: '0.9', freq: 'daily' },
@@ -51,7 +53,7 @@ export async function sitemap(_req, res) {
   ];
   const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${urls.map((u) => `  <url><loc>${base}${u.loc}</loc>${u.lastmod ? `<lastmod>${new Date(u.lastmod).toISOString()}</lastmod>` : ''}<changefreq>${u.freq}</changefreq><priority>${u.priority}</priority></url>`).join('\n')}
+${urls.map((u) => `  <url><loc>${base}${u.loc}</loc>${(u.lastmod || newest) ? `<lastmod>${new Date(u.lastmod || newest).toISOString().slice(0, 10)}</lastmod>` : ''}<changefreq>${u.freq}</changefreq><priority>${u.priority}</priority></url>`).join('\n')}
 </urlset>`;
   res.type('application/xml').send(xml);
 }
