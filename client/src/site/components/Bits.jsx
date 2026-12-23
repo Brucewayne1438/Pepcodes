@@ -7,13 +7,13 @@ import { fmtDay, initials, copyText, fmtDate, md, goPath } from '../../lib/util.
 import { api } from '../../lib/api.js';
 import { Check, External } from './Icons.jsx';
 
-export function BrandLogo({ brand, size = 44 }) {
+export function BrandLogo({ brand, size = 44, eager = false }) {
   // Remember which logo URL failed, so a broken image falls back to initials
   const [failed, setFailed] = useState('');
   if (brand?.logo && failed !== brand.logo) {
     return (
       <span className="logo" style={{ '--s': `${size}px` }}>
-        <img src={brand.logo} alt={`${brand.name} logo`} width={size} height={size} loading="lazy" decoding="async" referrerPolicy="no-referrer" onError={() => setFailed(brand.logo)} />
+        <img src={brand.logo} alt={`${brand.name} logo`} width={size} height={size} loading={eager ? 'eager' : 'lazy'} fetchpriority={eager ? 'high' : undefined} decoding="async" referrerPolicy="no-referrer" onError={() => setFailed(brand.logo)} />
       </span>
     );
   }

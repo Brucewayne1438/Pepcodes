@@ -122,7 +122,7 @@ export default function Home() {
             <article className="spotlight" aria-label={`Top code: ${spotlight.name}`}>
               <div className="spotlight-ribbon"><span className="badge badge-featured">Top code</span></div>
               <div className="spotlight-top">
-                <BrandLogo brand={spotlight} size={48} />
+                <BrandLogo brand={spotlight} size={48} eager />
                 <div>
                   <Link to={brandPath(spotlight.slug)} className="spotlight-name">{spotlight.name}</Link>
                   <div className="small muted">{spotlight.tagline}</div>
@@ -156,7 +156,7 @@ export default function Home() {
 
       {/* Find by peptide or goal — jump straight to the vendors selling it */}
       {pep && (pep.shortcuts?.length > 0 || pep.goals?.length > 0) && (
-        <section className="section home-find" aria-labelledby="find-title">
+        <section className="section home-find cv-auto" aria-labelledby="find-title">
           <div className="wrap">
             <div className="section-head">
               <div>
@@ -189,7 +189,7 @@ export default function Home() {
 
       {/* Price per mg after code — the real cost, not just the % off */}
       {pep?.priceRows?.length > 0 && (
-        <section className="section home-ppm" aria-labelledby="ppm-title">
+        <section className="section home-ppm cv-auto" aria-labelledby="ppm-title">
           <div className="wrap">
             <div className="section-head">
               <div>
@@ -223,7 +223,7 @@ export default function Home() {
 
       {/* Explainer */}
       {h.explainer && (
-        <section className="section">
+        <section className="section cv-auto">
           <div className="wrap two-col">
             <h2 className="display h-md" dangerouslySetInnerHTML={mdInline(h.explainerTitle)} />
             <div className="prose" dangerouslySetInnerHTML={md(h.explainer)} />
@@ -238,7 +238,7 @@ export default function Home() {
 
       {/* FAQ */}
       {faqs.length > 0 && (
-        <section className="section">
+        <section className="section cv-auto">
           <div className="wrap two-col">
             <h2 className="display h-md">{h.faqTitle}</h2>
             <Faq items={faqs} />

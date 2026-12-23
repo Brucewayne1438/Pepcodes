@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useDeferredValue, useEffect, useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { BrandLogo, VisitLink } from './Bits.jsx';
 import { useSite } from '../SiteLayout.jsx';
@@ -229,8 +229,10 @@ export default function CouponTable({ brands, linkTo = 'coupon' }) {
     return [...names].sort();
   }, [listed]);
 
+  // The input updates instantly; the list re-filters a beat later (React defers it while you type)
+  const q = useDeferredValue(f.q);
   const rows = useMemo(() => {
-    const term = f.q.trim().toLowerCase();
+    const term = q.trim().toLowerCase();
     return listed
       .filter((b) => f.ship === 'any' || shipsToCountry(b, f.ship))
       .filter((b) => !term || b.name.toLowerCase().includes(term) || (b.primary.code || '').toLowerCase().includes(term))
@@ -241,7 +243,8 @@ export default function CouponTable({ brands, linkTo = 'coupon' }) {
       .filter((b) => f.delivery === 'any' || ((d) => d != null && d <= Number(f.delivery))(maxDays(b.deliveryTime)))
       .filter((b) => f.discount === 'any' || percentOf(b) >= Number(f.discount))
       .sort(SORTS[f.sort].fn);
-  }, [listed, f]);
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [listed, q, f.ship, f.sort, f.pay, f.delivery, f.discount]);
 
   const dirty = JSON.stringify(f) !== JSON.stringify(DEFAULTS);
 
