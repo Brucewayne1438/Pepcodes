@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { Helmet } from 'react-helmet-async';
-import { siteOrigin } from '../../lib/ssr.js';
+import { siteOrigin, pageUrl, trimDescription } from '../../lib/ssr.js';
 import { useSite } from '../SiteLayout.jsx';
 import { initials, copyText, fmtDate, md, goPath } from '../../lib/util.js';
 import { api } from '../../lib/api.js';
@@ -13,7 +13,7 @@ export function BrandLogo({ brand, size = 44 }) {
   if (brand?.logo && failed !== brand.logo) {
     return (
       <span className="logo" style={{ '--s': `${size}px` }}>
-        <img src={brand.logo} alt="" width={size} height={size} loading="lazy" decoding="async" referrerPolicy="no-referrer" onError={() => setFailed(brand.logo)} />
+        <img src={brand.logo} alt={`${brand.name} logo`} width={size} height={size} loading="lazy" decoding="async" referrerPolicy="no-referrer" onError={() => setFailed(brand.logo)} />
       </span>
     );
   }
@@ -75,7 +75,7 @@ export function Crumbs({ items }) {
       '@type': 'ListItem',
       position: i + 1,
       name: c.label,
-      ...(c.to ? { item: base + c.to } : {}),
+      ...(c.to ? { item: pageUrl(c.to) } : {}),
     })),
   };
   return (
@@ -124,25 +124,33 @@ export function Faq({ items, withSchema = true }) {
 }
 
 /** Per-page <head>. Titles support {month} {year} tokens. */
-export function Seo({ title, description, image, noindex, canonical, children }) {
+export function Seo({ title, description, image, noindex, canonical, type = 'website', children }) {
   const { settings } = useSite();
   const { pathname } = useLocation();
   const origin = siteOrigin();
-  const url = canonical || origin + pathname;
-  const img = image || settings?.seo?.ogImage;
+  const url = canonical || pageUrl(pathname);
+  // Every page gets a share image: the page's own, else the site default (Admin → SEO), else /og-image.png
+  const img = image || settings?.seo?.ogImage || '/og-image.png';
   const abs = img && img.startsWith('/') ? origin + img : img;
+  const desc = description ? trimDescription(description) : '';
   return (
-    <Helmet>
+    // defer={false}: update the title/canonical immediately on navigation (no wait for a repaint)
+    <Helmet defer={false}>
       {title && <title>{title}</title>}
-      {description && <meta name="description" content={description} />}
+      {desc && <meta name="description" content={desc} />}
       <link rel="canonical" href={url} />
-      <meta property="og:site_name" content={settings?.general?.siteName || ''} />
+      <meta property="og:site_name" content={settings?.general?.siteName || 'Peptide Codes'} />
+      <meta property="og:locale" content="en_US" />
       {title && <meta property="og:title" content={title} />}
-      {description && <meta property="og:description" content={description} />}
+      {desc && <meta property="og:description" content={desc} />}
       <meta property="og:url" content={url} />
-      <meta property="og:type" content="website" />
+      <meta property="og:type" content={type} />
       {abs && <meta property="og:image" content={abs} />}
+      {abs && <meta property="og:image:alt" content={title || 'Peptide Codes'} />}
       <meta name="twitter:card" content="summary_large_image" />
+      {title && <meta name="twitter:title" content={title} />}
+      {desc && <meta name="twitter:description" content={desc} />}
+      {abs && <meta name="twitter:image" content={abs} />}
       {noindex && <meta name="robots" content="noindex,follow" />}
       {children}
     </Helmet>

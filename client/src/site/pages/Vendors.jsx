@@ -3,6 +3,7 @@ import { useFetch } from '../../lib/useFetch.js';
 import { useSite } from '../SiteLayout.jsx';
 import { fillTokens, vendorPath } from '../../lib/util.js';
 import { BrandLogo, Crumbs, Seo, Loading } from '../components/Bits.jsx';
+import { pageUrl } from '../../lib/ssr.js';
 import CouponTable from '../components/CouponTable.jsx';
 
 const LETTERS = '#ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('');
@@ -21,7 +22,12 @@ export default function Vendors() {
 
   return (
     <>
-      <Seo title={fillTokens(settings.seo.brandsTitle)} description={fillTokens(settings.seo.brandsDescription)} />
+      <Seo title={fillTokens(settings.seo.brandsTitle)} description={fillTokens(settings.seo.brandsDescription)}>
+        <script type="application/ld+json">{JSON.stringify({
+          '@context': 'https://schema.org', '@type': 'ItemList', name: 'Peptide vendors',
+          itemListElement: data.brands.map((b, i) => ({ '@type': 'ListItem', position: i + 1, name: `${b.name} review`, url: pageUrl(vendorPath(b.slug)) })),
+        })}</script>
+      </Seo>
       <div className="wrap" style={{ paddingBottom: 96 }}>
         <Crumbs items={[{ label: 'Vendors' }]} />
         <header style={{ padding: '32px 0 36px' }}>

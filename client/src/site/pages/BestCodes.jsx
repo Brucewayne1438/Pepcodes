@@ -49,9 +49,9 @@ export default function BestCodes() {
   return (
     <>
       <Seo
-        title={`Best Peptide Coupon Codes Right Now – Top Discount Codes Ranked${suffix}`}
+        title={top?.discountType === 'percent' ? `Best Peptide Coupon Codes Right Now – Up to ${top.label} Off` : 'Best Peptide Coupon Codes Right Now, Ranked'}
         description={top
-          ? `The best peptide coupon codes right now, ranked by saving: ${codes.slice(0, 3).map((c) => `${c.brand.name} ${c.code} (${c.label}${c.discountType === 'text' ? '' : ' off'})`).join(', ')} and more. Every code checked by hand.`
+          ? `The best peptide coupon codes right now, ranked by saving: ${codes.slice(0, 2).map((c) => `${c.brand.name} ${c.code} (${c.label}${c.discountType === 'text' ? '' : ' off'})`).join(', ')} and more. Every code checked by hand.`
           : 'The best peptide coupon codes right now, ranked by saving. Every code checked by hand.'}
       >
         <script type="application/ld+json">{JSON.stringify(ld)}</script>

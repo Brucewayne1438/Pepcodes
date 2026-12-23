@@ -45,6 +45,15 @@ export default function Home() {
   };
   const faqs = [...(vsFaq ? [vsFaq] : []), ...(h.faqs || [])];
 
+  const brandLd = {
+    '@context': 'https://schema.org',
+    '@type': 'Organization',
+    name: settings.general.siteName || 'Peptide Codes',
+    url: siteOrigin(),
+    logo: `${siteOrigin()}/icon-512.png`,
+    ...(settings.general.contactEmail ? { email: settings.general.contactEmail } : {}),
+    description: 'Independent directory of peptide vendors, prices per mg and verified peptide coupon codes.',
+  };
   const orgLd = {
     '@context': 'https://schema.org',
     '@type': 'WebSite',
@@ -62,10 +71,11 @@ export default function Home() {
       <Seo
         title={fillTokens(settings.seo.homeTitle, ctx)}
         description={vs
-          ? `Peptide coupon codes up to ${vs.top}% off, checked by hand — bigger savings than the standard ${vs.competitor.percent}% Simple Peptide coupon code. Compare ${withCodes.length} vendors, COAs, shipping and prices.`
+          ? `Peptide coupon codes up to ${vs.top}% off, checked by hand — bigger savings than the ${vs.competitor.percent}% Simple Peptide coupon code. Compare ${withCodes.length} vendors, COAs and prices.`
           : fillTokens(settings.seo.homeDescription, ctx)}
       >
         <script type="application/ld+json">{JSON.stringify(orgLd)}</script>
+        <script type="application/ld+json">{JSON.stringify(brandLd)}</script>
       </Seo>
 
       {/* Hero */}

@@ -46,7 +46,7 @@ export default function VendorPage({ slug }) {
   const couponUrl = brandPath(brand.slug);
 
   const tokens = { brand: brand.name, discount: headline || 'Deal', count: products };
-  const title = brand.reviewSeo?.title ? fillTokens(brand.reviewSeo.title, tokens) : `${brand.name} Review & Prices`;
+  const title = brand.reviewSeo?.title ? fillTokens(brand.reviewSeo.title, tokens) : (`${brand.name} Review & Prices – COAs, Shipping & Codes`.length <= 60 ? `${brand.name} Review & Prices – COAs, Shipping & Codes` : `${brand.name} Review & Prices – COAs & Codes`);
   const description = brand.reviewSeo?.description
     ? fillTokens(brand.reviewSeo.description, tokens)
     : `${brand.name} review: ${products ? `${products} products${range ? ` from ${money(prices.minPrice)}` : ''}, ` : ''}price per mg, COAs, shipping${brand.deliveryTime ? ` (${brand.deliveryTime})` : ''} and payment options${/\d/.test(headline || '') ? `, plus our ${headline} off code` : primary?.code ? `, plus discount code ${primary.code}` : ''}.`;

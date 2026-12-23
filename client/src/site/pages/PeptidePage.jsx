@@ -24,6 +24,7 @@ export default function PeptidePage({ slug }) {
   if (loading || !data) return <Loading />;
   const { peptide: p, summary: s, related } = data;
   const cheapest = listings.find((l) => l.inStock && l.perMg != null);
+  const vendorCount = new Set(listings.map((l) => l.brand?.slug || l.brand?._id)).size;
 
   const ld = {
     '@context': 'https://schema.org',
@@ -44,7 +45,7 @@ export default function PeptidePage({ slug }) {
     <>
       <Seo
         title={p.seo?.title || `${p.name} Price Comparison & Discount Codes`}
-        description={p.seo?.description || p.tagline || `Compare ${p.name} prices, sizes and price per mg across vendors, with discount codes applied.`}
+        description={p.seo?.description || `Compare ${p.name} prices from ${vendorCount} vendor${vendorCount === 1 ? '' : 's'}: sizes, price per mg${cheapest ? ` (from $${cheapest.perMg.toFixed(2)}/mg)` : ''}, COAs and working discount codes. ${p.tagline || ''}`.trim()}
         image={p.seo?.ogImage || p.image}
         noindex={p.seo?.noindex}
         canonical={p.seo?.canonical}
@@ -147,8 +148,25 @@ export default function PeptidePage({ slug }) {
                 <div className="prose" dangerouslySetInnerHTML={md(p.about)} />
               </>
             ) : null}
+            {/* Buying checklist: useful on every peptide page, and gives thin pages real substance */}
+            <div style={{ marginTop: p.about ? 40 : 0 }}>
+              <h2 className="display h-md" style={{ marginBottom: 14 }}>How to compare {p.name} prices</h2>
+              <div className="prose">
+                <p>
+                  {vendorCount > 1 ? `${vendorCount} vendors on our list sell ${p.name}` : `${p.name} is listed by ${vendorCount || 'one'} vendor so far`}
+                  {cheapest ? `, with the lowest in-stock price at $${cheapest.perMg.toFixed(2)} per mg after discount.` : '.'} Before you order, compare these four things:
+                </p>
+                <ul>
+                  <li><strong>Price per mg, not price per vial.</strong> A larger vial often costs less per milligram — the table above converts every size for you.</li>
+                  <li><strong>The coupon code.</strong> Prices above already include each vendor&apos;s best working code; check the code&apos;s terms (first order, minimum spend) on its coupon page.</li>
+                  <li><strong>Lab testing.</strong> Prefer vendors that publish a certificate of analysis (COA) for each lot, from a named independent lab.</li>
+                  <li><strong>Shipping and payment.</strong> Delivery time, free-shipping thresholds and accepted payment methods differ by vendor — see each vendor&apos;s review page.</li>
+                </ul>
+                <p>For research use only. Always confirm the final price and terms on the vendor&apos;s website.</p>
+              </div>
+            </div>
             {p.faqs?.length > 0 && (
-              <div style={{ marginTop: p.about ? 40 : 0 }}>
+              <div style={{ marginTop: 40 }}>
                 <h2 className="display h-md" style={{ marginBottom: 14 }}>Frequently asked</h2>
                 <Faq items={p.faqs} />
               </div>

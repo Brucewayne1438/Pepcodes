@@ -81,7 +81,7 @@ export default function ListYourStore() {
   return (
     <>
       <Seo
-        title={`List Your Peptide Store – Vendor Listing & Updates${settings?.seo?.titleSuffix ? ` ${settings.seo.titleSuffix}` : ''}`}
+        title="List Your Peptide Store Free – Vendor Listings & Updates"
         description="Get your peptide store listed on Peptide Codes for free, or update your vendor listing: discount codes, shipping, payment methods, COAs and product count."
       />
       <div className="wrap" style={{ paddingBottom: 96 }}>

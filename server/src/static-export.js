@@ -26,6 +26,15 @@ export const STATIC_DIR = path.resolve(__dirname, '../../client/dist-static');
 const write = (file, content) => { fs.mkdirSync(path.dirname(file), { recursive: true }); fs.writeFileSync(file, content); };
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const jsonPath = (u) => `${u.split('?')[0].replace(/\/$/, '')}.json`;
+/**
+ * GitHub Pages serves every page at "/path/" and redirects "/path" there. Point internal links at the final
+ * address so crawlers never follow a redirect (the app's router accepts both forms).
+ */
+const slashLinks = (html) => html.replace(/href="(\/(?!go\/|api\/|assets\/|admin)[a-z0-9\-/]*[a-z0-9-])(\?[^"]*)?"/gi, (m, p, q = '') => `href="${p}/${q}"`);
+const slashSitemap = (xml) => xml.replace(/<loc>(https?:\/\/[^<]+?)<\/loc>/g, (m, u) => {
+  const { pathname } = new URL(u);
+  return pathname === '/' || pathname.endsWith('/') || /\.[a-z0-9]+$/i.test(pathname) ? m : `<loc>${u}/</loc>`;
+});
 /** Same page without pre-rendered content: the browser renders it fresh for whatever address was requested */
 const shell = (html) => html.replace(/<div id="root">[\s\S]*?<\/div><script>window\.__DATA__=/, '<div id="root"></div><script>window.__DATA__=');
 
@@ -70,7 +79,7 @@ export async function exportStatic({ htmlFor, origin, port, distDir, log = conso
       continue;
     }
     // /search depends on the ?q= typed by the visitor, so it is built in the browser (empty shell + data)
-    write(path.join(out, p.replace(/\/+$/, ''), 'index.html'), p === '/search' ? shell(r.html) : r.html);
+    write(path.join(out, p.replace(/\/+$/, ''), 'index.html'), p === '/search' ? shell(r.html) : slashLinks(r.html));
     Object.assign(data, r.data || {});
     pages++;
   }
@@ -116,7 +125,7 @@ export async function exportStatic({ htmlFor, origin, port, distDir, log = conso
   // 6. sitemap.xml and robots.txt (use the public address)
   for (const f of ['sitemap.xml', 'robots.txt']) {
     const res = await fetch(`http://127.0.0.1:${port}/${f}`);
-    if (res.ok) write(path.join(out, f), await res.text());
+    if (res.ok) write(path.join(out, f), f === 'sitemap.xml' ? slashSitemap(await res.text()) : await res.text());
   }
 
   // 7. Tell GitHub Pages to serve files as-is (no Jekyll processing)

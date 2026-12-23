@@ -1,6 +1,7 @@
 import { useFetch } from '../../lib/useFetch.js';
 import { useSite } from '../SiteLayout.jsx';
-import { fillTokens, md, mdInline, fmtDate } from '../../lib/util.js';
+import { fillTokens, md, mdInline, fmtDate, brandPath } from '../../lib/util.js';
+import { pageUrl } from '../../lib/ssr.js';
 import { Crumbs, Faq, Seo, Loading } from '../components/Bits.jsx';
 import CouponTable from '../components/CouponTable.jsx';
 
@@ -14,7 +15,12 @@ export default function AllCoupons() {
 
   return (
     <>
-      <Seo title={fillTokens(settings.seo.couponsTitle, ctx)} description={fillTokens(settings.seo.couponsDescription, ctx)} />
+      <Seo title={fillTokens(settings.seo.couponsTitle, ctx)} description={fillTokens(settings.seo.couponsDescription, ctx)}>
+        <script type="application/ld+json">{JSON.stringify({
+          '@context': 'https://schema.org', '@type': 'ItemList', name: 'Peptide promo codes',
+          itemListElement: data.brands.filter((b) => b.primary).map((b, i) => ({ '@type': 'ListItem', position: i + 1, name: `${b.name} discount code${b.primary.code ? `: ${b.primary.code}` : ''}`, url: pageUrl(brandPath(b.slug)) })),
+        })}</script>
+      </Seo>
       <div className="wrap">
         <Crumbs items={[{ label: fillTokens(cp.title, ctx) }]} />
         <header style={{ padding: '32px 0 40px' }}>

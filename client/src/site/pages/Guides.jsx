@@ -17,6 +17,12 @@ export default function Guides() {
         <header style={{ padding: '32px 0 48px' }}>
           <h1 className="display h-xl" style={{ margin: '0 0 16px' }}>Buying <em>guides</em></h1>
           <p className="lede">Short, practical reads on getting the most out of a discount — and knowing when it isn’t worth it.</p>
+          <p className="muted" style={{ maxWidth: '72ch', marginTop: 14 }}>
+            Peptide prices, coupon codes and lab reports can be confusing. These guides explain how to compare research peptide prices by the milligram instead of by the vial,
+            why a discount code sometimes fails at checkout and how to fix it, and what the difference is between coupon codes, promo codes and automatic deals.
+            Each guide links to the live tools on this site — the <Link to="/peptides?sort=permg">price-per-mg comparison</Link>, the <Link to="/best-coupon-codes">best coupon codes</Link> ranked by saving,
+            and every <Link to="/vendors">vendor review</Link> with COAs, shipping and payment methods.
+          </p>
         </header>
         <div className="guide-grid">
           {posts.map((p) => (
