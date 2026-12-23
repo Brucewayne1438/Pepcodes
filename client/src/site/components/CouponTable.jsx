@@ -253,11 +253,11 @@ export default function CouponTable({ brands, linkTo = 'coupon' }) {
           <span className="fship-label"><span className="fship-ico"><Ico name="truck" size={18} /></span>Ships to</span>
           <div className="fship-chips">
             <button type="button" className={`schip ${f.ship === 'any' ? 'on' : ''}`} onClick={() => set('ship')('any')}>
-              <Ico name="globe" /> Anywhere <span className="n">({listed.length})</span>
+              <Ico name="globe" /> Anywhere <span className="n">{`(${listed.length})`}</span>
             </button>
             {topCountries.map(({ c, n }) => (
               <button type="button" key={c} className={`schip ${f.ship === c ? 'on' : ''}`} onClick={() => set('ship')(c)}>
-                <Flag country={c} /> {c} <span className="n">({n})</span>
+                <Flag country={c} /> {c} <span className="n">{`(${n})`}</span>
               </button>
             ))}
             {otherCountries.length > 0 && (
